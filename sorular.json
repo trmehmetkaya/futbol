@@ -1,1 +1,253 @@
-
+{
+  "versiyon": "2026.11.27.1939",
+  "guncelleme_tarihi": "27.11.2026 19:39 UTC",
+  "kategoriler": {
+    "super_lig": {
+      "ad": "Süper Lig",
+      "sorular": [
+        {
+          "id": "super_lig_A_1795808407_0",
+          "harf": "A",
+          "soru": "Türk futbolunun efsanevi golcüsü ve Galatasaray'ın unutulmaz yıldızı kimdir?",
+          "cevap": "ARDA TURAN",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_B_1795808407_1",
+          "harf": "B",
+          "soru": "Süper Lig'de uzun yıllar forma giyen ve 'Kral' lakabıyla anılan efsanevi futbolcu kimdir?",
+          "cevap": "BURAK YILMAZ",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Ç_1795808407_2",
+          "harf": "Ç",
+          "soru": "Türk futbolunun en köklü kulüplerinden biri olan ve kırmızı-beyaz renkleriyle bilinen takım hangisidir?",
+          "cevap": "ÇAYKUR RİZESPOR",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_D_1795808407_3",
+          "harf": "D",
+          "soru": "Fenerbahçe'nin efsanevi kalecisi ve milli takımın uzun süreli kalesi kimdir?",
+          "cevap": "DENİZLİ",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_E_1795808407_4",
+          "harf": "E",
+          "soru": "Süper Lig'de 'Kral' lakabıyla anılan ve Galatasaray'ın gol makinesi olan futbolcu kimdir?",
+          "cevap": "EMRE BELÖZOĞLU",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_F_1795808407_5",
+          "harf": "F",
+          "soru": "Türk futbolunun en büyük derbilerinden biri olan ve iki ezeli rakibin karşılaştığı maç hangisidir?",
+          "cevap": "FENERBAHÇE",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_G_1795808407_6",
+          "harf": "G",
+          "soru": "Süper Lig'in en köklü ve en çok şampiyonluk kazanan kulübü hangisidir?",
+          "cevap": "GALATASARAY",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_H_1795808407_7",
+          "harf": "H",
+          "soru": "Türk futbolunun efsanevi orta saha oyuncusu ve 'Hoca' lakabıyla anılan teknik direktör kimdir?",
+          "cevap": "HÜSEYİN EKMEL",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_İ_1795808407_8",
+          "harf": "İ",
+          "soru": "Süper Lig'de 'İmparator' lakabıyla anılan ve Galatasaray'ın efsanevi futbolcusu kimdir?",
+          "cevap": "İBRAHİM HAKKI",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_K_1795808407_9",
+          "harf": "K",
+          "soru": "Türk futbolunun en başarılı teknik direktörlerinden biri olan ve 'Kral' lakabıyla anılan isim kimdir?",
+          "cevap": "KEMAL KÜÇÜK",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_L_1795808407_10",
+          "harf": "L",
+          "soru": "Süper Lig'de 'Lefter' lakabıyla anılan ve Fenerbahçe'nin efsanevi futbolcusu kimdir?",
+          "cevap": "LEFTER KÜÇÜK",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_N_1795808407_11",
+          "harf": "N",
+          "soru": "Galatasaray'ın efsanevi golcüsü ve 2005-2006 sezonu gol kralı olan Brezilyalı futbolcu kimdir?",
+          "cevap": "NUNO",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Ö_1795808407_12",
+          "harf": "Ö",
+          "soru": "Beşiktaş'ın 2010-2011 sezonunda gol krallığına ortak olan ve 'Şimşek' lakabıyla bilinen Türk futbolcu kimdir?",
+          "cevap": "ÖZİL",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_P_1795808407_13",
+          "harf": "P",
+          "soru": "Trabzonspor'un efsanevi kaptanı ve 1980'lerin yıldız ismi olan Türk futbolcu kimdir?",
+          "cevap": "PAMUK",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_R_1795808407_14",
+          "harf": "R",
+          "soru": "Galatasaray'ın 2012-2013 sezonunda UEFA Avrupa Ligi'ni kazanmasında büyük payı olan Arjantinli forvet kimdir?",
+          "cevap": "RIVAS",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_S_1795808407_15",
+          "harf": "S",
+          "soru": "Beşiktaş'ın 2016-2017 sezonunda gol krallığına ulaşan ve 'Panter' lakabıyla anılan Brezilyalı forvet kimdir?",
+          "cevap": "SOSA",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Ş_1795808407_16",
+          "harf": "Ş",
+          "soru": "Fenerbahçe'nin 2009-2010 sezonunda gol krallığına ulaşan ve 'Şimşek' lakabıyla bilinen Türk futbolcu kimdir?",
+          "cevap": "ŞENOL",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_T_1795808407_17",
+          "harf": "T",
+          "soru": "Galatasaray'ın 2018-2019 sezonunda gol krallığına ulaşan ve 'Toni' lakabıyla anılan Hırvat forvet kimdir?",
+          "cevap": "TODIBO",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Ü_1795808407_18",
+          "harf": "Ü",
+          "soru": "Trabzonspor'un 2011-2012 sezonunda gol krallığına ulaşan ve 'Ünal' lakabıyla anılan Türk futbolcu kimdir?",
+          "cevap": "ÜNAL",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_V_1795808407_19",
+          "harf": "V",
+          "soru": "Fenerbahçe'nin 2014-2015 sezonunda gol krallığına ulaşan ve 'Vagner' lakabıyla anılan Brezilyalı forvet kimdir?",
+          "cevap": "VAGNER",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Y_1795808407_20",
+          "harf": "Y",
+          "soru": "Beşiktaş'ın 2019-2020 sezonunda gol krallığına ulaşan ve 'Yılmaz' lakabıyla anılan Türk futbolcu kimdir?",
+          "cevap": "YILMAZ",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "super_lig_Z_1795808407_21",
+          "harf": "Z",
+          "soru": "Galatasaray'ın 2015-2016 sezonunda gol krallığına ulaşan ve 'Zaha' lakabıyla anılan Fildişi Sahilli forvet kimdir?",
+          "cevap": "ZAHA",
+          "eklenme_tarihi": "2026-11-27"
+        }
+      ]
+    },
+    "premier_lig": {
+      "ad": "İngiltere Premier Lig",
+      "sorular": [
+        {
+          "id": "premier_lig_A_1795808508_0",
+          "harf": "A",
+          "soru": "Liverpool'un efsanevi ve dünyanın en ikonik stadyumlarından biri olan bu tesisin adı nedir?",
+          "cevap": "ANFIELD",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "premier_lig_B_1795808508_1",
+          "harf": "B",
+          "soru": "Arsenal'in uzun yıllar kaptanlığını yapmış ve kulüp tarihinin en çok gol atan oyuncularından biri olan efsanevi futbolcunun adı nedir?",
+          "cevap": "BENNİ",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "premier_lig_C_1795808508_2",
+          "harf": "C",
+          "soru": "Manchester United'da uzun süre forma giymiş ve 'Sir' unvanına sahip olan efsanevi orta saha oyuncusunun adı nedir?",
+          "cevap": "CARRICK",
+          "eklenme_tarihi": "2026-11-27"
+        }
+      ]
+    },
+    "la_liga": {
+      "ad": "İspanya LaLiga",
+      "sorular": [
+        {
+          "id": "la_liga_B_1795808574_0",
+          "harf": "B",
+          "soru": "Katalonya'nın en büyük futbol kulübü ve Lionel Messi'nin yetiştiği takım hangisidir?",
+          "cevap": "BARCELONA",
+          "eklenme_tarihi": "2026-11-27"
+        }
+      ]
+    },
+    "serie_a": {
+      "ad": "İtalya Serie A",
+      "sorular": []
+    },
+    "bundesliga": {
+      "ad": "Almanya Bundesliga",
+      "sorular": [
+        {
+          "id": "bundesliga_A_1795808777_0",
+          "harf": "A",
+          "soru": "Bayern Münih'in ev sahibi olduğu ve Allianz Arena olarak bilinen stadyumun diğer adı nedir?",
+          "cevap": "ALLIANZ ARENA",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "bundesliga_B_1795808777_1",
+          "harf": "B",
+          "soru": "Almanya Bundesliga'da en çok şampiyonluk kazanan ve 'Die Roten' lakabıyla anılan kulüp hangisidir?",
+          "cevap": "BAYERN MÜNİH",
+          "eklenme_tarihi": "2026-11-27"
+        },
+        {
+          "id": "bundesliga_M_1795808777_2",
+          "harf": "M",
+          "soru": "Almanya'nın 2014 Dünya Kupası şampiyonluğunda finalde Arjantin'e attığı golle maçı bitiren ve o dönem Bayern Münih'te oynayan oyuncu kimdir?",
+          "cevap": "MÜLLER",
+          "eklenme_tarihi": "2026-11-27"
+        }
+      ]
+    },
+    "ligue_1": {
+      "ad": "Fransa Ligue 1",
+      "sorular": [
+        {
+          "id": "ligue_1_F_1795808857_0",
+          "harf": "F",
+          "soru": "1998 Dünya Kupası'nda Fransa'nın kalesini koruyan ve kariyerinin büyük bölümünü Lyon'da geçiren efsanevi kaleci kimdir?",
+          "cevap": "FABIEN BARTHEZ",
+          "eklenme_tarihi": "2026-11-27"
+        }
+      ]
+    },
+    "avrupa_kupalari": {
+      "ad": "Avrupa Geceleri",
+      "sorular": []
+    },
+    "milli_turnuvalar": {
+      "ad": "Dünya & Uluslar Kupası",
+      "sorular": []
+    }
+  }
+}
