@@ -45,7 +45,6 @@ def eski_veriyi_yukle():
     return {"kategoriler": {}}
 
 def ucretsiz_modelleri_bul():
-    # OpenRouter'daki güncel ücretsiz ve güçlü modelleri otomatik çeker
     oncelikli = [
         "meta-llama/llama-3.3-70b-instruct:free",
         "google/gemma-3-27b-it:free",
@@ -128,7 +127,7 @@ def sorulari_denetle(kat_ad, ham_sorular, modeller):
     if not ham_sorular:
         return []
     prompt = f"""Sen titiz bir futbol editörüsün. "{kat_ad}" kategorisi için üretilen şu soruları kontrol et.
-Futbol bilgisi yanlış olan, uydurma isim/stat içeren veya cevap ilk harfi uyuşmayan maddeleri SİL. Sadece %100 doğru olanları bırak.
+Futbol bilgisi yanlış olan, uydurma isim/stat içeren, imlası bozuk olan veya cevap ilk harfi uyuşmayan maddeleri SİL. Sadece %100 doğru ve kusursuz Türkçe ile yazılmış olanları bırak.
 Liste: {json.dumps(ham_sorular, ensure_ascii=False)}
 Sadece JSON döndür: {{"sorular": [{{"harf": "A", "soru": "...", "cevap": "..."}}]}}"""
     denetlenmis = llm_cagir(prompt, modeller)
@@ -138,21 +137,23 @@ def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller):
     gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi/gazete sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
     yasakli_str = ", ".join(list(mevcut_cevaplar)[:40])
 
-    prompt = f"""Sen Türkiye'nin en bilgili futbol ansiklopedisi yazarısın.
+    prompt = f"""Sen Türkiye'nin en titiz futbol bilgi yarışması editörüsün.
 SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}). Başka liglerden soru KARIŞTIRMA!
 {gundem_notu}
 
 Şu harfler için Passaparola / Parolla sorusu üret: {', '.join(HARFLER)}
 
 KESİN KURALLAR:
-1. Yalnızca %100 kesin bildiğin gerçek futbol tarihi ve güncel futbol bilgilerine dayalı sorular yaz. Emin olmadığın istatistiği veya kelimeyi ASLA uydurma.
-2. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır.
-3. Türkçe İ ve I harflerine uy: "İ" harfi için cevap "İ" ile başlamalı.
-4. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
-5. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
+1. Yalnızca %100 kesin bildiğin gerçek futbol bilgilerine dayalı sorular yaz.
+2. 2026 yılındayız: Takımından ayrılmış olabilecek futbolcular için "oynar" gibi şimdiki zaman yerine "forma giymiştir / efsaneleşmiştir" gibi kesin doğru ifadeler kullan.
+3. Türkçe imla kurallarına %100 uy (ı, İ, ş, ğ, ü, ö, ç harflerini eksiksiz kullan, "stadyum" gibi kelimeleri doğru yaz ve her sorunun sonuna "?" koy).
+4. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır.
+5. Türkçe İ ve I harflerine uy: "İ" harfi için cevap "İ" ile başlamalı.
+6. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
+7. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
 
 Sadece geçerli JSON döndür:
-{{"sorular": [{{"harf": "A", "soru": "Net, tek cümlelik soru", "cevap": "CEVAP"}}]}}"""
+{{"sorular": [{{"harf": "A", "soru": "Kusursuz Türkçe ile tek cümlelik soru?", "cevap": "CEVAP"}}]}}"""
 
     parsed = llm_cagir(prompt, modeller)
     ham_liste = parsed.get("sorular", [])
