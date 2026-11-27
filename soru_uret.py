@@ -9,7 +9,7 @@ from datetime import datetime
 GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
 DOSYA_ADI = "sorular.json"
 HARF_BASI_MAX_SORU = 40
-CALISMA_BASI_KATEGORI = 4  # Her çalışmada en az sorusu olan 4 kategoriyi doldurur (~25 sn sürer)
+CALISMA_BASI_KATEGORI = 2  # Her çalışmada en az sorusu olan 2 kategoriyi hızlıca doldurur
 
 KATEGORILER = [
     {"id": "super_lig", "ad": "Süper Lig", "gundem_kullan": True, "odak": "Türkiye Süper Ligi kulüpleri, efsane ve güncel futbolcular, teknik direktörler, gol kralları, derbiler ve stadyumlar"},
@@ -36,6 +36,27 @@ def eski_veriyi_yukle():
             pass
     return {"kategoriler": {}}
 
+def aktif_gemini_modelleri():
+    fallback = ["gemini-3.8-flash", "gemini-2.5-flash-lite", "gemini-3.8-pro", "gemini-2.0-flash"]
+    try:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models?key={GEMINI_API_KEY}"
+        req = urllib.request.Request(url)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            bulunanlar = []
+            for m in data.get("models", []):
+                if "generateContent" in m.get("supportedGenerationMethods", []):
+                    ad = m["name"].replace("models/", "")
+                    if "gemini" in ad and "image" not in ad and "tts" not in ad and "robotics" not in ad:
+                        bulunanlar.append(ad)
+            # Flash modellerini en öne al
+            sirali = [m for m in bulunanlar if "flash" in m] + [m for m in bulunanlar if "pro" in m]
+            if sirali:
+                return sirali[:5]
+    except Exception:
+        pass
+    return fallback
+
 def guncel_haberleri_cek():
     basliklar = []
     rss_urls = [
@@ -56,8 +77,7 @@ def guncel_haberleri_cek():
             pass
     return " | ".join(basliklar[:8])
 
-def gemini_cagir(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
+def gemini_cagir(prompt, modeller):
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -65,17 +85,28 @@ def gemini_cagir(prompt):
             "responseMimeType": "application/json"
         }
     }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={"Content-Type": "application/json"}
-    )
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
-        text = result["candidates"][0]["content"]["parts"][0]["text"]
-        return json.loads(text)
+    data_bytes = json.dumps(payload).encode("utf-8")
 
-def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar):
+    for model_adi in modeller:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_adi}:generateContent?key={GEMINI_API_KEY}"
+        for deneme in range(2):
+            try:
+                req = urllib.request.Request(url, data=data_bytes, headers={"Content-Type": "application/json"})
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    result = json.loads(resp.read().decode("utf-8"))
+                    text = result["candidates"][0]["content"]["parts"][0]["text"]
+                    parsed = json.loads(text)
+                    print(f"  -> {model_adi} basarili!")
+                    return parsed
+            except urllib.error.HTTPError as e:
+                print(f"  -> {model_adi} HTTP {e.code}, diger deneme/modele geciliyor...")
+                time.sleep(3)
+            except Exception as e:
+                print(f"  -> {model_adi} zaman asimi/hata ({e}), geciliyor...")
+                time.sleep(2)
+    return {}
+
+def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller):
     gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi/gazete sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
     yasakli_str = ", ".join(list(mevcut_cevaplar)[:40])
 
@@ -99,19 +130,15 @@ JSON şeması:
   ]
 }}"""
 
-    try:
-        parsed = gemini_cagir(prompt)
-        return parsed.get("sorular", [])
-    except urllib.error.HTTPError as e:
-        err = e.read().decode("utf-8", errors="ignore")
-        print(f"  -> Gemini HTTP {e.code}: {err[:200]}")
-    except Exception as e:
-        print(f"  -> Gemini hatasi: {e}")
-    return []
+    parsed = gemini_cagir(prompt, modeller)
+    return parsed.get("sorular", [])
 
 def main():
     if not GEMINI_API_KEY:
         raise ValueError("GEMINI_API_KEY bulunamadi!")
+
+    modeller = aktif_gemini_modelleri()
+    print(f"Kullanilacak model sirasi: {modeller}")
 
     eski_veri = eski_veriyi_yukle()
     haber_ozeti = guncel_haberleri_cek()
@@ -143,7 +170,7 @@ def main():
         mevcut_cevaplar = {s.get("cevap", "").strip().upper() for s in eski_sorular}
 
         print(f"Üretiliyor ({i+1}/{len(sirali_kategoriler)}): {kat['ad']} (Mevcut: {len(eski_sorular)})...")
-        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar)
+        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller)
 
         yeni_temiz = []
         eklenen = 0
@@ -174,7 +201,7 @@ def main():
         print(f"  -> +{eklenen} kaliteli soru eklendi. Toplam: {len(son_liste)}")
         cikti["kategoriler"][kat_id]["sorular"] = son_liste
         if i < len(sirali_kategoriler) - 1:
-            time.sleep(4)
+            time.sleep(2)
 
     with open(DOSYA_ADI, "w", encoding="utf-8") as f:
         json.dump(cikti, f, ensure_ascii=False, indent=2)
