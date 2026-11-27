@@ -19,6 +19,26 @@ KATEGORILER = [
 
 HARFLER = ["A", "B", "C", "Ç", "D", "E", "F", "G", "H", "İ", "K", "L", "M", "N", "O", "Ö", "P", "R", "S", "Ş", "T", "U", "Ü", "V", "Y", "Z"]
 
+HEADERS = {
+    "Authorization": f"Bearer {GROQ_API_KEY}",
+    "Content-Type": "application/json",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
+}
+
+def aktif_model_bul():
+    req = urllib.request.Request("https://api.groq.com/openai/v1/models", headers=HEADERS)
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        data = json.loads(resp.read().decode("utf-8"))
+        modeller = [m["id"] for m in data.get("data", [])]
+        tercihler = ["llama-3.3-70b-versatile", "llama-3.1-70b-versatile", "llama3-70b-8192", "llama-3.1-8b-instant", "gemma2-9b-it"]
+        for t in tercihler:
+            if t in modeller:
+                return t
+        for m in modeller:
+            if "whisper" not in m and "guard" not in m and "tts" not in m:
+                return m
+    return "llama-3.1-8b-instant"
+
 def guncel_haberleri_cek():
     basliklar = []
     rss_urls = [
@@ -27,7 +47,7 @@ def guncel_haberleri_cek():
     ]
     for url in rss_urls:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
             with urllib.request.urlopen(req, timeout=10) as resp:
                 xml_data = resp.read()
                 root = ET.fromstring(xml_data)
@@ -39,7 +59,7 @@ def guncel_haberleri_cek():
             pass
     return "\n".join(basliklar[:20])
 
-def kategori_sorulari_uret(kat, haber_ozeti):
+def kategori_sorulari_uret(kat, haber_ozeti, model_adi):
     prompt = f"""Sen Türkiye'nin en iyi futbol bilgi yarışması editörüsün.
 Kategori: {kat['ad']} ({kat['odak']})
 Güncel Futbol Gündemi Özeti:
@@ -58,27 +78,18 @@ KESİN KURALLAR:
 İstenen JSON formatı:
 {{
   "sorular": [
-    {{"harf": "A", "soru": "Soru metni...", "cevap": "CEVAP"}},
-    ...
+    {{"harf": "A", "soru": "Soru metni...", "cevap": "CEVAP"}}
   ]
 }}"""
 
     url = "https://api.groq.com/openai/v1/chat/completions"
     payload = {
-        "model": "llama-3.3-70b-versatile",
+        "model": model_adi,
         "messages": [{"role": "user", "content": prompt}],
         "temperature": 0.4,
         "response_format": {"type": "json_object"}
     }
-    req = urllib.request.Request(
-        url,
-        data=json.dumps(payload).encode("utf-8"),
-        headers={
-            "Authorization": f"Bearer {GROQ_API_KEY}",
-            "Content-Type": "application/json",
-            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
-        }
-    )
+    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
     with urllib.request.urlopen(req, timeout=60) as resp:
         result = json.loads(resp.read().decode("utf-8"))
         content = result["choices"][0]["message"]["content"]
@@ -87,7 +98,9 @@ KESİN KURALLAR:
 
 def main():
     if not GROQ_API_KEY:
-        raise ValueError("GROQ_API_KEY bulunamadi! Settings > Secrets > Actions altina ekleyin.")
+        raise ValueError("GROQ_API_KEY bulunamadi!")
+    model_adi = aktif_model_bul()
+    print(f"Kullanilan model: {model_adi}")
     haber_ozeti = guncel_haberleri_cek()
     cikti = {
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
@@ -97,7 +110,7 @@ def main():
 
     for kat in KATEGORILER:
         print(f"Üretiliyor: {kat['ad']}...")
-        sorular = kategori_sorulari_uret(kat, haber_ozeti)
+        sorular = kategori_sorulari_uret(kat, haber_ozeti, model_adi)
         temiz_sorular = []
         for s in sorular:
             cevap = s.get("cevap", "").strip().upper()
