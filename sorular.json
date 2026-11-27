@@ -1,0 +1,258 @@
+{
+  "versiyon": "2026.11.27.1925",
+  "guncelleme_tarihi": "27.11.2026 19:25 UTC",
+  "kategoriler": {
+    "super_lig": {
+      "ad": "Süper Lig",
+      "sorular": [
+        {
+          "harf": "A",
+          "soru": "Konyaspor'un Alanyaspor maçındaki rakibi kim?",
+          "cevap": "ALANYASPOR"
+        },
+        {
+          "harf": "B",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde kaç Barcelona oyuncusu var?",
+          "cevap": "BİR"
+        },
+        {
+          "harf": "D",
+          "soru": "Galatasaray'ın Aston Villa maçındaki golcüsü kim?",
+          "cevap": "DENİZ"
+        },
+        {
+          "harf": "H",
+          "soru": "Çaykur Rizespor Kasımpaşa maçının özeti hangi sitede?",
+          "cevap": "HABERTÜRK"
+        },
+        {
+          "harf": "İ",
+          "soru": "Fenerbahçe ve Galatasaray'ın Avrupa'da rakip olabileceği haber hangi sitede?",
+          "cevap": "İNTERNET HABER"
+        },
+        {
+          "harf": "K",
+          "soru": "Alanyaspor'un mağlup ettiği takım hangisi?",
+          "cevap": "KONYASPOR"
+        }
+      ]
+    },
+    "premier_lig": {
+      "ad": "İngiltere Premier Lig",
+      "sorular": [
+        {
+          "harf": "A",
+          "soru": "Galatasaray'ın Şampiyonlar Ligi'nde yenildiği İngiliz takımı hangisi?",
+          "cevap": "ASTON VILLA"
+        },
+        {
+          "harf": "B",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde kaç Barcelona oyuncusu var?",
+          "cevap": "BİR"
+        },
+        {
+          "harf": "D",
+          "soru": "Galatasaray'ın Aston Villa maçındaki golcüsü kim?",
+          "cevap": "DENİZ GÜL"
+        },
+        {
+          "harf": "F",
+          "soru": "Alanyaspor-Konyaspor maçını canlı anlatan site hangisi?",
+          "cevap": "FANATİK"
+        },
+        {
+          "harf": "G",
+          "soru": "Şampiyonlar Ligi'nde Fenerbahçe'nin rakip olabileceği takım hangisi?",
+          "cevap": "GALATASARAY"
+        },
+        {
+          "harf": "H",
+          "soru": "Çaykur Rizespor-Kasımpaşa maç sonucunu veren site hangisi?",
+          "cevap": "HABERTÜRK"
+        },
+        {
+          "harf": "İ",
+          "soru": "Şampiyonlar Ligi derbi ihtimalini yazan site hangisi?",
+          "cevap": "İNTERNET HABER"
+        },
+        {
+          "harf": "K",
+          "soru": "Alanyaspor'a 2 gol atan takım hangisi?",
+          "cevap": "KONYASPOR"
+        },
+        {
+          "harf": "R",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde kaç Real Madrid oyuncusu var?",
+          "cevap": "REAL MADRID"
+        }
+      ]
+    },
+    "la_liga": {
+      "ad": "İspanya LaLiga",
+      "sorular": []
+    },
+    "serie_a": {
+      "ad": "İtalya Serie A",
+      "sorular": [
+        {
+          "harf": "B",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde Barcelona'dan kaç isim var?",
+          "cevap": "BİR"
+        },
+        {
+          "harf": "D",
+          "soru": "Galatasaray'ın Aston Villa'yı deviren golcüsü kim?",
+          "cevap": "DENİZ GÜL"
+        },
+        {
+          "harf": "F",
+          "soru": "Archie Brown serbest kalma bedeli hangi haber sitesinde?",
+          "cevap": "FOTOMAÇ"
+        },
+        {
+          "harf": "G",
+          "soru": "Fenerbahçe'nin rakip olabileceği sarı-kırmızılı takım hangisi?",
+          "cevap": "GALATASARAY"
+        },
+        {
+          "harf": "H",
+          "soru": "Alanyaspor-Konyaspor maç özeti hangi gazetede?",
+          "cevap": "HÜRRİYET"
+        },
+        {
+          "harf": "İ",
+          "soru": "Şampiyonlar Ligi derbi ihtimali hangi haber sitesinde?",
+          "cevap": "İNTERNET HABER"
+        },
+        {
+          "harf": "K",
+          "soru": "Alanyaspor'a galibiyeti getiren takım hangisi?",
+          "cevap": "KONYASPOR"
+        },
+        {
+          "harf": "R",
+          "soru": "Haftanın 11'inde en çok temsil edilen takım hangisi?",
+          "cevap": "REAL MADRID"
+        }
+      ]
+    },
+    "bundesliga": {
+      "ad": "Almanya Bundesliga",
+      "sorular": []
+    },
+    "ligue_1": {
+      "ad": "Fransa Ligue 1",
+      "sorular": [
+        {
+          "harf": "B",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde kaç Barcelona oyuncusu var?",
+          "cevap": "BİR"
+        },
+        {
+          "harf": "D",
+          "soru": "Galatasaray'ın Aston Villa maçındaki golü kim attı?",
+          "cevap": "DENİZ"
+        },
+        {
+          "harf": "F",
+          "soru": "Archie Brown'ın serbest kalma bedeli hangi gazete haberinde?",
+          "cevap": "FOTOMAÇ"
+        },
+        {
+          "harf": "H",
+          "soru": "Çaykur Rizespor-Kasımpaşa maçının sonucunu hangi site verdi?",
+          "cevap": "HABERTÜRK"
+        },
+        {
+          "harf": "İ",
+          "soru": "Fenerbahçe ve Galatasaray'ın rakip olabileceği haberini hangi site yazdı?",
+          "cevap": "İNTERNET"
+        },
+        {
+          "harf": "K",
+          "soru": "Alanyaspor'a karşı galibiyet alan takım hangisi?",
+          "cevap": "KONYASPOR"
+        },
+        {
+          "harf": "R",
+          "soru": "Hangi takım haftanın 11'inde iki isimle temsil ediliyor?",
+          "cevap": "REAL"
+        },
+        {
+          "harf": "S",
+          "soru": "Hangi ligde Alanyaspor-Konyaspor maçı var?",
+          "cevap": "SÜPER"
+        },
+        {
+          "harf": "Ş",
+          "soru": "Hangi kupada haftanın 11'i seçildi?",
+          "cevap": "ŞAMPİYONLAR"
+        },
+        {
+          "harf": "V",
+          "soru": "Galatasaray'ın Avrupa'daki rakibi hangi İngiliz takımı?",
+          "cevap": "VILLA"
+        }
+      ]
+    },
+    "avrupa_kupalari": {
+      "ad": "Avrupa Geceleri",
+      "sorular": []
+    },
+    "milli_turnuvalar": {
+      "ad": "Dünya & Uluslar Kupası",
+      "sorular": [
+        {
+          "harf": "A",
+          "soru": "Konyaspor'un rakibi?",
+          "cevap": "ALANYASPOR"
+        },
+        {
+          "harf": "B",
+          "soru": "Şampiyonlar Ligi haftanın 11'inde kaç Barcelona'lı var?",
+          "cevap": "BİR"
+        },
+        {
+          "harf": "D",
+          "soru": "Galatasaray'ın galibiyet golünü atan isim?",
+          "cevap": "DENİZ"
+        },
+        {
+          "harf": "F",
+          "soru": "Archie Brown haberini veren gazete?",
+          "cevap": "FOTOMAÇ"
+        },
+        {
+          "harf": "G",
+          "soru": "Aston Villa'yı yenen takım?",
+          "cevap": "GALATASARAY"
+        },
+        {
+          "harf": "H",
+          "soru": "Rizespor-Kasımpaşa maçını yayınlayan kanal?",
+          "cevap": "HABERTÜRK"
+        },
+        {
+          "harf": "İ",
+          "soru": "Şampiyonlar Ligi derbi ihtimali haberini veren site?",
+          "cevap": "İNTERNETHABER"
+        },
+        {
+          "harf": "K",
+          "soru": "Alanyaspor'un rakibi?",
+          "cevap": "KONYASPOR"
+        },
+        {
+          "harf": "R",
+          "soru": "Kasımpaşa'nın rakibi?",
+          "cevap": "RİZESPOR"
+        },
+        {
+          "harf": "S",
+          "soru": "Maçların oynandığı lig?",
+          "cevap": "SÜPERLİG"
+        }
+      ]
+    }
+  }
+}
