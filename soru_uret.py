@@ -1,6 +1,8 @@
 import os
+import re
 import json
 import urllib.request
+import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
@@ -25,25 +27,33 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 }
 
-def aktif_model_bul():
+def uygun_modelleri_getir():
     req = urllib.request.Request("https://api.groq.com/openai/v1/models", headers=HEADERS)
     with urllib.request.urlopen(req, timeout=30) as resp:
         data = json.loads(resp.read().decode("utf-8"))
-        modeller = [m["id"] for m in data.get("data", [])]
-        tercihler = ["llama-3.3-70b-versatile", "llama-3.1-70b-versatile", "llama3-70b-8192", "llama-3.1-8b-instant", "gemma2-9b-it"]
-        for t in tercihler:
-            if t in modeller:
-                return t
-        for m in modeller:
-            if "whisper" not in m and "guard" not in m and "tts" not in m:
-                return m
-    return "llama-3.1-8b-instant"
+        tum = [m["id"] for m in data.get("data", [])]
+        filtrelenmis = [
+            m for m in tum
+            if not any(x in m.lower() for x in ["whisper", "guard", "tts", "vision", "safeguard"])
+        ]
+        # En iyi sohbet modellerini öne al
+        oncelik = ["llama", "qwen", "gemma", "mistral", "gpt-oss"]
+        sirali = []
+        for p in oncelik:
+            for m in filtrelenmis:
+                if p in m.lower() and m not in sirali:
+                    sirali.append(m)
+        for m in filtrelenmis:
+            if m not in sirali:
+                sirali.append(m)
+        return sirali
 
 def guncel_haberleri_cek():
     basliklar = []
+    # Google News RSS (engel yemeyen en kararlı güncel spor haber kaynağı)
     rss_urls = [
-        "https://www.trtspor.com.tr/futbol_sondakika.rss",
-        "https://feeds.bbci.co.uk/sport/football/rss.xml"
+        "https://news.google.com/rss/search?q=S%C3%BCper+Lig+futbol&hl=tr&gl=TR&ceid=TR:tr",
+        "https://news.google.com/rss/search?q=%C5%9Eampiyonlar+Ligi+Premier+Lig&hl=tr&gl=TR&ceid=TR:tr"
     ]
     for url in rss_urls:
         try:
@@ -51,15 +61,26 @@ def guncel_haberleri_cek():
             with urllib.request.urlopen(req, timeout=10) as resp:
                 xml_data = resp.read()
                 root = ET.fromstring(xml_data)
-                for item in root.findall(".//item")[:12]:
+                for item in root.findall(".//item")[:10]:
                     title = item.find("title")
                     if title is not None and title.text:
                         basliklar.append(title.text.strip())
-        except Exception:
-            pass
-    return "\n".join(basliklar[:20])
+        except Exception as e:
+            print(f"RSS uyarisi ({url}): {e}")
+    return "\n".join(basliklar[:18])
 
-def kategori_sorulari_uret(kat, haber_ozeti, model_adi):
+def json_ayikla(metin):
+    metin = metin.strip()
+    # Kod bloğu varsa temizle
+    metin = re.sub(r"^```(?:json)?\s*", "", metin)
+    metin = re.sub(r"\s*```$", "", metin)
+    bas = metin.find("{")
+    son = metin.rfind("}")
+    if bas != -1 and son != -1:
+        metin = metin[bas:son+1]
+    return json.loads(metin)
+
+def kategori_sorulari_uret(kat, haber_ozeti, modeller):
     prompt = f"""Sen Türkiye'nin en iyi futbol bilgi yarışması editörüsün.
 Kategori: {kat['ad']} ({kat['odak']})
 Güncel Futbol Gündemi Özeti:
@@ -73,7 +94,7 @@ KESİN KURALLAR:
 2. Cevaplar tek kelime veya en fazla iki kelimelik net futbolcu adı/soyadı, kulüp adı, teknik direktör, stadyum veya futbol terimi olmalıdır (Örnek: "ICARDI", "MOURINHO", "ANFIELD", "GALATASARAY", "HAT TRICK").
 3. Cevaplar TAMAMEN BÜYÜK HARF (Türkçe büyük harf: İ, I, Ğ, Ü, Ş, Ö, Ç) ve noktalama işaretsiz olmalıdır.
 4. Sorular kısa, net, akıcı ve güncel bilgileri de içeren futbol soruları olmalıdır.
-5. Sadece geçerli bir JSON objesi döndür, başka hiçbir açıklama yazma.
+5. Çıktı olarak SADECE geçerli bir JSON objesi ver, başına veya sonuna hiçbir açıklama ekleme.
 
 İstenen JSON formatı:
 {{
@@ -83,25 +104,40 @@ KESİN KURALLAR:
 }}"""
 
     url = "https://api.groq.com/openai/v1/chat/completions"
-    payload = {
-        "model": model_adi,
-        "messages": [{"role": "user", "content": prompt}],
-        "temperature": 0.4,
-        "response_format": {"type": "json_object"}
-    }
-    req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
-    with urllib.request.urlopen(req, timeout=60) as resp:
-        result = json.loads(resp.read().decode("utf-8"))
-        content = result["choices"][0]["message"]["content"]
-        parsed = json.loads(content)
-        return parsed.get("sorular", [])
+    son_hata = None
+    for model_adi in modeller:
+        try:
+            payload = {
+                "model": model_adi,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.4
+            }
+            req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=60) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+                content = result["choices"][0]["message"]["content"]
+                parsed = json_ayikla(content)
+                sorular = parsed.get("sorular", [])
+                if sorular:
+                    print(f"  -> {model_adi} ile {len(sorular)} soru uretildi.")
+                    return sorular
+        except urllib.error.HTTPError as e:
+            err_body = e.read().decode("utf-8", errors="ignore")
+            print(f"  -> {model_adi} atlandi ({e.code}): {err_body[:150]}")
+            son_hata = e
+        except Exception as e:
+            print(f"  -> {model_adi} atlandi: {e}")
+            son_hata = e
+    raise RuntimeError(f"Hicbir model soru uretemedi. Son hata: {son_hata}")
 
 def main():
     if not GROQ_API_KEY:
         raise ValueError("GROQ_API_KEY bulunamadi!")
-    model_adi = aktif_model_bul()
-    print(f"Kullanilan model: {model_adi}")
+    modeller = uygun_modelleri_getir()
+    print(f"Denenebilir modeller: {modeller}")
     haber_ozeti = guncel_haberleri_cek()
+    print(f"Cekilen haber sayisi: {len(haber_ozeti.splitlines())}")
+
     cikti = {
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
         "guncelleme_tarihi": datetime.utcnow().strftime("%d.%m.%Y %H:%M UTC"),
@@ -110,7 +146,7 @@ def main():
 
     for kat in KATEGORILER:
         print(f"Üretiliyor: {kat['ad']}...")
-        sorular = kategori_sorulari_uret(kat, haber_ozeti, model_adi)
+        sorular = kategori_sorulari_uret(kat, haber_ozeti, modeller)
         temiz_sorular = []
         for s in sorular:
             cevap = s.get("cevap", "").strip().upper()
