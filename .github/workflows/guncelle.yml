@@ -3,7 +3,7 @@ name: Futbol Sorularini Guncelle
 on:
   schedule:
     - cron: '0 6 * * 1,5' # Her Pazartesi ve Cuma sabah 09:00 (TSI) otomatik calisir
-  workflow_dispatch: # Istedigin an elle calistirma butonu
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -22,6 +22,7 @@ jobs:
 
       - name: Sorulari uret
         env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
         run: python soru_uret.py
 
