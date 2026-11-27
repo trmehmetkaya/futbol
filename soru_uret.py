@@ -1,11 +1,10 @@
-
 import os
 import json
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-GROQ_API_KEY = os.environ.get("GROQ_API_KEY")
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 
 KATEGORILER = [
     {"id": "super_lig", "ad": "Süper Lig", "odak": "Türkiye Süper Ligi güncel sezon maçları, yıldız futbolcular, teknik direktörler, stadyumlar ve derbi tarihi"},
@@ -28,7 +27,7 @@ def guncel_haberleri_cek():
     ]
     for url in rss_urls:
         try:
-            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+            req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
             with urllib.request.urlopen(req, timeout=10) as resp:
                 xml_data = resp.read()
                 root = ET.fromstring(xml_data)
@@ -76,7 +75,8 @@ KESİN KURALLAR:
         data=json.dumps(payload).encode("utf-8"),
         headers={
             "Authorization": f"Bearer {GROQ_API_KEY}",
-            "Content-Type": "application/json"
+            "Content-Type": "application/json",
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
         }
     )
     with urllib.request.urlopen(req, timeout=60) as resp:
@@ -86,6 +86,8 @@ KESİN KURALLAR:
         return parsed.get("sorular", [])
 
 def main():
+    if not GROQ_API_KEY:
+        raise ValueError("GROQ_API_KEY bulunamadi! Settings > Secrets > Actions altina ekleyin.")
     haber_ozeti = guncel_haberleri_cek()
     cikti = {
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
