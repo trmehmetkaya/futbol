@@ -1,4 +1,5 @@
 import os
+import re
 import time
 import json
 import urllib.request
@@ -6,7 +7,7 @@ import urllib.error
 import xml.etree.ElementTree as ET
 from datetime import datetime
 
-GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY", "").strip()
+OPENROUTER_API_KEY = os.environ.get("OPENROUTER_API_KEY", "").strip()
 DOSYA_ADI = "sorular.json"
 HARF_BASI_MAX_SORU = 40
 CALISMA_BASI_KATEGORI = 2
@@ -24,17 +25,51 @@ KATEGORILER = [
 
 HARFLER = ["A", "B", "C", "Ç", "D", "E", "F", "G", "H", "İ", "K", "L", "M", "N", "O", "Ö", "P", "R", "S", "Ş", "T", "U", "Ü", "V", "Y", "Z"]
 
+HEADERS = {
+    "Authorization": f"Bearer {OPENROUTER_API_KEY}",
+    "Content-Type": "application/json",
+    "HTTP-Referer": "https://github.com/trmehmetkaya/futbol",
+    "X-Title": "Futbol Bilgi Yarismasi"
+}
+
 def eski_veriyi_yukle():
     if os.path.exists(DOSYA_ADI):
         try:
             with open(DOSYA_ADI, "r", encoding="utf-8") as f:
                 veri = json.load(f)
-                if veri.get("motor") != "gemini_v2":
+                if veri.get("motor") != "openrouter_v1":
                     return {"kategoriler": {}}
                 return veri
         except Exception:
             pass
     return {"kategoriler": {}}
+
+def ucretsiz_modelleri_bul():
+    # OpenRouter'daki güncel ücretsiz ve güçlü modelleri otomatik çeker
+    oncelikli = [
+        "meta-llama/llama-3.3-70b-instruct:free",
+        "google/gemma-3-27b-it:free",
+        "deepseek/deepseek-chat-v3-0324:free",
+        "qwen/qwen-2.5-72b-instruct:free",
+        "openrouter/free"
+    ]
+    try:
+        req = urllib.request.Request("https://openrouter.ai/api/v1/models", headers=HEADERS)
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            ucretsizler = [
+                m["id"] for m in data.get("data", [])
+                if m["id"].endswith(":free") and "vision" not in m["id"] and "vl" not in m["id"]
+            ]
+            bulunan = [m for m in oncelikli if m in ucretsizler]
+            for m in ucretsizler:
+                if m not in bulunan and any(k in m for k in ["70b", "72b", "27b", "32b", "llama", "gemma", "deepseek", "qwen"]):
+                    bulunan.append(m)
+            if "openrouter/free" not in bulunan:
+                bulunan.append("openrouter/free")
+            return bulunan[:6]
+    except Exception:
+        return oncelikli
 
 def guncel_haberleri_cek():
     basliklar = []
@@ -50,63 +85,57 @@ def guncel_haberleri_cek():
                 for item in root.findall(".//item")[:5]:
                     title = item.find("title")
                     if title is not None and title.text:
-                        temiz = title.text.split(" - ")[0].strip()
-                        basliklar.append(temiz)
+                        basliklar.append(title.text.split(" - ")[0].strip())
         except Exception:
             pass
     return " | ".join(basliklar[:8])
 
-def gemini_cagir(prompt):
-    # Sadece yüksek doğruluklu ana modelleri dener, küçük/uydurmacı modelleri kullanmaz
-    modeller = ["gemini-3.8-flash", "gemini-3.8-pro", "gemini-2.5-flash"]
-    payload = {
-        "contents": [{"parts": [{"text": prompt}]}],
-        "generationConfig": {
-            "temperature": 0.15,
-            "responseMimeType": "application/json"
-        }
-    }
-    data_bytes = json.dumps(payload).encode("utf-8")
+def json_ayikla(metin):
+    metin = re.sub(r"<think>.*?</think>", "", metin, flags=re.DOTALL).strip()
+    metin = re.sub(r"^```(?:json)?\s*|\s*```$", "", metin.strip())
+    bas, son = metin.find("{"), metin.rfind("}")
+    if bas != -1 and son != -1:
+        metin = metin[bas:son+1]
+    return json.loads(metin)
 
+def llm_cagir(prompt, modeller):
+    url = "https://openrouter.ai/api/v1/chat/completions"
     for model_adi in modeller:
-        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model_adi}:generateContent?key={GEMINI_API_KEY}"
-        for _ in range(2):
-            try:
-                req = urllib.request.Request(url, data=data_bytes, headers={"Content-Type": "application/json"})
-                with urllib.request.urlopen(req, timeout=90) as resp:
-                    result = json.loads(resp.read().decode("utf-8"))
-                    text = result["candidates"][0]["content"]["parts"][0]["text"]
-                    return json.loads(text)
-            except urllib.error.HTTPError as e:
-                if e.code == 404:
-                    break
-                time.sleep(4)
-            except Exception:
-                time.sleep(3)
+        try:
+            payload = {
+                "model": model_adi,
+                "messages": [{"role": "user", "content": prompt}],
+                "temperature": 0.2
+            }
+            req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
+            with urllib.request.urlopen(req, timeout=75) as resp:
+                result = json.loads(resp.read().decode("utf-8"))
+                content = result["choices"][0]["message"]["content"]
+                parsed = json_ayikla(content)
+                if parsed:
+                    print(f"  -> Model basarili: {model_adi}")
+                    return parsed
+        except urllib.error.HTTPError as e:
+            err = e.read().decode("utf-8", errors="ignore")
+            print(f"  -> {model_adi} HTTP {e.code}: {err[:120]}")
+            time.sleep(2)
+        except Exception as e:
+            print(f"  -> {model_adi} hata: {e}")
+            time.sleep(2)
     return {}
 
-def sorulari_denetle(kat_ad, ham_sorular):
+def sorulari_denetle(kat_ad, ham_sorular, modeller):
     if not ham_sorular:
         return []
-    prompt = f"""Sen titiz bir futbol editörü ve doğruluk denetçisisin.
-Aşağıda "{kat_ad}" kategorisi için üretilmiş Passaparola soruları var.
-Her bir soruyu şu kriterlere göre acımasızca denetle ve SADECE %100 doğru olanları geri döndür:
-1. Futbol bilgisi gerçek mi? (Örn: Drogba Chelsea'de oynadı, Man Utd yazıyorsa SİL. Tüpraş Stadyumu'nun başında Ü harfi varsa SİL. Galatasaray stadı Cumhuriyet yazıyorsa SİL).
-2. Cevap gerçekten ilgili "harf" ile mi başlıyor? (Türkçe İ ve I farkına dikkat et).
-3. Soru metni ile cevap tam uyumlu mu? (Soru "soyadı nedir" deyip cevap "PEP GUARDIOLA" ise soruyu düzelt veya SİL).
-4. Cevap gerçek, anlamlı bir futbolcu, kulüp, teknik direktör, stadyum veya futbol terimi mi?
-
-Denetlenecek liste:
-{json.dumps(ham_sorular, ensure_ascii=False)}
-
-Sadece onaylanan temiz soruları aynı JSON yapısında döndür:
-{{"sorular": [{{"harf": "A", "soru": "...", "cevap": "..."}}]}}"""
-
-    denetlenmis = gemini_cagir(prompt)
+    prompt = f"""Sen titiz bir futbol editörüsün. "{kat_ad}" kategorisi için üretilen şu soruları kontrol et.
+Futbol bilgisi yanlış olan, uydurma isim/stat içeren veya cevap ilk harfi uyuşmayan maddeleri SİL. Sadece %100 doğru olanları bırak.
+Liste: {json.dumps(ham_sorular, ensure_ascii=False)}
+Sadece JSON döndür: {{"sorular": [{{"harf": "A", "soru": "...", "cevap": "..."}}]}}"""
+    denetlenmis = llm_cagir(prompt, modeller)
     return denetlenmis.get("sorular", ham_sorular)
 
-def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar):
-    gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
+def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller):
+    gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi/gazete sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
     yasakli_str = ", ".join(list(mevcut_cevaplar)[:40])
 
     prompt = f"""Sen Türkiye'nin en bilgili futbol ansiklopedisi yazarısın.
@@ -116,38 +145,35 @@ SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}). Başka ligle
 Şu harfler için Passaparola / Parolla sorusu üret: {', '.join(HARFLER)}
 
 KESİN KURALLAR:
-1. Yalnızca %100 kesin bildiğin, gerçek futbol tarihi ve güncel futbol bilgilerine dayalı sorular yaz.
-2. Bir harf için o kategoriye uygun gerçek ve net bir futbol cevabı aklına gelmiyorsa, ASLA kelime uydurma (örneğin kelimenin başına rastgele harf ekleme); o harfi atla.
-3. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır.
-4. Soru "soyadı nedir?" diye soruyorsa cevap sadece soyadı olmalı; tam ad soruyorsa "kimdir?" diye sorulmalıdır.
-5. Türkçe İ ve I harflerine kesinlikle uy: "İ" harfi için cevap "İ" ile başlamalı.
-6. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
-7. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
+1. Yalnızca %100 kesin bildiğin gerçek futbol tarihi ve güncel futbol bilgilerine dayalı sorular yaz. Emin olmadığın istatistiği veya kelimeyi ASLA uydurma.
+2. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır.
+3. Türkçe İ ve I harflerine uy: "İ" harfi için cevap "İ" ile başlamalı.
+4. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
+5. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
 
-JSON şeması:
-{{
-  "sorular": [
-    {{"harf": "A", "soru": "Net, tek cümlelik soru metni", "cevap": "CEVAP"}}
-  ]
-}}"""
+Sadece geçerli JSON döndür:
+{{"sorular": [{{"harf": "A", "soru": "Net, tek cümlelik soru", "cevap": "CEVAP"}}]}}"""
 
-    parsed = gemini_cagir(prompt)
+    parsed = llm_cagir(prompt, modeller)
     ham_liste = parsed.get("sorular", [])
-    print(f"  -> Ham uretim: {len(ham_liste)} soru. Hakem denetimi basliyor...")
-    onayli_liste = sorulari_denetle(kat["ad"], ham_liste)
-    print(f"  -> Denetim sonrasi onaylanan: {len(onayli_liste)} soru.")
-    return onayli_liste
+    print(f"  -> Ham uretim: {len(ham_liste)} soru. Hakem denetimi yapiliyor...")
+    onayli = sorulari_denetle(kat["ad"], ham_liste, modeller)
+    print(f"  -> Onaylanan: {len(onayli)} soru.")
+    return onayli
 
 def main():
-    if not GEMINI_API_KEY:
-        raise ValueError("GEMINI_API_KEY bulunamadi!")
+    if not OPENROUTER_API_KEY:
+        raise ValueError("OPENROUTER_API_KEY bulunamadi! Settings > Secrets > Actions altina ekleyin.")
+
+    modeller = ucretsiz_modelleri_bul()
+    print(f"Aktif ucretsiz modeller: {modeller}")
 
     eski_veri = eski_veriyi_yukle()
     haber_ozeti = guncel_haberleri_cek()
     bugun_str = datetime.utcnow().strftime("%Y-%m-%d")
 
     cikti = {
-        "motor": "gemini_v2",
+        "motor": "openrouter_v1",
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
         "guncelleme_tarihi": datetime.utcnow().strftime("%d.%m.%Y %H:%M UTC"),
         "kategoriler": {}
@@ -172,7 +198,7 @@ def main():
         mevcut_cevaplar = {s.get("cevap", "").strip().upper() for s in eski_sorular}
 
         print(f"Üretiliyor ({i+1}/{len(sirali_kategoriler)}): {kat['ad']} (Mevcut: {len(eski_sorular)})...")
-        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar)
+        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller)
 
         yeni_temiz = []
         eklenen = 0
