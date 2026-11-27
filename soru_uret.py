@@ -1,5 +1,4 @@
 import os
-import re
 import time
 import json
 import urllib.request
@@ -30,7 +29,6 @@ def eski_veriyi_yukle():
         try:
             with open(DOSYA_ADI, "r", encoding="utf-8") as f:
                 veri = json.load(f)
-                # Eski küçük modelin ürettiği hatalı ilk partiyi temizle
                 if veri.get("motor") != "gemini":
                     return {"kategoriler": {}}
                 return veri
@@ -59,7 +57,7 @@ def guncel_haberleri_cek():
     return " | ".join(basliklar[:8])
 
 def gemini_cagir(prompt):
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent?key={GEMINI_API_KEY}"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/gemini-3.8-flash:generateContent?key={GEMINI_API_KEY}"
     payload = {
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
@@ -90,7 +88,7 @@ SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}). Başka ligle
 KESİN DOĞRULUK VE KALİTE KURALLARI:
 1. Yalnızca %100 kesin bildiğin, gerçek futbol tarihi ve güncel futbol bilgilerine dayalı sorular yaz. Emin olmadığın sezon/gol kralı istatistiğini ASLA uydurma!
 2. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır (Örnek: "ICARDI", "ANFIELD", "GUARDIOLA", "BARCELONA", "OFSAYT", "MARACANA", "HAGİ", "ALEX DE SOUZA").
-3. Türkçe İ ve I harflerine kesinlikle uy: "İ" harfi için cevap "İ" ile başlamalı (Örn: İCARDİ değil ICARDI I ile başlar; İ harfi için İNTER, İSPANYA, İLHAN MANSIZ, İSMAİL KARTAL gibi gerçek İ ile başlayan cevaplar kullan).
+3. Türkçe İ ve I harflerine kesinlikle uy: "İ" harfi için cevap "İ" ile başlamalı (Örn: İNTER, İSPANYA, İLHAN MANSIZ, İSMAİL KARTAL gibi gerçek İ ile başlayan cevaplar kullan).
 4. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
 5. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
 
@@ -126,7 +124,6 @@ def main():
         "kategoriler": {}
     }
 
-    # Önce tüm kategorilerin mevcut verisini yükle
     for kat in KATEGORILER:
         kat_id = kat["id"]
         eski_sorular = eski_veri.get("kategoriler", {}).get(kat_id, {}).get("sorular", [])
@@ -135,7 +132,6 @@ def main():
             "sorular": eski_sorular
         }
 
-    # En az sorusu olan 4 kategoriyi seç (böylece 2 çalıştırmada 8 kategori eksiksiz dolar)
     sirali_kategoriler = sorted(
         KATEGORILER,
         key=lambda k: len(cikti["kategoriler"][k["id"]]["sorular"])
