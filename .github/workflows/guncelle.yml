@@ -1,0 +1,33 @@
+name: Futbol Sorularini Guncelle
+
+on:
+  schedule:
+    - cron: '0 6 * * 1,5' # Her Pazartesi ve Cuma sabah 09:00 (TSI) otomatik calisir
+  workflow_dispatch: # Istedigin an elle calistirma butonu
+
+permissions:
+  contents: write
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu cek
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Sorulari uret
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python soru_uret.py
+
+      - name: Degisiklikleri kaydet
+        run: |
+          git config user.name "Futbol Bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add sorular.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Guncel futbol sorulari eklendi" && git push)
