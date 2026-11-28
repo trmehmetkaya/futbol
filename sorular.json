@@ -1,39 +1,222 @@
 {
-  "motor": "openrouter_v3",
-  "versiyon": "2026.11.28.0946",
-  "guncelleme_tarihi": "28.11.2026 09:46 UTC",
-  "kategoriler": {
-    "super_lig": {
-      "ad": "Süper Lig",
-      "sorular": []
+  "versiyon": "1.0.0",
+  "guncelleme_tarihi": "2026-11-28",
+  "sorular": [
+    {
+      "id": "tr_001",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "Süper Lig tarihinde bir sezonu hiç mağlubiyet almadan (namağlup) tamamlayan tek takım hangisidir?",
+      "secenekler": ["Galatasaray", "Beşiktaş", "Fenerbahçe", "Trabzonspor"],
+      "dogru": "Beşiktaş",
+      "aciklama": "Beşiktaş, 1991-92 sezonunda Gordon Milne yönetiminde 30 maçta 23 galibiyet ve 7 beraberlikle namağlup şampiyon oldu."
     },
-    "premier_lig": {
-      "ad": "İngiltere Premier Lig",
-      "sorular": []
+    {
+      "id": "tr_002",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Fenerbahçe, 2007-08 UEFA Şampiyonlar Ligi çeyrek finalinde hangi İngiliz ekibine elendi?",
+      "secenekler": ["Arsenal", "Liverpool", "Chelsea", "Manchester United"],
+      "dogru": "Chelsea",
+      "aciklama": "Kadıköy'de 2-1 kazanan Fenerbahçe, Stamford Bridge'deki rövanşı 2-0 kaybederek yarı finalin eşiğinden döndü."
     },
-    "la_liga": {
-      "ad": "İspanya LaLiga",
-      "sorular": []
+    {
+      "id": "tr_003",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "1972 yılında Sakarya'da doğdum, santrfor olarak oynadım.",
+        "2002 Dünya Kupası'nda Güney Kore'ye 11. saniyede turnuva tarihinin en hızlı golünü attım.",
+        "A Milli Takım formasıyla 51 gol atarak tüm zamanların gol rekorunu kırdım."
+      ],
+      "secenekler": ["Hakan Şükür", "Burak Yılmaz", "Tanju Çolak", "Nihat Kahveci"],
+      "dogru": "Hakan Şükür",
+      "aciklama": "Hakan Şükür, Süper Lig (249 gol) ve A Milli Takım (51 gol) tarihinin en golcü oyuncusudur."
     },
-    "serie_a": {
-      "ad": "İtalya Serie A",
-      "sorular": []
+    {
+      "id": "tr_004",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Euro 2008'de Türkiye'nin Çek Cumhuriyeti'ni 2-0'dan gelip 3-2 yendiği unutulmaz maçta son iki golü kim attı?",
+      "secenekler": ["Arda Turan", "Semih Şentürk", "Nihat Kahveci", "Tuncay Şanlı"],
+      "dogru": "Nihat Kahveci",
+      "aciklama": "Arda Turan skoru 2-1'e getirdikten sonra Nihat Kahveci 87. ve 89. dakikalarda attığı gollerle tarihi geri dönüşü tamamladı."
     },
-    "bundesliga": {
-      "ad": "Almanya Bundesliga",
-      "sorular": []
+    {
+      "id": "tr_005",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Galatasaray'ın 2000 UEFA Kupası finalinde Arsenal'i penaltılarla mağlup ettiği maçta kupayı getiren son penaltıyı kim gole çevirdi?",
+      "secenekler": ["Gheorghe Hagi", "Gheorghe Popescu", "Ergün Penbe", "Hakan Şükür"],
+      "dogru": "Gheorghe Popescu",
+      "aciklama": "Kopenhag'daki finalde Gheorghe Popescu'nun penaltısı Galatasaray'a Türkiye'nin ilk Avrupa kupasını getirdi."
     },
-    "ligue_1": {
-      "ad": "Fransa Ligue 1",
-      "sorular": []
+    {
+      "id": "tr_006",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Kariyerimde hem Real Madrid hem Barcelona formaları giydim.",
+        "Sol ayağım ve frikiklerimle tanındım, 'Karpatların Maradonası' lakabını aldım.",
+        "Galatasaray'ın 2000 UEFA Kupası zaferinin saha içi lideriydim."
+      ],
+      "secenekler": ["Gheorghe Hagi", "Gheorghe Popescu", "Alex de Souza", "Wesley Sneijder"],
+      "dogru": "Gheorghe Hagi",
+      "aciklama": "Rumen efsane Hagi, İspanya'nın iki devinde oynadıktan sonra 1996-2001 arasında Galatasaray'da tarih yazdı."
     },
-    "avrupa_kupalari": {
-      "ad": "Avrupa Geceleri",
-      "sorular": []
+    {
+      "id": "tr_007",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2025-26 Süper Lig sezonunu şampiyon tamamlayarak üst üste dördüncü, toplamda 26. şampiyonluğuna ulaşan kulüp hangisidir?",
+      "secenekler": ["Fenerbahçe", "Galatasaray", "Beşiktaş", "Trabzonspor"],
+      "dogru": "Galatasaray",
+      "aciklama": "Galatasaray, 9 Mayıs 2026'da Antalyaspor'u 4-2 mağlup ederek bitime bir hafta kala 26. lig şampiyonluğunu ilan etti."
     },
-    "milli_turnuvalar": {
-      "ad": "Dünya & Uluslar Kupası",
-      "sorular": []
+    {
+      "id": "tr_008",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "Fenerbahçe'nin Aralık 2004'te Şampiyonlar Ligi'nde Manchester United'ı Kadıköy'de 3-0 yendiği maçta hat-trick yapan futbolcu kimdir?",
+      "secenekler": ["Pierre van Hooijdonk", "Alex de Souza", "Tuncay Şanlı", "Mert Nobre"],
+      "dogru": "Tuncay Şanlı",
+      "aciklama": "Tuncay Şanlı, Manchester United ağlarına üç gol birden göndererek Şampiyonlar Ligi tarihinde hat-trick yapan ilk Türk futbolculardan biri oldu."
+    },
+    {
+      "id": "tr_009",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "UEFA Şampiyonlar Ligi finalinde sahaya çıkan ilk Türk futbolcu kimdir?",
+      "secenekler": ["Hamit Altıntop", "Yıldıray Baştürk", "Nuri Şahin", "Arda Turan"],
+      "dogru": "Yıldıray Baştürk",
+      "aciklama": "Yıldıray Baştürk, 2002 yılında Bayer Leverkusen formasıyla Real Madrid'e karşı oynanan finalde ilk 11'de sahaya çıktı."
+    },
+    {
+      "id": "tr_010",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 4,
+      "soru": "1959 yılında başlayan Milli Lig (Süper Lig) tarihinin ilk resmi golünü hangi futbolcu atmıştır?",
+      "secenekler": ["Metin Oktay", "Lefter Küçükandonyadis", "Özcan Altuğ", "Can Bartu"],
+      "dogru": "Özcan Altuğ",
+      "aciklama": "İzmirsporlu Özcan Altuğ, 21 Şubat 1959'da Beykoz'a attığı golle Süper Lig tarihinin ilk golcüsü oldu."
+    },
+    {
+      "id": "tr_011",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 3,
+      "ipuclari": [
+        "1987-88 sezonunda Süper Lig'de tek sezonda 39 gol atarak rekor kırdım.",
+        "Bu performansla Avrupa Altın Ayakkabı ödülünü kazanan ilk ve tek Türk futbolcu oldum.",
+        "Samsunspor, Galatasaray ve Fenerbahçe formalarıyla gol krallıkları yaşadım."
+      ],
+      "secenekler": ["Tanju Çolak", "Metin Oktay", "Aykut Kocaman", "Feyyaz Uçar"],
+      "dogru": "Tanju Çolak",
+      "aciklama": "Tanju Çolak'ın 39 gollük rekoru ve Avrupa Altın Ayakkabı başarısı Türk futbol tarihine geçmiştir."
+    },
+    {
+      "id": "wd_001",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2026 FIFA Dünya Kupası finalinde Arjantin'i uzatmalarda 1-0 yenerek şampiyon olan ülke hangisidir?",
+      "secenekler": ["Fransa", "İspanya", "İngiltere", "Brezilya"],
+      "dogru": "İspanya",
+      "aciklama": "19 Temmuz 2026'da MetLife Stadyumu'nda oynanan finalde İspanya, 106. dakikada Ferran Torres'in golüyle kupayı kazandı."
+    },
+    {
+      "id": "wd_002",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2025-26 UEFA Şampiyonlar Ligi finalinde Arsenal'i penaltılarla mağlup ederek üst üste ikinci kez kupayı kazanan kulüp hangisidir?",
+      "secenekler": ["Real Madrid", "Paris Saint-Germain", "Manchester City", "Bayern Münih"],
+      "dogru": "Paris Saint-Germain",
+      "aciklama": "Budapeşte'deki Puskás Arena'da normal ve uzatma süresi 1-1 biten finali PSG penaltılarda 4-3 kazandı."
+    },
+    {
+      "id": "wd_003",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "UEFA Şampiyonlar Ligi'ni üç farklı kulüple (Ajax, Real Madrid ve Milan) kazanan tek futbolcu kimdir?",
+      "secenekler": ["Cristiano Ronaldo", "Clarence Seedorf", "Toni Kroos", "Samuel Eto'o"],
+      "dogru": "Clarence Seedorf",
+      "aciklama": "Hollandalı yıldız Clarence Seedorf, 1995 (Ajax), 1998 (Real Madrid) ve 2003-2007 (Milan) finallerinde kupayı kaldırdı."
+    },
+    {
+      "id": "wd_004",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 3,
+      "ipuclari": [
+        "1978'de Polonya'da doğdum ama Almanya Milli Takımı formasıyla efsaneleştim.",
+        "Gol sevinçlerimde attığım taklalarla hafızalara kazındım.",
+        "16 golle FIFA Dünya Kupası tarihinin en çok gol atan futbolcusuyum."
+      ],
+      "secenekler": ["Miroslav Klose", "Thomas Müller", "Lukas Podolski", "Gerd Müller"],
+      "dogru": "Miroslav Klose",
+      "aciklama": "Miroslav Klose, 2014 Dünya Kupası'nda Brezilya'ya attığı golle Ronaldo'nun 15 gollük rekorunu kırdı."
+    },
+    {
+      "id": "wd_005",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "1992 Avrupa Şampiyonası'na son anda Yugoslavya'nın yerine davet edilip sürpriz şekilde şampiyon olan ülke hangisidir?",
+      "secenekler": ["İsveç", "Yunanistan", "Danimarka", "Çekoslovakya"],
+      "dogru": "Danimarka",
+      "aciklama": "Tatilden çağrılan Danimarka kadrosu, finalde Almanya'yı 2-0 yenerek futbol tarihinin en büyük sürprizlerinden birini gerçekleştirdi."
+    },
+    {
+      "id": "wd_006",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 4,
+      "soru": "Kendi ülke liginde kazandığı şampiyonluk sayısından (1) daha fazla Avrupa Şampiyon Kulüpler Kupası (2) kazanan tek kulüp hangisidir?",
+      "secenekler": ["Aston Villa", "Nottingham Forest", "Feyenoord", "Hamburger SV"],
+      "dogru": "Nottingham Forest",
+      "aciklama": "Brian Clough yönetimindeki Nottingham Forest, 1978'de tek İngiltere lig şampiyonluğunu aldıktan sonra 1979 ve 1980'de üst üste iki Avrupa kupası kazandı."
+    },
+    {
+      "id": "wd_007",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "İspanya LaLiga'da sezonun en çok gol atan oyuncusuna verilen 'Pichichi' ödülünün yanı sıra, İtalyan medyasında 'FC Hollywood' lakabıyla anılan Alman kulübü hangisidir?",
+      "secenekler": ["Borussia Dortmund", "Bayern Münih", "Bayer Leverkusen", "Schalke 04"],
+      "dogru": "Bayern Münih",
+      "aciklama": "Bayern Münih, 1990'larda saha dışı magazin ve soyunma odası gündemleri nedeniyle 'FC Hollywood' lakabını almıştır."
+    },
+    {
+      "id": "wd_008",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 4,
+      "soru": "1986 Şampiyon Kulüpler Kupası finalinde Barcelona'yı penaltılarla yenerek kupayı müzesine götüren tek Rumen kulübü hangisidir?",
+      "secenekler": ["Dinamo Bükreş", "Steaua Bükreş", "CFR Cluj", "Rapid Bükreş"],
+      "dogru": "Steaua Bükreş",
+      "aciklama": "Sevilla'daki finalde kaleci Helmuth Duckadam Barcelona'nın dört penaltısını da kurtararak tarihe geçti."
+    },
+    {
+      "id": "wd_009",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2025 UEFA Avrupa Ligi finalinde Manchester United'ı 1-0 yenerek kupayı kazanan İngiliz kulübü hangisidir?",
+      "secenekler": ["Chelsea", "Tottenham Hotspur", "Aston Villa", "West Ham United"],
+      "dogru": "Tottenham Hotspur",
+      "aciklama": "Tottenham Hotspur, 2025 finalinde Manchester United'ı tek golle geçerek uzun süren kupa hasretini noktaladı."
     }
-  }
+  ]
 }
