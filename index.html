@@ -1,0 +1,1881 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Futbol Arenası" />
+  <meta name="theme-color" content="#071A14" />
+  <title>Futbol Bilgi Arenası</title>
+  <link id="apple-icon" rel="apple-touch-icon" href="" />
+  <link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23071A14'/%3E%3Cpath d='M32 8L52 16V31C52 44 43.4 53.6 32 58C20.6 53.6 12 44 12 31V16L32 8Z' fill='%230E1B2A' stroke='%23F5C451' stroke-width='4'/%3E%3Ccircle cx='32' cy='31' r='10' fill='none' stroke='%2322C55E' stroke-width='3'/%3E%3Cpolygon points='32,24 34.5,29 40,29.5 35.8,33 37,38.5 32,35.5 27,38.5 28.2,33 24,29.5 29.5,29' fill='%23F5C451'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #071A14;
+      --bg-grad-top: #0A251C;
+      --surface: #0E1B2A;
+      --surface-2: #14263A;
+      --border: rgba(255, 255, 255, 0.09);
+      --border-gold: rgba(245, 196, 81, 0.45);
+      --gold: #F5C451;
+      --gold-dark: #D9A226;
+      --green: #22C55E;
+      --green-bg: rgba(34, 197, 94, 0.16);
+      --red: #EF4444;
+      --red-bg: rgba(239, 68, 68, 0.16);
+      --blue: #38BDF8;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --radius: 18px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+    }
+
+    html, body {
+      height: 100%;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      overflow-x: hidden;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 50% -10%, rgba(34, 197, 94, 0.16), transparent 55%),
+        radial-gradient(circle at 50% 45%, rgba(245, 196, 81, 0.05), transparent 60%),
+        var(--bg);
+      display: flex;
+      justify-content: center;
+    }
+
+    #app {
+      width: 100%;
+      max-width: 460px;
+      min-height: 100dvh;
+      padding: calc(12px + var(--safe-top)) 16px calc(18px + var(--safe-bottom));
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .screen {
+      display: none;
+      flex-direction: column;
+      flex: 1;
+      gap: 12px;
+      animation: fadeIn 0.2s ease-out;
+    }
+    .screen.active {
+      display: flex;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .brand-icon {
+      width: 42px;
+      height: 42px;
+      flex-shrink: 0;
+    }
+    .brand-title {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: 0.4px;
+      line-height: 1.1;
+    }
+    .brand-sub {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .icon-btn {
+      width: 42px;
+      height: 42px;
+      border-radius: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      font-size: 18px;
+      transition: transform 0.1s, background 0.15s;
+    }
+    .icon-btn:active { transform: scale(0.95); background: var(--surface-2); }
+
+    /* Hero Card */
+    .hero-card {
+      background: linear-gradient(155deg, #122336 0%, #0D1A28 100%);
+      border: 1px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    }
+    .level-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .level-left {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .level-medal {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(245, 196, 81, 0.14);
+      border: 1.5px solid var(--gold);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+      flex-shrink: 0;
+    }
+    .level-title {
+      font-size: 14px;
+      font-weight: 700;
+    }
+    .level-xp {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 1px;
+    }
+    .pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      letter-spacing: 0.3px;
+      white-space: nowrap;
+    }
+    .pill-green { background: var(--green-bg); color: var(--green); border: 1px solid rgba(34,197,94,0.3); }
+    .pill-gold { background: rgba(245,196,81,0.14); color: var(--gold); border: 1px solid rgba(245,196,81,0.32); }
+    .pill-blue { background: rgba(56,189,248,0.14); color: var(--blue); border: 1px solid rgba(56,189,248,0.3); }
+    .pill-red { background: var(--red-bg); color: var(--red); border: 1px solid rgba(239,68,68,0.32); }
+
+    .xp-track {
+      width: 100%;
+      height: 7px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .xp-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold-dark), var(--gold));
+      border-radius: 999px;
+      transition: width 0.35s ease;
+    }
+    .hero-copy-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .hero-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--green);
+      letter-spacing: 0.7px;
+      margin-bottom: 4px;
+    }
+    .hero-desc {
+      font-size: 13px;
+      color: #CBD5E1;
+      line-height: 1.4;
+    }
+    .btn-primary {
+      width: 100%;
+      border: none;
+      border-radius: 14px;
+      padding: 15px 18px;
+      background: linear-gradient(180deg, #F8CD64 0%, #EAB32E 100%);
+      color: #08121B;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      box-shadow: 0 6px 18px rgba(245, 196, 81, 0.25);
+      transition: transform 0.1s;
+    }
+    .btn-primary:active { transform: scale(0.98); }
+
+    .btn-secondary {
+      width: 100%;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 13px 16px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: transform 0.1s, background 0.15s;
+    }
+    .btn-secondary:active { transform: scale(0.98); background: var(--surface-2); }
+
+    /* 2x2 Grid */
+    .mode-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      flex: 1;
+    }
+    .mode-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 15px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.12s, border-color 0.15s;
+      min-height: 136px;
+    }
+    .mode-card:active { transform: scale(0.97); border-color: var(--border-gold); }
+    .mode-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .mode-ico {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: rgba(255,255,255,0.05);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 17px;
+    }
+    .mode-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+    .mode-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.3;
+    }
+    .mode-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-top: 2px;
+    }
+    .mode-foot.blue { color: var(--blue); }
+    .mode-foot.green { color: var(--green); }
+
+    /* Bottom Stats Row */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 12px 8px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 3px;
+    }
+    .stat-val {
+      font-size: 20px;
+      font-weight: 800;
+    }
+    .stat-val.green { color: var(--green); }
+    .stat-val.gold { color: var(--gold); }
+    .stat-lbl {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.4px;
+    }
+
+    /* iOS PWA Tip Banner */
+    .pwa-tip {
+      background: rgba(245, 196, 81, 0.09);
+      border: 1px solid rgba(245, 196, 81, 0.28);
+      border-radius: 13px;
+      padding: 9px 12px;
+      font-size: 12px;
+      color: #E2E8F0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      line-height: 1.35;
+    }
+    .pwa-tip button {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 16px;
+      padding: 2px 6px;
+      cursor: pointer;
+    }
+
+    /* Quiz Topbar */
+    .quiz-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+    }
+    .quiz-left, .quiz-right {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .chip {
+      height: 36px;
+      padding: 0 11px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-size: 13px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .chip-back {
+      width: 36px;
+      padding: 0;
+      cursor: pointer;
+      color: var(--text);
+    }
+    .chip-timer {
+      background: rgba(34, 197, 94, 0.14);
+      border-color: rgba(34, 197, 94, 0.35);
+      color: var(--green);
+      min-width: 62px;
+    }
+    .chip-timer.warn {
+      background: var(--red-bg);
+      border-color: rgba(239, 68, 68, 0.45);
+      color: var(--red);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 5px;
+      background: rgba(255,255,255,0.08);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, #22C55E, #4ADE80);
+      transition: width 0.25s linear;
+    }
+
+    .score-joker-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .live-score {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--gold);
+    }
+    .live-score span {
+      font-size: 11px;
+      color: var(--muted);
+      font-weight: 700;
+      margin-left: 3px;
+    }
+    .joker-group {
+      display: flex;
+      gap: 6px;
+    }
+    .joker-btn {
+      height: 34px;
+      padding: 0 10px;
+      border-radius: 10px;
+      background: var(--surface);
+      border: 1px solid var(--border-gold);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+    .joker-btn:active { transform: scale(0.95); }
+    .joker-btn:disabled {
+      opacity: 0.32;
+      border-color: var(--border);
+      color: var(--muted);
+      cursor: not-allowed;
+    }
+
+    /* Question Card */
+    .q-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .q-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .stars { color: var(--gold); font-size: 13px; letter-spacing: 1px; }
+    .stars .dim { opacity: 0.25; }
+    .q-text {
+      font-size: 16.5px;
+      font-weight: 700;
+      line-height: 1.45;
+      color: #F8FAFC;
+    }
+
+    /* Ben Kimim Clues */
+    .bk-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .bk-title {
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--gold);
+      letter-spacing: 0.5px;
+    }
+    .clue-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .clue-item {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.09);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      font-size: 14px;
+      line-height: 1.4;
+      animation: fadeIn 0.2s ease-out;
+    }
+    .clue-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(245,196,81,0.16);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .btn-clue {
+      border: 1px dashed var(--border-gold);
+      background: rgba(245, 196, 81, 0.08);
+      color: var(--gold);
+      border-radius: 12px;
+      padding: 10px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+    }
+    .btn-clue:active { transform: scale(0.98); }
+
+    /* Options */
+    .options {
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .opt-btn {
+      width: 100%;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      color: var(--text);
+      font-size: 14.5px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      cursor: pointer;
+      text-align: left;
+      transition: transform 0.08s, border-color 0.15s, background 0.15s;
+    }
+    .opt-btn:active:not(:disabled) { transform: scale(0.985); }
+    .opt-btn:disabled { cursor: default; }
+    .opt-letter {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: rgba(255,255,255,0.07);
+      color: #CBD5E1;
+      font-size: 13px;
+      font-weight: 800;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .opt-text { flex: 1; line-height: 1.3; }
+    .opt-btn.eliminated { opacity: 0.25; text-decoration: line-through; }
+    .opt-btn.correct {
+      background: var(--green-bg);
+      border-color: var(--green);
+    }
+    .opt-btn.correct .opt-letter {
+      background: var(--green);
+      color: #052010;
+    }
+    .opt-btn.wrong {
+      background: var(--red-bg);
+      border-color: var(--red);
+    }
+    .opt-btn.wrong .opt-letter {
+      background: var(--red);
+      color: #fff;
+    }
+
+    /* Feedback Card */
+    .feedback-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px;
+      display: none;
+      flex-direction: column;
+      gap: 10px;
+      animation: fadeIn 0.2s ease-out;
+    }
+    .feedback-card.show { display: flex; }
+    .feedback-card.ok { border-color: rgba(34, 197, 94, 0.55); }
+    .feedback-card.bad { border-color: rgba(239, 68, 68, 0.55); }
+    .fb-title {
+      font-size: 12.5px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .fb-title.ok { color: var(--green); }
+    .fb-title.bad { color: var(--red); }
+    .fb-desc {
+      font-size: 13px;
+      color: #CBD5E1;
+      line-height: 1.45;
+    }
+
+    /* Sub-pages (Categories, Duel, Stats, Result) */
+    .page-header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 4px;
+    }
+    .page-title {
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .cat-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .cat-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      color: var(--text);
+      text-align: left;
+    }
+    .cat-card:active { border-color: var(--border-gold); transform: scale(0.985); }
+    .cat-name { font-size: 15px; font-weight: 800; }
+    .cat-meta { font-size: 12px; color: var(--muted); margin-top: 3px; }
+
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .input-row {
+      display: flex;
+      gap: 8px;
+    }
+    .text-input {
+      flex: 1;
+      background: #08121B;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 13px;
+      color: var(--text);
+      font-size: 13.5px;
+      outline: none;
+      user-select: text;
+    }
+    .text-input:focus { border-color: var(--gold); }
+    .btn-small {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--gold);
+      border-radius: 12px;
+      padding: 0 12px;
+      font-size: 12.5px;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    /* VS Card */
+    .vs-card {
+      background: linear-gradient(150deg, #132539, #0C1826);
+      border: 1.5px solid var(--border-gold);
+      border-radius: var(--radius);
+      padding: 16px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 10px;
+    }
+    .vs-score { font-size: 26px; font-weight: 900; }
+    .vs-lbl { font-size: 11px; color: var(--muted); font-weight: 700; letter-spacing: 0.6px; }
+    .vs-badge { font-size: 15px; font-weight: 900; color: var(--gold); }
+
+    .bar-row {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+    .bar-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12.5px;
+    }
+
+    .toast {
+      position: fixed;
+      bottom: calc(24px + var(--safe-bottom));
+      left: 50%;
+      transform: translateX(-50%) translateY(20px);
+      background: #0F2940;
+      border: 1px solid var(--border-gold);
+      color: var(--text);
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      z-index: 100;
+      max-width: 90%;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.45);
+    }
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+  </style>
+</head>
+<body>
+  <div id="app">
+    <!-- ==================== HOME SCREEN ==================== -->
+    <section id="screen-home" class="screen active">
+      <div class="topbar">
+        <div class="brand">
+          <svg class="brand-icon" viewBox="0 0 64 64" fill="none">
+            <path d="M32 5L54 14V31C54 45 44.5 55.2 32 60C19.5 55.2 10 45 10 31V14L32 5Z" fill="#0E1B2A" stroke="#F5C451" stroke-width="3.5"/>
+            <circle cx="32" cy="31" r="11" stroke="#22C55E" stroke-width="3"/>
+            <polygon points="32,23 34.6,28.4 40.5,29 36,33 37.3,38.8 32,35.7 26.7,38.8 28,33 23.5,29 29.4,28.4" fill="#F5C451"/>
+          </svg>
+          <div>
+            <div class="brand-title">FUTBOL BİLGİ ARENASI</div>
+            <div class="brand-sub">Türk &amp; Dünya Futbolu Bilgi Arenası</div>
+          </div>
+        </div>
+        <button class="icon-btn" onclick="openStats()" title="İstatistikler">📊</button>
+      </div>
+
+      <div id="pwa-tip" class="pwa-tip" style="display:none;">
+        <span>📲 <b>iPhone ipucu:</b> Safari'de <b>Paylaş → Ana Ekrana Ekle</b> ile tam ekran uygulama gibi oyna.</span>
+        <button onclick="dismissPwaTip()">✕</button>
+      </div>
+
+      <div class="hero-card">
+        <div class="level-row">
+          <div class="level-left">
+            <div class="level-medal">🏅</div>
+            <div>
+              <div class="level-title" id="home-rank">SEVİYE 1 • Amatör Küme</div>
+              <div class="level-xp" id="home-xp-text">0 / 500 XP</div>
+            </div>
+          </div>
+          <span class="pill pill-green" id="home-best-hm">REKOR 0</span>
+        </div>
+        <div class="xp-track"><div class="xp-fill" id="home-xp-bar" style="width:0%"></div></div>
+        <div class="hero-copy-row">
+          <div>
+            <div class="hero-kicker">STADYUM IŞIKLARI YANDI</div>
+            <div class="hero-desc">10 soruluk karma maçta kombo serini yakala, futbol bilgini kanıtla.</div>
+          </div>
+          <svg width="48" height="48" viewBox="0 0 48 48" style="flex-shrink:0">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="#F5C451" stroke-width="2.5"/>
+            <polygon points="24,14 33,20.5 29.5,31 18.5,31 15,20.5" fill="#22C55E" fill-opacity="0.22" stroke="#22C55E" stroke-width="2"/>
+            <line x1="24" y1="4" x2="24" y2="14" stroke="#F5C451" stroke-width="2"/>
+            <line x1="43" y1="18" x2="33" y2="20.5" stroke="#F5C451" stroke-width="2"/>
+            <line x1="36" y1="40" x2="29.5" y2="31" stroke="#F5C451" stroke-width="2"/>
+            <line x1="12" y1="40" x2="18.5" y2="31" stroke="#F5C451" stroke-width="2"/>
+            <line x1="5" y1="18" x2="15" y2="20.5" stroke="#F5C451" stroke-width="2"/>
+          </svg>
+        </div>
+        <button class="btn-primary" onclick="startQuickMatch()">HIZLI MAÇ BAŞLAT →</button>
+      </div>
+
+      <div class="mode-grid">
+        <button class="mode-card" onclick="startBenKimim()">
+          <div class="mode-head">
+            <div class="mode-ico">🕵️</div>
+            <span class="pill pill-gold">3 İPUCU</span>
+          </div>
+          <div>
+            <div class="mode-name">Ben Kimim?</div>
+            <div class="mode-sub" id="home-bk-meta">Efsane oyuncular • 3 ipucu</div>
+          </div>
+          <div class="mode-foot"><span id="home-best-bk">Rekor: 0</span><span>→</span></div>
+        </button>
+
+        <button class="mode-card" onclick="startTimeAttack()">
+          <div class="mode-head">
+            <div class="mode-ico">⏱️</div>
+            <span class="pill pill-green">90 SN</span>
+          </div>
+          <div>
+            <div class="mode-name">Zamana Karşı</div>
+            <div class="mode-sub">90 sn • +3sn / -5sn</div>
+          </div>
+          <div class="mode-foot green"><span id="home-best-ta">Rekor: 0</span><span>→</span></div>
+        </button>
+
+        <button class="mode-card" onclick="openCategories()">
+          <div class="mode-head">
+            <div class="mode-ico">🏟️</div>
+            <span class="pill pill-blue">ÖZEL LİG</span>
+          </div>
+          <div>
+            <div class="mode-name">Kategori Arenası</div>
+            <div class="mode-sub" id="home-cat-count">Lig &amp; tema seçimi</div>
+          </div>
+          <div class="mode-foot blue"><span id="home-pool-count">Yükleniyor...</span><span>→</span></div>
+        </button>
+
+        <button class="mode-card" onclick="openDuel()">
+          <div class="mode-head">
+            <div class="mode-ico">⚔️</div>
+            <span class="pill pill-gold">DÜELLO</span>
+          </div>
+          <div>
+            <div class="mode-name">Meydan Oku</div>
+            <div class="mode-sub">Aynı 10 soruda arkadaşınla kapış</div>
+          </div>
+          <div class="mode-foot"><span>Kod Gir / Başlat</span><span>→</span></div>
+        </button>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-val" id="stat-matches">0</div>
+          <div class="stat-lbl">TOPLAM MAÇ</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val green" id="stat-acc">%0</div>
+          <div class="stat-lbl">İSABET</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="stat-streak">0x</div>
+          <div class="stat-lbl">EN İYİ SERİ</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUIZ SCREEN ==================== -->
+    <section id="screen-quiz" class="screen">
+      <div class="quiz-top">
+        <div class="quiz-left">
+          <button class="chip chip-back" onclick="confirmExitQuiz()">←</button>
+          <div class="chip" id="quiz-progress-chip">1/10</div>
+          <div class="chip" id="quiz-hearts">❤️❤️❤️</div>
+        </div>
+        <div class="quiz-right">
+          <div class="chip" id="quiz-combo">⚡ x1</div>
+          <div class="chip chip-timer" id="quiz-timer">⏱ 20s</div>
+        </div>
+      </div>
+
+      <div class="progress-track"><div class="progress-fill" id="quiz-bar" style="width:100%"></div></div>
+
+      <div class="score-joker-row">
+        <div class="live-score"><span id="quiz-score-val" style="font-size:22px;color:var(--gold);margin:0">0</span><span>PUAN</span></div>
+        <div class="joker-group">
+          <button class="joker-btn" id="btn-joker-50" onclick="useFiftyFifty()">50:50 (<span id="cnt-50">2</span>)</button>
+          <button class="joker-btn" id="btn-joker-time" onclick="useExtraTime()">+10s (<span id="cnt-time">2</span>)</button>
+        </div>
+      </div>
+
+      <div class="q-card">
+        <div class="q-meta">
+          <span class="pill pill-gold" id="q-cat-pill">Süper Lig</span>
+          <span class="stars" id="q-stars">★★<span class="dim">★★</span></span>
+        </div>
+
+        <!-- Classic Question View -->
+        <div id="classic-block">
+          <div class="q-text" id="q-text"></div>
+        </div>
+
+        <!-- Ben Kimim View -->
+        <div id="bk-block" style="display:none; flex-direction:column; gap:10px;">
+          <div class="bk-header">
+            <div class="bk-title">BEN KİMİM?</div>
+            <span class="pill pill-green" id="bk-reward-pill">ÖDÜL: 300 PUAN</span>
+          </div>
+          <div class="clue-list" id="bk-clues"></div>
+          <button class="btn-clue" id="btn-next-clue" onclick="revealNextClue()">+ Sonraki İpucunu Aç</button>
+        </div>
+      </div>
+
+      <div class="options" id="options-box"></div>
+
+      <div class="feedback-card" id="feedback-card">
+        <div class="fb-title" id="fb-title">DOĞRU CEVAP</div>
+        <div class="fb-desc" id="fb-desc"></div>
+        <button class="btn-primary" id="btn-next-q" onclick="nextQuestion()">SONRAKİ SORU →</button>
+      </div>
+    </section>
+
+    <!-- ==================== CATEGORIES SCREEN ==================== -->
+    <section id="screen-categories" class="screen">
+      <div class="page-header">
+        <button class="chip chip-back" onclick="showScreen('home')">←</button>
+        <div class="page-title">Kategori Arenası</div>
+      </div>
+      <div class="cat-list" id="cat-list"></div>
+    </section>
+
+    <!-- ==================== DUEL SCREEN ==================== -->
+    <section id="screen-duel" class="screen">
+      <div class="page-header">
+        <button class="chip chip-back" onclick="showScreen('home')">←</button>
+        <div class="page-title">Meydan Oku (Düello)</div>
+      </div>
+
+      <div class="panel">
+        <div style="font-size:15px;font-weight:800;">🔑 Arkadaşından Gelen Kodu / Linki Gir</div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;">
+          WhatsApp'tan gelen tüm mesajı, linki veya <b style="color:var(--gold)">FB2-...</b> kodunu yapıştır; birebir aynı sorularda kapış!
+        </div>
+        <div class="input-row">
+          <input id="duel-input" class="text-input" type="text" placeholder="FB2-HM-2450-tr_001,..." />
+          <button class="btn-small" onclick="pasteDuelCode()">Yapıştır</button>
+        </div>
+        <div id="duel-error" style="font-size:12px;color:var(--red);display:none;"></div>
+        <button class="btn-primary" onclick="startDuelFromInput()">DÜELLOYU BAŞLAT ⚔️</button>
+      </div>
+
+      <div class="panel">
+        <div style="font-size:15px;font-weight:800;">⚡ Yeni Düello Başlat &amp; Paylaş</div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;">
+          Önce 10 soruyu sen çöz, maç bitiminde oluşan linki Android veya iPhone kullanan arkadaşına gönder!
+        </div>
+        <button class="btn-secondary" onclick="startQuickMatch()">⚽ 10 Soruluk Hızlı Maç Düellosu</button>
+        <button class="btn-secondary" onclick="startBenKimim()">🕵️ Ben Kimim? Düellosu</button>
+      </div>
+    </section>
+
+    <!-- ==================== STATS SCREEN ==================== -->
+    <section id="screen-stats" class="screen">
+      <div class="page-header">
+        <button class="chip chip-back" onclick="showScreen('home')">←</button>
+        <div class="page-title">İstatistikler &amp; Havuz</div>
+      </div>
+
+      <div class="stats-row">
+        <div class="stat-box">
+          <div class="stat-val" id="st-total-q">0</div>
+          <div class="stat-lbl">ÇÖZÜLEN</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val green" id="st-correct-q">0</div>
+          <div class="stat-lbl">DOĞRU</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-val gold" id="st-locked-q">0</div>
+          <div class="stat-lbl">TAMAMLANAN</div>
+        </div>
+      </div>
+
+      <div class="panel" id="st-cat-panel">
+        <div style="font-size:14px;font-weight:800;">Kategori İsabet Oranları</div>
+        <div id="st-cat-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
+      </div>
+
+      <div class="panel">
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <div>
+            <div style="font-size:14px;font-weight:800;">Soru Havuzu</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;" id="st-pool-info">Yükleniyor...</div>
+          </div>
+          <button class="btn-small" style="height:36px;" onclick="syncQuestions(true)">Güncelle</button>
+        </div>
+        <button class="btn-secondary" style="font-size:12.5px;color:#FCA5A5;" onclick="resetSolvedPool()">Çözülen Soru Hafızasını Sıfırla</button>
+      </div>
+    </section>
+
+    <!-- ==================== RESULT SCREEN ==================== -->
+    <section id="screen-result" class="screen">
+      <div class="page-header">
+        <button class="chip chip-back" onclick="showScreen('home')">←</button>
+        <div class="page-title" id="res-mode-title">Maç Sonucu</div>
+      </div>
+
+      <div id="res-vs-card" class="vs-card" style="display:none;">
+        <div id="res-vs-status" class="pill pill-green" style="align-self:center;font-size:13px;padding:6px 14px;">🏆 KAZANDIN!</div>
+        <div class="vs-grid">
+          <div>
+            <div class="vs-lbl">RAKİBİN</div>
+            <div class="vs-score" id="res-opp-score" style="color:var(--muted);">0</div>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div>
+            <div class="vs-lbl">SEN</div>
+            <div class="vs-score" id="res-my-score" style="color:var(--gold);">0</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card" style="text-align:center;">
+        <div style="font-size:12px;font-weight:800;color:var(--green);letter-spacing:0.8px;" id="res-subtitle">MAÇ TAMAMLANDI</div>
+        <div style="font-size:44px;font-weight:900;color:var(--gold);line-height:1;" id="res-score">0</div>
+        <div style="font-size:12.5px;color:var(--muted);" id="res-xp-gained">+0 XP kazanıldı</div>
+
+        <div class="stats-row" style="margin-top:6px;">
+          <div class="stat-box">
+            <div class="stat-val green" id="res-correct">0</div>
+            <div class="stat-lbl">DOĞRU</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="res-wrong" style="color:var(--red);">0</div>
+            <div class="stat-lbl">YANLIŞ</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val gold" id="res-combo">1x</div>
+            <div class="stat-lbl">MAKS KOMBO</div>
+          </div>
+        </div>
+      </div>
+
+      <button class="btn-primary" id="btn-share-duel" onclick="shareDuel()">⚔️ ARKADAŞINA MEYDAN OKU</button>
+      <button class="btn-secondary" onclick="replayLastMode()">🔄 Tekrar Oyna</button>
+      <button class="btn-secondary" onclick="showScreen('home')">🏠 Ana Menüye Dön</button>
+    </section>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // ==================== EMBEDDED FALLBACK QUESTIONS ====================
+    const FALLBACK_QUESTIONS = [
+      {id:"tr_001",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:1,soru:"Süper Lig tarihinde bir sezonu hiç mağlubiyet almadan (namağlup) tamamlayan tek takım hangisidir?",secenekler:["Galatasaray","Beşiktaş","Fenerbahçe","Trabzonspor"],dogru:"Beşiktaş",aciklama:"Beşiktaş, 1991-92 sezonunda Gordon Milne yönetiminde 30 maçta 23 galibiyet ve 7 beraberlikle namağlup şampiyon oldu."},
+      {id:"tr_003",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:1,soru:"Süper Lig tarihinde İstanbul dışından şampiyonluk çıkaran ilk Anadolu kulübü hangisidir?",secenekler:["Bursaspor","Trabzonspor","Eskişehirspor","Sivasspor"],dogru:"Trabzonspor",aciklama:"Trabzonspor, 1975-76 sezonunda Ahmet Suat Özyazıcı yönetiminde şampiyon olarak İstanbul hegemonyasını kırdı."},
+      {id:"tr_014",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:2,soru:"Trabzonspor'un 38 yıllık şampiyonluk hasretini bitirdiği 2021-22 sezonunda takımın teknik direktörü kimdi?",secenekler:["Ünal Karaman","Şenol Güneş","Abdullah Avcı","Ersun Yanal"],dogru:"Abdullah Avcı",aciklama:"Abdullah Avcı, 1983-84 sezonunun ardından Trabzonspor'a 2021-22'de bitime 3 hafta kala şampiyonluğu kazandırdı."},
+      {id:"tr_032",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:3,soru:"2023-24 Süper Lig sezonunu 102 puanla tamamlayarak lig tarihinde 100 puan barajını aşan ilk kulüp hangisidir?",secenekler:["Fenerbahçe","Galatasaray","Beşiktaş","Trabzonspor"],dogru:"Galatasaray",aciklama:"Okan Buruk yönetimindeki Galatasaray 102 puanla rekor kırarken, Fenerbahçe 99 puanla ikinci sırada yer aldı."},
+      {id:"tr_049",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:1,soru:"Euro 2008'de Türkiye'nin Çek Cumhuriyeti'ni 2-0'dan gelip 3-2 yendiği unutulmaz maçta son iki golü kim attı?",secenekler:["Arda Turan","Semih Şentürk","Nihat Kahveci","Tuncay Şanlı"],dogru:"Nihat Kahveci",aciklama:"Arda Turan'ın golünün ardından Nihat Kahveci 87. ve 89. dakikalarda fileleri havalandırarak tarihi geri dönüşü tamamladı."},
+      {id:"tr_056",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:2,soru:"Euro 2024 son 16 turunda Türkiye'nin Avusturya'yı 2-1 mağlup ettiği maçta iki golümüzü de hangi stoper kaydetti?",secenekler:["Abdülkerim Bardakcı","Merih Demiral","Samet Akaydin","Kaan Ayhan"],dogru:"Merih Demiral",aciklama:"Merih Demiral 57. saniyede ve 59. dakikada attığı gollerle maçın yıldızı olurken, Mert Günok 90+4'te tarihi bir kurtarış yaptı."},
+      {id:"tr_057",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:2,soru:"Euro 2024'te Gürcistan'a attığı muhteşem golle Avrupa Şampiyonası tarihinde ilk maçında gol atan en genç oyuncu olan yıldızımız kimdir?",secenekler:["Kenan Yıldız","Arda Güler","Semih Kılıçsoy","Ferdi Kadıoğlu"],dogru:"Arda Güler",aciklama:"Arda Güler, Cristiano Ronaldo'ya ait olan 'ilk Euro maçında gol atan en genç oyuncu' rekorunu Gürcistan karşısında kırdı."},
+      {id:"tr_074",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:1,soru:"Fenerbahçe, 2007-08 UEFA Şampiyonlar Ligi çeyrek finalinde hangi İngiliz ekibine elendi?",secenekler:["Arsenal","Liverpool","Chelsea","Manchester United"],dogru:"Chelsea",aciklama:"Kadıköy'de 2-1 kazanan Fenerbahçe, Stamford Bridge'deki rövanşı 2-0 kaybederek yarı finalin eşiğinden döndü."},
+      {id:"tr_077",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:2,soru:"2017-18 sezonunda Şampiyonlar Ligi grubunu namağlup (14 puanla) lider tamamlayan ilk Türk kulübü hangisidir?",secenekler:["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],dogru:"Beşiktaş",aciklama:"Şenol Güneş yönetimindeki Beşiktaş; Porto, Leipzig ve Monaco'nun bulunduğu grupta 4 galibiyet 2 beraberlikle rekor kırdı."},
+      {id:"wd_008",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:2,soru:"Euro 2024 finalinde İngiltere'yi 2-1 mağlup ederek Avrupa Şampiyonası'nı 4 kez kazanan ilk ülke hangisi oldu?",secenekler:["Almanya","İspanya","Fransa","İtalya"],dogru:"İspanya",aciklama:"İspanya; 1964, 2008, 2012 ve 2024 zaferleriyle Avrupa Şampiyonası tarihinin en çok şampiyon olan ülkesi oldu."},
+      {id:"wd_011",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:2,soru:"2023-24 sezonunda Xabi Alonso yönetiminde Bundesliga tarihinin ilk namağlup şampiyonu olan kulüp hangisidir?",secenekler:["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","RB Leipzig"],dogru:"Bayer Leverkusen",aciklama:"Bayer Leverkusen, 28 galibiyet ve 6 beraberlikle Bayern Münih'in 11 yıllık hegemonyasına namağlup son verdi."},
+      {id:"wd_043",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:2,soru:"2023 yılında İstanbul Atatürk Olimpiyat Stadyumu'nda oynanan Şampiyonlar Ligi finalinde Inter'i 1-0 yenerek tarihindeki ilk kupayı kazanan kulüp hangisidir?",secenekler:["Paris Saint-Germain","Manchester City","Arsenal","Tottenham"],dogru:"Manchester City",aciklama:"Pep Guardiola yönetimindeki Manchester City, Rodri'nin 68. dakikadaki golüyle kupayı kaldırıp üçleme (Treble) yaptı."},
+      {id:"tr_096",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["1972 yılında Sakarya'da doğdum, santrfor olarak oynadım.","2002 Dünya Kupası'nda Güney Kore'ye 11. saniyede turnuva tarihinin en hızlı golünü attım.","A Milli Takım formasıyla 51 gol atarak tüm zamanların gol rekorunu kırdım."],secenekler:["Hakan Şükür","Burak Yılmaz","Tanju Çolak","Nihat Kahveci"],dogru:"Hakan Şükür",aciklama:"Hakan Şükür, Süper Lig (249) ve A Milli Takım (51) tarihinin en çok gol atan oyuncusudur."},
+      {id:"tr_098",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Brezilya'da Coritiba, Palmeiras ve Cruzeiro takımlarında yıldızlaştım.","2004-2012 arasında Fenerbahçe formasıyla iki kez Süper Lig gol kralı oldum.","Kadıköy Yoğurtçu Parkı'na taraftarların girişimiyle heykelim dikildi."],secenekler:["Roberto Carlos","Alex de Souza","Lincoln","Deivid"],dogru:"Alex de Souza",aciklama:"Alex de Souza, Fenerbahçe tarihinde 136 Süper Lig golüyle kulübün en ikonik yabancı oyuncusudur."},
+      {id:"tr_110",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:2,ipuclari:["Portekiz Milli Takımı ile Euro 2016 şampiyonluğu yaşadım.","Ayak dışıyla yaptığım 'Trivela' vuruşları ve rabona ortalarımla tanınırım.","Beşiktaş'ta iki farklı dönemde forma giyip taraftarın sevgilisi oldum."],secenekler:["Simao Sabrosa","Ricardo Quaresma","Pepe","Nani"],dogru:"Ricardo Quaresma",aciklama:"Ricardo Quaresma, Beşiktaş formasıyla iki Süper Lig ve bir Türkiye Kupası şampiyonluğu kazandı."},
+      {id:"tr_111",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:2,ipuclari:["Ajax, Real Madrid ve Inter gibi Avrupa devlerinde 10 numara oynadım.","2010'da Inter ile üçleme (Treble) yapıp Hollanda ile Dünya Kupası finali oynadım.","2013-2017 arasında Galatasaray formasıyla Juventus'a karlı maçta unutulmaz bir gol attım."],secenekler:["Didier Drogba","Wesley Sneijder","Dirk Kuyt","Robin van Persie"],dogru:"Wesley Sneijder",aciklama:"Wesley Sneijder, Galatasaray ile 2 Süper Lig şampiyonluğu ve 3 Türkiye Kupası kazandı."},
+      {id:"wd_096",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["1987 yılında Arjantin'in Rosario şehrinde doğdum ve La Masia altyapısında yetiştim.","8 kez Ballon d'Or (Altın Top) kazanarak kırılması imkansıza yakın bir rekor kırdım.","2022 Katar Dünya Kupası'nda Arjantin'in kaptanı olarak kupayı kaldırdım."],secenekler:["Diego Maradona","Lionel Messi","Ángel Di María","Sergio Agüero"],dogru:"Lionel Messi",aciklama:"Lionel Messi, kulüp ve milli takım düzeyinde kazanılabilecek tüm büyük kupaları müzesine götüren efsanedir."},
+      {id:"wd_097",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Portekiz'in Madeira adasında doğdum; Sporting, Manchester United, Real Madrid ve Juventus formaları giydim.","UEFA Şampiyonlar Ligi tarihinin 140 golle en çok gol atan futbolcusuyum.","5 Ballon d'Or ödülüm ve Portekiz ile Euro 2016 şampiyonluğum var."],secenekler:["Luís Figo","Cristiano Ronaldo","Eusébio","Bruno Fernandes"],dogru:"Cristiano Ronaldo",aciklama:"Cristiano Ronaldo, hem kulüp hem de milli takımlar düzeyinde resmi maç gol rekorlarının sahibidir."}
+    ];
+
+    const RANKS = [
+      { xp: 0, lv: 1, name: "Amatör Küme" },
+      { xp: 500, lv: 2, name: "Bölgesel Lig" },
+      { xp: 1500, lv: 3, name: "1. Lig" },
+      { xp: 3500, lv: 4, name: "Süper Lig" },
+      { xp: 7000, lv: 5, name: "Şampiyonlar Ligi" },
+      { xp: 12000, lv: 6, name: "Futbol Ordinaryüsü" }
+    ];
+
+    const STORAGE_KEY = "futbol_arena_state_v1";
+    const CACHE_KEY = "futbol_arena_pool_cache_v1";
+    const BASE_WEB_URL = "https://trmehmetkaya.github.io/futbol/";
+    const RAW_JSON_URL = "https://raw.githubusercontent.com/trmehmetkaya/futbol/main/sorular.json";
+
+    // ==================== STATE ====================
+    let pool = [...FALLBACK_QUESTIONS];
+    let poolVersion = "Başlangıç";
+    let poolSource = "Gömülü Yedek";
+
+    let user = loadUser();
+    let match = null;
+    let timerHandle = null;
+    let lastModeConfig = null;
+
+    function defaultUser() {
+      return {
+        xp: 0,
+        matches: 0,
+        totalAnswered: 0,
+        totalCorrect: 0,
+        bestCombo: 0,
+        bestHM: 0,
+        bestBK: 0,
+        bestTA: 0,
+        correctIds: [],
+        catStats: {},
+        pwaTipDismissed: false
+      };
+    }
+
+    function loadUser() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return defaultUser();
+        return { ...defaultUser(), ...JSON.parse(raw) };
+      } catch (e) {
+        return defaultUser();
+      }
+    }
+
+    function saveUser() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(user)); } catch (e) {}
+    }
+
+    // Generate clean PNG apple-touch-icon for iOS home screen
+    function buildAppleIcon() {
+      try {
+        const c = document.createElement("canvas");
+        c.width = 180; c.height = 180;
+        const ctx = c.getContext("2d");
+        ctx.fillStyle = "#071A14";
+        ctx.fillRect(0, 0, 180, 180);
+        ctx.beginPath();
+        ctx.moveTo(90, 22); ctx.lineTo(148, 44); ctx.lineTo(148, 88);
+        ctx.quadraticCurveTo(148, 134, 90, 158);
+        ctx.quadraticCurveTo(32, 134, 32, 88);
+        ctx.lineTo(32, 44); ctx.closePath();
+        ctx.fillStyle = "#0E1B2A"; ctx.fill();
+        ctx.lineWidth = 8; ctx.strokeStyle = "#F5C451"; ctx.stroke();
+        ctx.beginPath(); ctx.arc(90, 88, 28, 0, Math.PI * 2);
+        ctx.lineWidth = 7; ctx.strokeStyle = "#22C55E"; ctx.stroke();
+        ctx.fillStyle = "#F5C451";
+        ctx.font = "bold 34px sans-serif";
+        ctx.textAlign = "center"; ctx.textBaseline = "middle";
+        ctx.fillText("★", 90, 90);
+        document.getElementById("apple-icon").href = c.toDataURL("image/png");
+      } catch (e) {}
+    }
+
+    // ==================== DATA SYNC ====================
+    function loadCachedPool() {
+      try {
+        const raw = localStorage.getItem(CACHE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed && Array.isArray(parsed.sorular) && parsed.sorular.length >= 10) {
+          pool = parsed.sorular;
+          poolVersion = parsed.versiyon || "1.0.0";
+          poolSource = "Önbellek";
+        }
+      } catch (e) {}
+    }
+
+    async function syncQuestions(manual = false) {
+      const urls = ["./sorular.json?t=" + Date.now(), RAW_JSON_URL + "?t=" + Date.now()];
+      for (const url of urls) {
+        try {
+          const resp = await fetch(url, { cache: "no-store" });
+          if (!resp.ok) continue;
+          const data = await resp.json();
+          if (data && Array.isArray(data.sorular) && data.sorular.length >= 10) {
+            pool = data.sorular;
+            poolVersion = data.versiyon || "1.0.0";
+            poolSource = "GitHub Canlı";
+            try { localStorage.setItem(CACHE_KEY, JSON.stringify(data)); } catch (e) {}
+            renderHome();
+            renderStats();
+            if (manual) showToast(`✅ ${pool.length} soru güncellendi (v${poolVersion})`);
+            return true;
+          }
+        } catch (e) {}
+      }
+      if (manual) showToast("ℹ️ Güncel sorular.json henüz bulunamadı, yedek havuz aktif.");
+      return false;
+    }
+
+    // ==================== HELPERS ====================
+    function shuffle(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function showScreen(name) {
+      document.querySelectorAll(".screen").forEach(s => s.classList.remove("active"));
+      document.getElementById("screen-" + name).classList.add("active");
+      window.scrollTo(0, 0);
+      if (name === "home") renderHome();
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+    }
+
+    function getRank(xp) {
+      let cur = RANKS[0], next = RANKS[1];
+      for (let i = 0; i < RANKS.length; i++) {
+        if (xp >= RANKS[i].xp) {
+          cur = RANKS[i];
+          next = RANKS[i + 1] || null;
+        }
+      }
+      return { cur, next };
+    }
+
+    function pickUnsolvedDeck(candidates, count, progressive = true) {
+      const solvedSet = new Set(user.correctIds);
+      let fresh = candidates.filter(q => !solvedSet.has(q.id));
+      let old = candidates.filter(q => solvedSet.has(q.id));
+
+      let picked = [];
+      if (progressive) {
+        const easyFresh = shuffle(fresh.filter(q => (q.zorluk || 1) <= 2));
+        const hardFresh = shuffle(fresh.filter(q => (q.zorluk || 1) >= 3));
+        const easyOld = shuffle(old.filter(q => (q.zorluk || 1) <= 2));
+        const hardOld = shuffle(old.filter(q => (q.zorluk || 1) >= 3));
+
+        const targetEasy = Math.ceil(count / 2);
+        const ePick = [...easyFresh, ...easyOld].slice(0, targetEasy);
+        const usedIds = new Set(ePick.map(q => q.id));
+        const hPick = [...hardFresh, ...hardOld].filter(q => !usedIds.has(q.id)).slice(0, count - ePick.length);
+        picked = [...ePick, ...hPick];
+
+        if (picked.length < count) {
+          const allUsed = new Set(picked.map(q => q.id));
+          const rem = shuffle([...fresh, ...old]).filter(q => !allUsed.has(q.id));
+          picked.push(...rem.slice(0, count - picked.length));
+        }
+      } else {
+        picked = [...shuffle(fresh), ...shuffle(old)].slice(0, count);
+      }
+      return picked;
+    }
+
+    // ==================== HOME ====================
+    function renderHome() {
+      const { cur, next } = getRank(user.xp);
+      document.getElementById("home-rank").textContent = `SEVİYE ${cur.lv} • ${cur.name}`;
+      if (next) {
+        const pct = Math.min(100, Math.round(((user.xp - cur.xp) / (next.xp - cur.xp)) * 100));
+        document.getElementById("home-xp-text").textContent = `${user.xp} / ${next.xp} XP`;
+        document.getElementById("home-xp-bar").style.width = pct + "%";
+      } else {
+        document.getElementById("home-xp-text").textContent = `${user.xp} XP • MAKS SEVİYE`;
+        document.getElementById("home-xp-bar").style.width = "100%";
+      }
+
+      const bkCount = pool.filter(q => q.tip === "ben_kimim").length;
+      const cats = [...new Set(pool.map(q => q.kategori))];
+
+      document.getElementById("home-best-hm").textContent = `REKOR ${user.bestHM}`;
+      document.getElementById("home-best-bk").textContent = `Rekor: ${user.bestBK}`;
+      document.getElementById("home-best-ta").textContent = `Rekor: ${user.bestTA}`;
+      document.getElementById("home-bk-meta").textContent = `${bkCount} efsane • 3 ipucu`;
+      document.getElementById("home-cat-count").textContent = `${cats.length} lig & tema seçimi`;
+      document.getElementById("home-pool-count").textContent = `${pool.length} soru hazır`;
+
+      document.getElementById("stat-matches").textContent = user.matches;
+      const acc = user.totalAnswered > 0 ? Math.round((user.totalCorrect / user.totalAnswered) * 100) : 0;
+      document.getElementById("stat-acc").textContent = `%${acc}`;
+      document.getElementById("stat-streak").textContent = `${user.bestCombo}x`;
+
+      const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
+      const isStandalone = window.navigator.standalone === true;
+      document.getElementById("pwa-tip").style.display = (isIOS && !isStandalone && !user.pwaTipDismissed) ? "flex" : "none";
+    }
+
+    function dismissPwaTip() {
+      user.pwaTipDismissed = true;
+      saveUser();
+      document.getElementById("pwa-tip").style.display = "none";
+    }
+
+    // ==================== START MODES ====================
+    function startQuickMatch() {
+      const deck = pickUnsolvedDeck(pool, 10, true);
+      lastModeConfig = { fn: startQuickMatch };
+      beginMatch({ mode: "HM", title: "Hızlı Maç", deck, timeAttack: false, opponentScore: null });
+    }
+
+    function startBenKimim() {
+      const bkPool = pool.filter(q => q.tip === "ben_kimim");
+      const deck = pickUnsolvedDeck(bkPool, Math.min(10, bkPool.length), true);
+      lastModeConfig = { fn: startBenKimim };
+      beginMatch({ mode: "BK", title: "Ben Kimim?", deck, timeAttack: false, opponentScore: null });
+    }
+
+    function startTimeAttack() {
+      const mcPool = pool.filter(q => q.tip === "coktan_secmeli");
+      const deck = pickUnsolvedDeck(mcPool, mcPool.length, false);
+      lastModeConfig = { fn: startTimeAttack };
+      beginMatch({ mode: "TA", title: "Zamana Karşı", deck, timeAttack: true, opponentScore: null });
+    }
+
+    function startCategoryMatch(catName) {
+      const catPool = pool.filter(q => q.kategori === catName);
+      const deck = pickUnsolvedDeck(catPool, Math.min(10, catPool.length), true);
+      lastModeConfig = { fn: () => startCategoryMatch(catName) };
+      beginMatch({ mode: "CAT", title: catName, deck, timeAttack: false, opponentScore: null });
+    }
+
+    // ==================== DUEL CODEC (FB2 Compatible with Android) ====================
+    function extractDuelCode(rawText) {
+      if (!rawText) return null;
+      const cleaned = rawText.trim();
+      const matchFB2 = cleaned.match(/FB2-(HM|BK)-(\d+)-([A-Za-z0-9_,]+)/);
+      if (matchFB2) {
+        return {
+          raw: matchFB2[0],
+          mode: matchFB2[1],
+          oppScore: parseInt(matchFB2[2], 10),
+          ids: matchFB2[3].split(",").filter(Boolean)
+        };
+      }
+      return null;
+    }
+
+    function buildDuelCode(mode, score, deck) {
+      const m = (mode === "BK") ? "BK" : "HM";
+      const ids = deck.map(q => q.id).join(",");
+      return `FB2-${m}-${score}-${ids}`;
+    }
+
+    function openDuel() {
+      document.getElementById("duel-error").style.display = "none";
+      showScreen("duel");
+    }
+
+    async function pasteDuelCode() {
+      try {
+        const txt = await navigator.clipboard.readText();
+        document.getElementById("duel-input").value = txt;
+        showToast("📋 Panodan yapıştırıldı");
+      } catch (e) {
+        showToast("Metin kutusuna uzun basıp yapıştırabilirsin.");
+      }
+    }
+
+    function startDuelFromInput() {
+      const val = document.getElementById("duel-input").value;
+      const parsed = extractDuelCode(val);
+      const errEl = document.getElementById("duel-error");
+      if (!parsed) {
+        errEl.textContent = "Geçersiz düello kodu. Örnek: FB2-HM-2450-tr_001,tr_014,...";
+        errEl.style.display = "block";
+        return;
+      }
+      errEl.style.display = "none";
+      launchDuel(parsed);
+    }
+
+    function launchDuel(parsed) {
+      const byId = new Map(pool.map(q => [q.id, q]));
+      let deck = parsed.ids.map(id => byId.get(id)).filter(Boolean);
+      if (deck.length === 0) {
+        const fallbackPool = parsed.mode === "BK" ? pool.filter(q => q.tip === "ben_kimim") : pool;
+        deck = shuffle(fallbackPool).slice(0, 10);
+      }
+      lastModeConfig = { fn: () => launchDuel(parsed) };
+      beginMatch({
+        mode: parsed.mode,
+        title: parsed.mode === "BK" ? "Ben Kimim? Düellosu" : "Meydan Oku Düellosu",
+        deck,
+        timeAttack: false,
+        opponentScore: parsed.oppScore,
+        isDuel: true
+      });
+    }
+
+    // ==================== GAME ENGINE ====================
+    function beginMatch(cfg) {
+      clearInterval(timerHandle);
+      match = {
+        ...cfg,
+        index: 0,
+        score: 0,
+        lives: cfg.timeAttack ? 99 : 3,
+        combo: 0,
+        maxCombo: 0,
+        correct: 0,
+        wrong: 0,
+        joker50: 2,
+        jokerTime: 2,
+        timeLeft: cfg.timeAttack ? 90 : 20,
+        maxTime: cfg.timeAttack ? 90 : 20,
+        clueIndex: 0,
+        answered: false,
+        used50ThisQ: false
+      };
+      showScreen("quiz");
+      renderQuestion();
+    }
+
+    function renderQuestion() {
+      clearInterval(timerHandle);
+      if (match.index >= match.deck.length || (!match.timeAttack && match.lives <= 0) || (match.timeAttack && match.timeLeft <= 0)) {
+        finishMatch();
+        return;
+      }
+
+      const q = match.deck[match.index];
+      match.answered = false;
+      match.used50ThisQ = false;
+      match.clueIndex = 0;
+
+      if (!match.timeAttack) {
+        match.maxTime = q.tip === "ben_kimim" ? 25 : 20;
+        match.timeLeft = match.maxTime;
+      }
+
+      updateQuizHud();
+
+      document.getElementById("q-cat-pill").textContent = q.kategori;
+      const z = q.zorluk || 1;
+      document.getElementById("q-stars").innerHTML = "★".repeat(z) + `<span class="dim">${"★".repeat(Math.max(0, 4 - z))}</span>`;
+
+      const classicEl = document.getElementById("classic-block");
+      const bkEl = document.getElementById("bk-block");
+
+      if (q.tip === "ben_kimim") {
+        classicEl.style.display = "none";
+        bkEl.style.display = "flex";
+        renderClues();
+      } else {
+        bkEl.style.display = "none";
+        classicEl.style.display = "block";
+        document.getElementById("q-text").textContent = q.soru;
+      }
+
+      // Render shuffled options
+      const optsBox = document.getElementById("options-box");
+      optsBox.innerHTML = "";
+      const letters = ["A", "B", "C", "D"];
+      const shuffledOpts = shuffle(q.secenekler);
+      shuffledOpts.forEach((optText, i) => {
+        const btn = document.createElement("button");
+        btn.className = "opt-btn";
+        btn.dataset.value = optText;
+        btn.innerHTML = `<span class="opt-letter">${letters[i]}</span><span class="opt-text"></span>`;
+        btn.querySelector(".opt-text").textContent = optText;
+        btn.onclick = () => selectAnswer(optText, btn);
+        optsBox.appendChild(btn);
+      });
+
+      const fb = document.getElementById("feedback-card");
+      fb.classList.remove("show", "ok", "bad");
+
+      startTimer();
+    }
+
+    function renderClues() {
+      const q = match.deck[match.index];
+      const clues = q.ipuclari || [];
+      const rewards = [300, 200, 100];
+      const rw = rewards[Math.min(match.clueIndex, 2)];
+      document.getElementById("bk-reward-pill").textContent = `ÖDÜL: ${rw} PUAN`;
+
+      const list = document.getElementById("bk-clues");
+      list.innerHTML = "";
+      for (let i = 0; i <= match.clueIndex && i < clues.length; i++) {
+        const item = document.createElement("div");
+        item.className = "clue-item";
+        item.innerHTML = `<span class="clue-num">${i + 1}</span><span></span>`;
+        item.children[1].textContent = clues[i];
+        list.appendChild(item);
+      }
+
+      const nextBtn = document.getElementById("btn-next-clue");
+      if (match.clueIndex < clues.length - 1 && !match.answered) {
+        const nextRw = rewards[Math.min(match.clueIndex + 1, 2)];
+        nextBtn.textContent = `+ ${match.clueIndex + 2}. İpucunu Aç (Ödül: ${nextRw} Puan)`;
+        nextBtn.style.display = "block";
+      } else {
+        nextBtn.style.display = "none";
+      }
+    }
+
+    function revealNextClue() {
+      if (!match || match.answered) return;
+      const q = match.deck[match.index];
+      if (match.clueIndex < (q.ipuclari?.length || 1) - 1) {
+        match.clueIndex++;
+        renderClues();
+      }
+    }
+
+    function updateQuizHud() {
+      document.getElementById("quiz-progress-chip").textContent = match.timeAttack
+        ? `${match.index + 1}. Soru`
+        : `${match.index + 1}/${match.deck.length}`;
+
+      const heartsEl = document.getElementById("quiz-hearts");
+      if (match.timeAttack) {
+        heartsEl.style.display = "none";
+      } else {
+        heartsEl.style.display = "inline-flex";
+        heartsEl.textContent = "❤️".repeat(match.lives) + "🤍".repeat(Math.max(0, 3 - match.lives));
+      }
+
+      document.getElementById("quiz-combo").textContent = `⚡ x${Math.max(1, match.combo)}`;
+      document.getElementById("quiz-score-val").textContent = match.score;
+
+      const tChip = document.getElementById("quiz-timer");
+      tChip.textContent = `⏱ ${Math.max(0, Math.ceil(match.timeLeft))}s`;
+      tChip.classList.toggle("warn", match.timeLeft <= 6);
+
+      const pct = Math.max(0, Math.min(100, (match.timeLeft / match.maxTime) * 100));
+      document.getElementById("quiz-bar").style.width = pct + "%";
+
+      document.getElementById("cnt-50").textContent = match.joker50;
+      document.getElementById("cnt-time").textContent = match.jokerTime;
+      document.getElementById("btn-joker-50").disabled = match.joker50 <= 0 || match.used50ThisQ || match.answered;
+      document.getElementById("btn-joker-time").disabled = match.jokerTime <= 0 || match.answered;
+    }
+
+    function startTimer() {
+      clearInterval(timerHandle);
+      timerHandle = setInterval(() => {
+        if (!match || match.answered) return;
+        match.timeLeft -= 0.2;
+        if (match.timeLeft <= 0) {
+          match.timeLeft = 0;
+          updateQuizHud();
+          clearInterval(timerHandle);
+          if (match.timeAttack) {
+            finishMatch();
+          } else {
+            handleTimeout();
+          }
+          return;
+        }
+        updateQuizHud();
+      }, 200);
+    }
+
+    function useFiftyFifty() {
+      if (!match || match.answered || match.joker50 <= 0 || match.used50ThisQ) return;
+      const q = match.deck[match.index];
+      const btns = [...document.querySelectorAll("#options-box .opt-btn")];
+      const wrongBtns = shuffle(btns.filter(b => b.dataset.value !== q.dogru)).slice(0, 2);
+      wrongBtns.forEach(b => {
+        b.classList.add("eliminated");
+        b.disabled = true;
+      });
+      match.joker50--;
+      match.used50ThisQ = true;
+      updateQuizHud();
+    }
+
+    function useExtraTime() {
+      if (!match || match.answered || match.jokerTime <= 0) return;
+      match.timeLeft += 10;
+      if (match.timeLeft > match.maxTime) match.maxTime = match.timeLeft;
+      match.jokerTime--;
+      updateQuizHud();
+      showToast("⏱ +10 saniye eklendi!");
+    }
+
+    function recordAnswerStats(q, isCorrect) {
+      user.totalAnswered++;
+      if (!user.catStats[q.kategori]) user.catStats[q.kategori] = { total: 0, correct: 0 };
+      user.catStats[q.kategori].total++;
+      if (isCorrect) {
+        user.totalCorrect++;
+        user.catStats[q.kategori].correct++;
+        // Immediately lock correctly answered question (only correct ones!)
+        if (!user.correctIds.includes(q.id)) {
+          user.correctIds.push(q.id);
+          if (user.correctIds.length >= pool.length) {
+            user.correctIds = [];
+          }
+        }
+      }
+      saveUser();
+    }
+
+    function selectAnswer(choice, clickedBtn) {
+      if (!match || match.answered) return;
+      match.answered = true;
+      clearInterval(timerHandle);
+
+      const q = match.deck[match.index];
+      const isCorrect = choice === q.dogru;
+      const btns = [...document.querySelectorAll("#options-box .opt-btn")];
+      btns.forEach(b => {
+        b.disabled = true;
+        if (b.dataset.value === q.dogru) b.classList.add("correct");
+      });
+
+      const clueBtn = document.getElementById("btn-next-clue");
+      if (clueBtn) clueBtn.style.display = "none";
+
+      let gained = 0;
+      if (isCorrect) {
+        match.correct++;
+        match.combo++;
+        if (match.combo > match.maxCombo) match.maxCombo = match.combo;
+        if (match.combo > user.bestCombo) user.bestCombo = match.combo;
+
+        if (q.tip === "ben_kimim") {
+          const base = [300, 200, 100][Math.min(match.clueIndex, 2)];
+          gained = base + Math.round(match.combo * 25);
+        } else {
+          const speedBonus = Math.round(Math.max(0, match.timeLeft) * 8);
+          const diffBonus = (q.zorluk || 1) * 35;
+          gained = 120 + diffBonus + speedBonus + match.combo * 20;
+        }
+        match.score += gained;
+        if (match.timeAttack) match.timeLeft = Math.min(90, match.timeLeft + 3);
+      } else {
+        clickedBtn.classList.add("wrong");
+        match.wrong++;
+        match.combo = 0;
+        if (match.timeAttack) {
+          match.timeLeft = Math.max(0, match.timeLeft - 5);
+        } else {
+          match.lives = Math.max(0, match.lives - 1);
+        }
+      }
+
+      recordAnswerStats(q, isCorrect);
+      updateQuizHud();
+
+      if (match.timeAttack) {
+        setTimeout(() => {
+          match.index++;
+          renderQuestion();
+        }, 550);
+        return;
+      }
+
+      showFeedback(isCorrect, gained, q.aciklama);
+    }
+
+    function handleTimeout() {
+      match.answered = true;
+      const q = match.deck[match.index];
+      [...document.querySelectorAll("#options-box .opt-btn")].forEach(b => {
+        b.disabled = true;
+        if (b.dataset.value === q.dogru) b.classList.add("correct");
+      });
+      match.wrong++;
+      match.combo = 0;
+      match.lives = Math.max(0, match.lives - 1);
+      recordAnswerStats(q, false);
+      updateQuizHud();
+      showFeedback(false, 0, q.aciklama, "SÜRE DOLDU");
+    }
+
+    function showFeedback(isCorrect, gained, explanation, customBadTitle = null) {
+      const fb = document.getElementById("feedback-card");
+      const title = document.getElementById("fb-title");
+      fb.classList.remove("ok", "bad");
+      title.classList.remove("ok", "bad");
+      if (isCorrect) {
+        fb.classList.add("ok");
+        title.classList.add("ok");
+        title.innerHTML = `<span>✔ DOĞRU CEVAP</span><span>+${gained} PUAN</span>`;
+      } else {
+        fb.classList.add("bad");
+        title.classList.add("bad");
+        title.innerHTML = `<span>✖ ${customBadTitle || "YANLIŞ CEVAP"}</span><span>-1 CAN</span>`;
+      }
+      document.getElementById("fb-desc").textContent = explanation || "";
+      const isLast = match.index >= match.deck.length - 1 || match.lives <= 0;
+      document.getElementById("btn-next-q").textContent = isLast ? "SONUCU GÖR →" : "SONRAKİ SORU →";
+      fb.classList.add("show");
+      fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
+    }
+
+    function nextQuestion() {
+      match.index++;
+      renderQuestion();
+    }
+
+    function confirmExitQuiz() {
+      clearInterval(timerHandle);
+      showScreen("home");
+    }
+
+    // ==================== FINISH & SHARE ====================
+    function finishMatch() {
+      clearInterval(timerHandle);
+      const earnedXp = Math.max(20, Math.round(match.score / 10) + match.correct * 15);
+      user.xp += earnedXp;
+      user.matches++;
+      if (match.mode === "HM" && match.score > user.bestHM) user.bestHM = match.score;
+      if (match.mode === "BK" && match.score > user.bestBK) user.bestBK = match.score;
+      if (match.mode === "TA" && match.score > user.bestTA) user.bestTA = match.score;
+      saveUser();
+
+      document.getElementById("res-mode-title").textContent = match.title;
+      document.getElementById("res-subtitle").textContent = (!match.timeAttack && match.lives <= 0) ? "CANLARIN TÜKENDİ" : "MAÇ TAMAMLANDI";
+      document.getElementById("res-score").textContent = match.score;
+      document.getElementById("res-xp-gained").textContent = `+${earnedXp} XP kazanıldı`;
+      document.getElementById("res-correct").textContent = match.correct;
+      document.getElementById("res-wrong").textContent = match.wrong;
+      document.getElementById("res-combo").textContent = `${Math.max(1, match.maxCombo)}x`;
+
+      const vsCard = document.getElementById("res-vs-card");
+      const shareBtn = document.getElementById("btn-share-duel");
+
+      if (match.opponentScore !== null && match.opponentScore !== undefined) {
+        vsCard.style.display = "flex";
+        document.getElementById("res-opp-score").textContent = match.opponentScore;
+        document.getElementById("res-my-score").textContent = match.score;
+        const st = document.getElementById("res-vs-status");
+        st.className = "pill";
+        if (match.score > match.opponentScore) {
+          st.classList.add("pill-green"); st.textContent = "🏆 KAZANDIN!";
+        } else if (match.score === match.opponentScore) {
+          st.classList.add("pill-gold"); st.textContent = "🤝 BERABERE!";
+        } else {
+          st.classList.add("pill-red"); st.textContent = "🔥 KAYBETTİN!";
+        }
+        shareBtn.textContent = "⚔️ RÖVANŞ LİNKİ PAYLAŞ";
+        shareBtn.style.display = "flex";
+      } else {
+        vsCard.style.display = "none";
+        shareBtn.textContent = "⚔️ ARKADAŞINA MEYDAN OKU";
+        shareBtn.style.display = (match.mode === "HM" || match.mode === "BK") ? "flex" : "none";
+      }
+
+      showScreen("result");
+    }
+
+    async function shareDuel() {
+      if (!match) return;
+      const code = buildDuelCode(match.mode, match.score, match.deck);
+      const url = `${BASE_WEB_URL}?d=${encodeURIComponent(code)}`;
+      const text = `⚽ Futbol Bilgi Arenası'nda ${match.score} puan yaptım! Aynı sorularda beni geçebilir misin?\n\n📱 iPhone / Tarayıcıdan hemen oyna:\n${url}\n\n🔑 Android Düello Kodu:\n${code}`;
+
+      if (navigator.share) {
+        try {
+          await navigator.share({ title: "Futbol Bilgi Arenası Düellosu", text });
+          return;
+        } catch (e) {}
+      }
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast("📋 Düello linki kopyalandı, WhatsApp'tan gönderebilirsin!");
+      } catch (e) {
+        prompt("Düello mesajını kopyala:", text);
+      }
+    }
+
+    function replayLastMode() {
+      if (lastModeConfig && lastModeConfig.fn) lastModeConfig.fn();
+      else showScreen("home");
+    }
+
+    // ==================== CATEGORIES & STATS ====================
+    function openCategories() {
+      const list = document.getElementById("cat-list");
+      list.innerHTML = "";
+      const solvedSet = new Set(user.correctIds);
+      const grouped = {};
+      pool.forEach(q => {
+        if (!grouped[q.kategori]) grouped[q.kategori] = [];
+        grouped[q.kategori].push(q);
+      });
+
+      Object.keys(grouped).sort().forEach(cat => {
+        const items = grouped[cat];
+        const done = items.filter(q => solvedSet.has(q.id)).length;
+        const btn = document.createElement("button");
+        btn.className = "cat-card";
+        btn.innerHTML = `
+          <div>
+            <div class="cat-name"></div>
+            <div class="cat-meta">${items.length} soru • ${done} doğru tamamlandı</div>
+          </div>
+          <span style="color:var(--gold);font-weight:800;">OYNA →</span>
+        `;
+        btn.querySelector(".cat-name").textContent = cat;
+        btn.onclick = () => startCategoryMatch(cat);
+        list.appendChild(btn);
+      });
+      showScreen("categories");
+    }
+
+    function openStats() {
+      renderStats();
+      showScreen("stats");
+    }
+
+    function renderStats() {
+      document.getElementById("st-total-q").textContent = user.totalAnswered;
+      document.getElementById("st-correct-q").textContent = user.totalCorrect;
+      document.getElementById("st-locked-q").textContent = `${user.correctIds.length}/${pool.length}`;
+      document.getElementById("st-pool-info").textContent = `${pool.length} soru • v${poolVersion} (${poolSource})`;
+
+      const bars = document.getElementById("st-cat-bars");
+      bars.innerHTML = "";
+      const cats = [...new Set(pool.map(q => q.kategori))].sort();
+      cats.forEach(cat => {
+        const st = user.catStats[cat] || { total: 0, correct: 0 };
+        const pct = st.total > 0 ? Math.round((st.correct / st.total) * 100) : 0;
+        const row = document.createElement("div");
+        row.className = "bar-row";
+        row.innerHTML = `
+          <div class="bar-head"><span></span><span style="color:var(--muted)">${st.correct}/${st.total} (%${pct})</span></div>
+          <div class="xp-track"><div class="xp-fill" style="width:${pct}%"></div></div>
+        `;
+        row.querySelector("span").textContent = cat;
+        bars.appendChild(row);
+      });
+    }
+
+    function resetSolvedPool() {
+      user.correctIds = [];
+      saveUser();
+      renderStats();
+      showToast("🔄 Çözülen soru hafızası sıfırlandı.");
+    }
+
+    // ==================== BOOT ====================
+    async function init() {
+      buildAppleIcon();
+      loadCachedPool();
+      renderHome();
+
+      // Check incoming duel URL param (?d=FB2-...)
+      const params = new URLSearchParams(window.location.search);
+      const incoming = params.get("d") || params.get("duel");
+      const parsedDuel = extractDuelCode(incoming);
+
+      await syncQuestions(false);
+
+      if (parsedDuel) {
+        launchDuel(parsedDuel);
+        // Clean URL without reload
+        try { window.history.replaceState({}, document.title, window.location.pathname); } catch (e) {}
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
