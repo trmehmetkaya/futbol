@@ -32,43 +32,26 @@ HEADERS = {
     "X-Title": "Futbol Bilgi Yarismasi"
 }
 
+# Sadece Türkçe dil ve genel kültür kalitesi yüksek büyük modeller (küçük uydurmacı modeller yasaklandı)
+KALITELI_MODELLER = [
+    "google/gemma-3-27b-it:free",
+    "meta-llama/llama-3.3-70b-instruct:free",
+    "qwen/qwen-2.5-72b-instruct:free",
+    "deepseek/deepseek-chat-v3-0324:free"
+]
+
 def eski_veriyi_yukle():
     if os.path.exists(DOSYA_ADI):
         try:
             with open(DOSYA_ADI, "r", encoding="utf-8") as f:
                 veri = json.load(f)
-                if veri.get("motor") != "openrouter_v2":
+                # Eski saçma v2 verisini temizle, v3 ile temiz sayfa aç
+                if veri.get("motor") != "openrouter_v3":
                     return {"kategoriler": {}}
                 return veri
         except Exception:
             pass
     return {"kategoriler": {}}
-
-def ucretsiz_modelleri_bul():
-    oncelikli = [
-        "meta-llama/llama-3.3-70b-instruct:free",
-        "google/gemma-3-27b-it:free",
-        "deepseek/deepseek-chat-v3-0324:free",
-        "qwen/qwen-2.5-72b-instruct:free",
-        "openrouter/free"
-    ]
-    try:
-        req = urllib.request.Request("https://openrouter.ai/api/v1/models", headers=HEADERS)
-        with urllib.request.urlopen(req, timeout=20) as resp:
-            data = json.loads(resp.read().decode("utf-8"))
-            ucretsizler = [
-                m["id"] for m in data.get("data", [])
-                if m["id"].endswith(":free") and "vision" not in m["id"] and "vl" not in m["id"]
-            ]
-            bulunan = [m for m in oncelikli if m in ucretsizler]
-            for m in ucretsizler:
-                if m not in bulunan and any(k in m for k in ["70b", "72b", "27b", "32b", "llama", "gemma", "deepseek", "qwen"]):
-                    bulunan.append(m)
-            if "openrouter/free" not in bulunan:
-                bulunan.append("openrouter/free")
-            return bulunan[:6]
-    except Exception:
-        return oncelikli
 
 def guncel_haberleri_cek():
     basliklar = []
@@ -97,94 +80,109 @@ def json_ayikla(metin):
         metin = metin[bas:son+1]
     return json.loads(metin)
 
-def llm_cagir(prompt, modeller):
+def llm_cagir(prompt):
     url = "https://openrouter.ai/api/v1/chat/completions"
-    for model_adi in modeller:
-        try:
-            payload = {
-                "model": model_adi,
-                "messages": [{"role": "user", "content": prompt}],
-                "temperature": 0.25
-            }
-            req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
-            with urllib.request.urlopen(req, timeout=75) as resp:
-                result = json.loads(resp.read().decode("utf-8"))
-                content = result["choices"][0]["message"]["content"]
-                parsed = json_ayikla(content)
-                if parsed:
-                    print(f"  -> Model basarili: {model_adi}")
-                    return parsed
-        except urllib.error.HTTPError as e:
-            err = e.read().decode("utf-8", errors="ignore")
-            print(f"  -> {model_adi} HTTP {e.code}: {err[:120]}")
-            time.sleep(2)
-        except Exception as e:
-            print(f"  -> {model_adi} hata: {e}")
-            time.sleep(2)
+    for model_adi in KALITELI_MODELLER:
+        for deneme in range(2):
+            try:
+                payload = {
+                    "model": model_adi,
+                    "messages": [{"role": "user", "content": prompt}],
+                    "temperature": 0.2
+                }
+                req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
+                with urllib.request.urlopen(req, timeout=75) as resp:
+                    result = json.loads(resp.read().decode("utf-8"))
+                    content = result["choices"][0]["message"]["content"]
+                    parsed = json_ayikla(content)
+                    if parsed and "sorular" in parsed:
+                        print(f"  -> Basarili model: {model_adi}")
+                        return parsed
+            except urllib.error.HTTPError as e:
+                print(f"  -> {model_adi} HTTP {e.code} (Deneme {deneme+1})")
+                time.sleep(5)
+            except Exception as e:
+                print(f"  -> {model_adi} hata: {e}")
+                time.sleep(3)
     return {}
 
-def sorulari_denetle(kat_ad, ham_sorular, modeller):
+def soru_kaliteli_mi(soru, cevap, harf):
+    if not soru or not cevap or not harf:
+        return False
+    if not cevap.startswith(harf):
+        return False
+    if len(cevap) < 3 or len(soru) < 20:
+        return False
+    
+    # Cevap sorunun içinde doğrudan geçiyorsa (Örn: "Adana Demirspor..." -> "ADANA") reddet!
+    soru_upper = soru.upper()
+    cevap_kok = cevap[:5] if len(cevap) >= 5 else cevap
+    if cevap in soru_upper or cevap_kok in soru_upper:
+        return False
+        
+    # "hangi şehirde kurulmuştur", "hangi ildir" gibi basit il-kulüp sorularını engelle
+    yasakli_kalip = ["HANGİ ŞEHİRDE KURULMUŞTUR", "HANGİ İLDİR", "HANGİ ŞEHİRDEDİR"]
+    if any(k in soru_upper for k in yasakli_kalip):
+        return False
+        
+    return True
+
+def sorulari_denetle(kat_ad, ham_sorular):
     if not ham_sorular:
         return []
-    prompt = f"""Sen titiz bir futbol editörüsün. "{kat_ad}" kategorisi için üretilen şu Passaparola sorularını denetle:
-1. Futbol bilgisi yanlış olan veya uydurma isim/istatistik içeren maddeleri SİL.
-2. Türkçe imlası bozuk olanları düzelt (ı, İ, ş, ğ, ü, ö, ç karakterlerini ve sonundaki "?" işaretini düzelt).
-3. Cevabın ilk harfi "harf" alanıyla uyuşmayan maddeleri SİL.
+    prompt = f"""Sen çok katı bir Türkçe futbol bilgi yarışması editörüsün. "{kat_ad}" kategorisi için yazılan şu soruları denetle:
+1. Bilgi hatası olanları SİL (Örn: Fenerbahçe'ye Kara Kartal diyenleri, yanlış kulüp/futbolcu eşleşmelerini kesinlikle sil).
+2. Cevabı sorunun içinde gizli olanları SİL (Örn: Soruda "Bursaspor" geçip cevabı "BURSA" olanları sil).
+3. Türkçesi bozuk veya anlamsız olanları SİL.
+Sadece %100 doğru, kaliteli ve zorlayıcı genel kültür sorularını bırak.
 Liste: {json.dumps(ham_sorular, ensure_ascii=False)}
 Sadece JSON döndür: {{"sorular": [{{"harf": "A", "soru": "...", "cevap": "..."}}]}}"""
-    denetlenmis = llm_cagir(prompt, modeller)
+    denetlenmis = llm_cagir(prompt)
     return denetlenmis.get("sorular", ham_sorular)
 
-def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller):
-    gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi/gazete sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
+def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar):
+    gundem_notu = f"Güncel futbol gündemi (ilham için): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
     yasakli_str = ", ".join(list(mevcut_cevaplar)[:40])
 
-    prompt = f"""Sen Türkiye'nin en yaratıcı ve bilgili futbol bilgi yarışması (Passaparola / Parolla) soru yazarısın.
-SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}). Başka liglerden soru KARIŞTIRMA!
+    prompt = f"""Sen profesyonel bir TV bilgi yarışması (Passaparola / Parolla) soru yazarısın.
+SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}).
 {gundem_notu}
 
-Şu harfler için Passaparola / Parolla sorusu üret: {', '.join(HARFLER)}
+Şu harfler için kaliteli futbol soruları üret: {', '.join(HARFLER)}
 
-SORU ÇEŞİTLİLİĞİ ŞABLONU (26 harfe aşağıdaki farklı soru tiplerini dengeli dağıt, hep aynı kalıpta soru yazma!):
-- KLASİK BİLGİ & KUPA: ("Kara Kartallar lakabı hangi takıma aittir?", "Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?")
-- KARŞILAŞMA / MAÇLAR: ("2000 UEFA Kupası finalinde Galatasaray hangi İngiliz kulübüyle karşılaştı?", "2005 İstanbul finalinde Liverpool hangi takıma karşı geri döndü?")
-- BEN KİMİM? (3 İPUÇLU): ("İpucu 1: 1972 doğumluyum. İpucu 2: Santrfor oynadım. İpucu 3: A Milli formayla 51 gol attım. Ben kimim?")
-- KARİYER / TRANSFER: ("Arda Güler, Fenerbahçe'den sonra hangi İspanyol devine transfer oldu?")
-- EFSANE GOL / UNUTULMAZ AN: ("Euro 2008'de Çek Cumhuriyeti'ne karşı geri dönüş gollerini atan milli yıldızımız kimdir?")
-- TEKNİK DİREKTÖR & STADYUM/ŞEHİR: ("2002 Dünya Kupası'nda A Milli Takımımızı üçüncülüğe taşıyan teknik direktör kimdir?", "Old Trafford stadyumu hangi İngiliz şehrindedir?")
-- LAKAP / TEZAHÜRAT & FUTBOL TERİMİ: ("'Yaşlı Hanım' lakabı hangi İtalyan kulübüne aittir?", "Bir futbolcunun aynı maçta üç gol atmasına ne ad verilir?")
+İYİ SORU ÖRNEKLERİ (Bu kalitede yaz):
+- Harf A: "Fenerbahçe'de 10 numaralı formayla efsaneleşen ve heykeli dikilen Brezilyalı oyun kurucu kimdir?" -> Cevap: "ALEX DE SOUZA"
+- Harf B: "Siyah-beyazlı renklere sahip olan ve 'Kara Kartallar' lakabıyla anılan köklü İstanbul kulübü hangisidir?" -> Cevap: "BEŞİKTAŞ"
+- Harf F: "Galatasaray'a 2000 yılında UEFA Kupası'nı kazandıran 'İmparator' lakaplı teknik direktör kimdir?" -> Cevap: "FATİH TERİM"
+- Harf H: "İpucu 1: 1972 doğumluyum. İpucu 2: Santrfor oynadım. İpucu 3: A Milli formayla 51 gol attım. Ben kimim?" -> Cevap: "HAKAN ŞÜKÜR"
 
-KESİN DOĞRULUK VE İMLA KURALLARI:
-1. Yalnızca %100 kesin bildiğin gerçek futbol bilgilerine dayalı sorular yaz.
-2. 2026 yılındayız: Takımından ayrılmış olabilecek futbolcular için "oynar" yerine "forma giymiştir / yıldızlaşmıştır" gibi kesin doğru ifadeler kullan.
-3. Kusursuz Türkçe imla kullan (ı, İ, ş, ğ, ü, ö, ç harflerini eksiksiz kullan ve her sorunun sonuna "?" koy).
-4. Cevap MUTLAKA ilgili harfle başlayan 1-2 kelimelik, TAMAMEN BÜYÜK HARF, noktalama işaretsiz gerçek bir cevap olmalıdır.
-5. Türkçe İ ve I harflerine uy: "İ" harfi için cevap "İ" ile başlamalı.
-6. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
+YASAKLAR (BUNLARI YAPARSAN SİSTEM REDDEDER):
+1. ASLA "X kulübü hangi şehirde kurulmuştur?" tarzı basit sorular sorma!
+2. ASLA cevabı sorunun içinde geçirme!
+3. ASLA takım lakaplarını veya tarihlerini karıştırma (Kara Kartal = Beşiktaş, Sarı Kanarya = Fenerbahçe, Aslan = Galatasaray).
+4. Cevap MUTLAKA ilgili harfle başlamalı, TAMAMEN BÜYÜK HARF olmalı ve en fazla 2 kelime olmalıdır.
+5. Daha önce sorulan şu cevapları kullanma: [{yasakli_str}]
 
 Sadece geçerli JSON döndür:
 {{"sorular": [{{"harf": "A", "soru": "Soru metni?", "cevap": "CEVAP"}}]}}"""
 
-    parsed = llm_cagir(prompt, modeller)
+    parsed = llm_cagir(prompt)
     ham_liste = parsed.get("sorular", [])
-    print(f"  -> Ham uretim: {len(ham_liste)} soru. Hakem denetimi yapiliyor...")
-    onayli = sorulari_denetle(kat["ad"], ham_liste, modeller)
-    print(f"  -> Onaylanan: {len(onayli)} soru.")
+    print(f"  -> Ham uretim: {len(ham_liste)} soru. Hakem denetimi basliyor...")
+    onayli = sorulari_denetle(kat["ad"], ham_liste)
+    print(f"  -> Hakem onayi: {len(onayli)} soru.")
     return onayli
 
 def main():
     if not OPENROUTER_API_KEY:
-        raise ValueError("OPENROUTER_API_KEY bulunamadi! Settings > Secrets > Actions altina ekleyin.")
-
-    modeller = ucretsiz_modelleri_bul()
-    print(f"Aktif ucretsiz modeller: {modeller}")
+        raise ValueError("OPENROUTER_API_KEY bulunamadi!")
 
     eski_veri = eski_veriyi_yukle()
     haber_ozeti = guncel_haberleri_cek()
     bugun_str = datetime.utcnow().strftime("%Y-%m-%d")
 
     cikti = {
-        "motor": "openrouter_v2",
+        "motor": "openrouter_v3",
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
         "guncelleme_tarihi": datetime.utcnow().strftime("%d.%m.%Y %H:%M UTC"),
         "kategoriler": {}
@@ -209,7 +207,7 @@ def main():
         mevcut_cevaplar = {s.get("cevap", "").strip().upper() for s in eski_sorular}
 
         print(f"Üretiliyor ({i+1}/{len(sirali_kategoriler)}): {kat['ad']} (Mevcut: {len(eski_sorular)})...")
-        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller)
+        yeni_ham = kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar)
 
         yeni_temiz = []
         eklenen = 0
@@ -217,7 +215,8 @@ def main():
             cevap = s.get("cevap", "").strip().upper()
             harf = s.get("harf", "").strip().upper()
             soru_metni = s.get("soru", "").strip()
-            if cevap and harf and soru_metni and cevap.startswith(harf) and cevap not in mevcut_cevaplar:
+            
+            if soru_kaliteli_mi(soru_metni, cevap, harf) and cevap not in mevcut_cevaplar:
                 mevcut_cevaplar.add(cevap)
                 yeni_temiz.append({
                     "id": f"{kat_id}_{harf}_{int(time.time())}_{eklenen}",
@@ -237,7 +236,7 @@ def main():
             if harf_sayac[h] <= HARF_BASI_MAX_SORU:
                 son_liste.append(item)
 
-        print(f"  -> +{eklenen} hatasiz soru eklendi. Toplam: {len(son_liste)}")
+        print(f"  -> +{eklenen} kaliteli soru eklendi. Toplam: {len(son_liste)}")
         cikti["kategoriler"][kat_id]["sorular"] = son_liste
         if i < len(sirali_kategoriler) - 1:
             time.sleep(3)
