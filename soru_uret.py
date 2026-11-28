@@ -13,14 +13,14 @@ HARF_BASI_MAX_SORU = 40
 CALISMA_BASI_KATEGORI = 2
 
 KATEGORILER = [
-    {"id": "super_lig", "ad": "Süper Lig", "gundem_kullan": True, "odak": "Türkiye Süper Ligi kulüpleri, efsane ve güncel futbolcular, teknik direktörler, gol kralları, derbiler ve stadyumlar"},
-    {"id": "premier_lig", "ad": "İngiltere Premier Lig", "gundem_kullan": False, "odak": "İngiltere Premier Lig kulüpleri, efsane ve güncel futbolcular, menajerler, gol kralları ve ikonik stadyumlar"},
-    {"id": "la_liga", "ad": "İspanya LaLiga", "gundem_kullan": False, "odak": "İspanya LaLiga kulüpleri, El Clasico yıldızları, teknik direktörler, stadyumlar ve gol kralları"},
-    {"id": "serie_a", "ad": "İtalya Serie A", "gundem_kullan": False, "odak": "İtalya Serie A kulüpleri, efsane ve güncel yıldız oyuncular, teknik direktörler ve stadyumlar"},
+    {"id": "super_lig", "ad": "Süper Lig", "gundem_kullan": True, "odak": "Türkiye Süper Ligi kulüpleri, efsane ve güncel futbolcular, teknik direktörler, derbiler, stadyumlar, lakaplar ve kupa tarihi"},
+    {"id": "premier_lig", "ad": "İngiltere Premier Lig", "gundem_kullan": False, "odak": "İngiltere Premier Lig kulüpleri, efsane ve güncel futbolcular, menajerler, gol kralları, ikonik stadyumlar ve kulüp lakapları"},
+    {"id": "la_liga", "ad": "İspanya LaLiga", "gundem_kullan": False, "odak": "İspanya LaLiga kulüpleri, El Clasico yıldızları, Türk futbolcuların LaLiga kariyerleri, teknik direktörler ve stadyumlar"},
+    {"id": "serie_a", "ad": "İtalya Serie A", "gundem_kullan": False, "odak": "İtalya Serie A kulüpleri, İtalya'da oynamış Türk yıldızlar, efsane oyuncular, teknik direktörler ve stadyumlar"},
     {"id": "bundesliga", "ad": "Almanya Bundesliga", "gundem_kullan": False, "odak": "Almanya Bundesliga kulüpleri, gol makineleri, teknik direktörler ve ikonik stadyumlar"},
     {"id": "ligue_1", "ad": "Fransa Ligue 1", "gundem_kullan": False, "odak": "Fransa Ligue 1 kulüpleri, yıldız futbolcular, teknik direktörler ve şampiyonluk tarihi"},
-    {"id": "avrupa_kupalari", "ad": "Avrupa Geceleri", "gundem_kullan": True, "odak": "UEFA Şampiyonlar Ligi, Avrupa Ligi ve Konferans Ligi finalleri, şampiyonlar, gol kralları ve unutulmaz maçlar"},
-    {"id": "milli_turnuvalar", "ad": "Dünya & Uluslar Kupası", "gundem_kullan": False, "odak": "FIFA Dünya Kupası, Avrupa Futbol Şampiyonası ve UEFA Uluslar Ligi tarihi, şampiyon ülkeler ve A Milli Takım yıldızları"}
+    {"id": "avrupa_kupalari", "ad": "Avrupa Geceleri", "gundem_kullan": True, "odak": "UEFA Şampiyonlar Ligi, Avrupa Ligi ve Konferans Ligi finalleri, Türk takımlarının Avrupa zaferleri (2000 UEFA Kupası vb.) ve unutulmaz maçlar"},
+    {"id": "milli_turnuvalar", "ad": "Dünya & Uluslar Kupası", "gundem_kullan": False, "odak": "FIFA Dünya Kupası (özellikle 2002), Avrupa Şampiyonası (Euro 2008 vb.), UEFA Uluslar Ligi ve A Milli Takım efsaneleri"}
 ]
 
 HARFLER = ["A", "B", "C", "Ç", "D", "E", "F", "G", "H", "İ", "K", "L", "M", "N", "O", "Ö", "P", "R", "S", "Ş", "T", "U", "Ü", "V", "Y", "Z"]
@@ -37,7 +37,7 @@ def eski_veriyi_yukle():
         try:
             with open(DOSYA_ADI, "r", encoding="utf-8") as f:
                 veri = json.load(f)
-                if veri.get("motor") != "openrouter_v1":
+                if veri.get("motor") != "openrouter_v2":
                     return {"kategoriler": {}}
                 return veri
         except Exception:
@@ -104,7 +104,7 @@ def llm_cagir(prompt, modeller):
             payload = {
                 "model": model_adi,
                 "messages": [{"role": "user", "content": prompt}],
-                "temperature": 0.2
+                "temperature": 0.25
             }
             req = urllib.request.Request(url, data=json.dumps(payload).encode("utf-8"), headers=HEADERS)
             with urllib.request.urlopen(req, timeout=75) as resp:
@@ -126,8 +126,10 @@ def llm_cagir(prompt, modeller):
 def sorulari_denetle(kat_ad, ham_sorular, modeller):
     if not ham_sorular:
         return []
-    prompt = f"""Sen titiz bir futbol editörüsün. "{kat_ad}" kategorisi için üretilen şu soruları kontrol et.
-Futbol bilgisi yanlış olan, uydurma isim/stat içeren, imlası bozuk olan veya cevap ilk harfi uyuşmayan maddeleri SİL. Sadece %100 doğru ve kusursuz Türkçe ile yazılmış olanları bırak.
+    prompt = f"""Sen titiz bir futbol editörüsün. "{kat_ad}" kategorisi için üretilen şu Passaparola sorularını denetle:
+1. Futbol bilgisi yanlış olan veya uydurma isim/istatistik içeren maddeleri SİL.
+2. Türkçe imlası bozuk olanları düzelt (ı, İ, ş, ğ, ü, ö, ç karakterlerini ve sonundaki "?" işaretini düzelt).
+3. Cevabın ilk harfi "harf" alanıyla uyuşmayan maddeleri SİL.
 Liste: {json.dumps(ham_sorular, ensure_ascii=False)}
 Sadece JSON döndür: {{"sorular": [{{"harf": "A", "soru": "...", "cevap": "..."}}]}}"""
     denetlenmis = llm_cagir(prompt, modeller)
@@ -137,23 +139,31 @@ def kategori_sorulari_uret(kat, haber_ozeti, mevcut_cevaplar, modeller):
     gundem_notu = f"Güncel futbol gündemi (sadece ilham için, haber sitesi/gazete sorma): {haber_ozeti}" if kat["gundem_kullan"] and haber_ozeti else ""
     yasakli_str = ", ".join(list(mevcut_cevaplar)[:40])
 
-    prompt = f"""Sen Türkiye'nin en titiz futbol bilgi yarışması editörüsün.
+    prompt = f"""Sen Türkiye'nin en yaratıcı ve bilgili futbol bilgi yarışması (Passaparola / Parolla) soru yazarısın.
 SADECE şu kategoriye ait sorular yaz: {kat['ad']} ({kat['odak']}). Başka liglerden soru KARIŞTIRMA!
 {gundem_notu}
 
 Şu harfler için Passaparola / Parolla sorusu üret: {', '.join(HARFLER)}
 
-KESİN KURALLAR:
+SORU ÇEŞİTLİLİĞİ ŞABLONU (26 harfe aşağıdaki farklı soru tiplerini dengeli dağıt, hep aynı kalıpta soru yazma!):
+- KLASİK BİLGİ & KUPA: ("Kara Kartallar lakabı hangi takıma aittir?", "Şampiyonlar Ligi'ni en çok kazanan kulüp hangisidir?")
+- KARŞILAŞMA / MAÇLAR: ("2000 UEFA Kupası finalinde Galatasaray hangi İngiliz kulübüyle karşılaştı?", "2005 İstanbul finalinde Liverpool hangi takıma karşı geri döndü?")
+- BEN KİMİM? (3 İPUÇLU): ("İpucu 1: 1972 doğumluyum. İpucu 2: Santrfor oynadım. İpucu 3: A Milli formayla 51 gol attım. Ben kimim?")
+- KARİYER / TRANSFER: ("Arda Güler, Fenerbahçe'den sonra hangi İspanyol devine transfer oldu?")
+- EFSANE GOL / UNUTULMAZ AN: ("Euro 2008'de Çek Cumhuriyeti'ne karşı geri dönüş gollerini atan milli yıldızımız kimdir?")
+- TEKNİK DİREKTÖR & STADYUM/ŞEHİR: ("2002 Dünya Kupası'nda A Milli Takımımızı üçüncülüğe taşıyan teknik direktör kimdir?", "Old Trafford stadyumu hangi İngiliz şehrindedir?")
+- LAKAP / TEZAHÜRAT & FUTBOL TERİMİ: ("'Yaşlı Hanım' lakabı hangi İtalyan kulübüne aittir?", "Bir futbolcunun aynı maçta üç gol atmasına ne ad verilir?")
+
+KESİN DOĞRULUK VE İMLA KURALLARI:
 1. Yalnızca %100 kesin bildiğin gerçek futbol bilgilerine dayalı sorular yaz.
-2. 2026 yılındayız: Takımından ayrılmış olabilecek futbolcular için "oynar" gibi şimdiki zaman yerine "forma giymiştir / efsaneleşmiştir" gibi kesin doğru ifadeler kullan.
-3. Türkçe imla kurallarına %100 uy (ı, İ, ş, ğ, ü, ö, ç harflerini eksiksiz kullan, "stadyum" gibi kelimeleri doğru yaz ve her sorunun sonuna "?" koy).
-4. Cevap MUTLAKA ilgili harfle başlayan gerçek bir FUTBOLCU ADI/SOYADI, KULÜP ADI, TEKNİK DİREKTÖR, STADYUM, MİLLİ TAKIM veya FUTBOL TERİMİ olmalıdır.
+2. 2026 yılındayız: Takımından ayrılmış olabilecek futbolcular için "oynar" yerine "forma giymiştir / yıldızlaşmıştır" gibi kesin doğru ifadeler kullan.
+3. Kusursuz Türkçe imla kullan (ı, İ, ş, ğ, ü, ö, ç harflerini eksiksiz kullan ve her sorunun sonuna "?" koy).
+4. Cevap MUTLAKA ilgili harfle başlayan 1-2 kelimelik, TAMAMEN BÜYÜK HARF, noktalama işaretsiz gerçek bir cevap olmalıdır.
 5. Türkçe İ ve I harflerine uy: "İ" harfi için cevap "İ" ile başlamalı.
-6. Cevaplar TAMAMEN BÜYÜK HARF, noktalama işaretsiz ve en fazla 2 kelime olmalıdır.
-7. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
+6. Daha önce sorulan şu cevapları tekrar kullanma: [{yasakli_str}]
 
 Sadece geçerli JSON döndür:
-{{"sorular": [{{"harf": "A", "soru": "Kusursuz Türkçe ile tek cümlelik soru?", "cevap": "CEVAP"}}]}}"""
+{{"sorular": [{{"harf": "A", "soru": "Soru metni?", "cevap": "CEVAP"}}]}}"""
 
     parsed = llm_cagir(prompt, modeller)
     ham_liste = parsed.get("sorular", [])
@@ -174,7 +184,7 @@ def main():
     bugun_str = datetime.utcnow().strftime("%Y-%m-%d")
 
     cikti = {
-        "motor": "openrouter_v1",
+        "motor": "openrouter_v2",
         "versiyon": datetime.utcnow().strftime("%Y.%m.%d.%H%M"),
         "guncelleme_tarihi": datetime.utcnow().strftime("%d.%m.%Y %H:%M UTC"),
         "kategoriler": {}
