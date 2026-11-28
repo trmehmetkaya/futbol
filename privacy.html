@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071A14" />
+  <title>Privacy Policy — Futbol Bilgi Arenası / Football Trivia Arena</title>
+  <style>
+    :root {
+      --bg: #071A14;
+      --surface: #0E1B2A;
+      --border: rgba(255, 255, 255, 0.1);
+      --border-gold: rgba(245, 196, 81, 0.4);
+      --gold: #F5C451;
+      --green: #22C55E;
+      --text: #F8FAFC;
+      --muted: #94A3B8;
+      --body: #CBD5E1;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 50% -10%, rgba(34, 197, 94, 0.14), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.4);
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+
+    .title-group h1 {
+      font-size: 1.65rem;
+      color: var(--gold);
+      margin-bottom: 4px;
+      line-height: 1.2;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      background: #08121B;
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      letter-spacing: 0.4px;
+    }
+
+    .lang-btn.active {
+      background: var(--gold);
+      color: #08121B;
+    }
+
+    .content-block {
+      display: none;
+    }
+
+    .content-block.active {
+      display: block;
+    }
+
+    h2 {
+      font-size: 1.12rem;
+      color: var(--text);
+      margin-top: 26px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      border-radius: 999px;
+      background: var(--green);
+      flex-shrink: 0;
+    }
+
+    p {
+      color: var(--body);
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    ul {
+      margin-left: 20px;
+      margin-bottom: 14px;
+      color: var(--body);
+      font-size: 0.95rem;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .contact-box {
+      background: rgba(245, 196, 81, 0.08);
+      border: 1px solid var(--border-gold);
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 12px;
+    }
+
+    .contact-box p {
+      margin-bottom: 4px;
+    }
+
+    .contact-box p:last-child {
+      margin-bottom: 0;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="top-row">
+      <div class="title-group">
+        <h1 id="page-heading">Privacy Policy</h1>
+        <p class="meta" id="page-meta">
+          <strong>App:</strong> Football Trivia Arena (Futbol Bilgi Arenası) &nbsp;|&nbsp; <strong>Effective Date:</strong> November 28, 2026
+        </p>
+      </div>
+      <div class="lang-pill" role="group" aria-label="Language">
+        <button id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="lang-en" class="content-block">
+      <p>
+        <strong>Mehmet Kaya</strong> ("we," "our," or "us") developed the <strong>Football Trivia Arena / Futbol Bilgi Arenası</strong> mobile application (Android package: <code>com.futbolarena.app</code>) and its companion web version (collectively, the "App"). This Privacy Policy explains how information is handled when you use the App.
+      </p>
+
+      <h2>1. No Accounts &amp; Local Data Storage</h2>
+      <p>
+        The App does not require user registration, login, or personal account creation. All gameplay progress is stored strictly locally on your device (via Android Jetpack DataStore or browser local storage):
+      </p>
+      <ul>
+        <li>Your match scores, career XP, rank/level, best streaks, and category statistics.</li>
+        <li>IDs of correctly answered questions (used solely to prevent repeat questions during gameplay).</li>
+        <li>App preferences such as selected language (TR/EN), sound/vibration settings, and optional evening reminder preferences.</li>
+      </ul>
+      <p>
+        We do not operate external user servers and do not transmit or store your personal gameplay profile remotely. The App does not access your contacts, camera, microphone, or precise GPS location.
+      </p>
+
+      <h2>2. Question Bank Updates</h2>
+      <p>
+        To keep football trivia questions accurate and up to date, the App periodically fetches read-only question bank files (<code>sorular.json</code> / <code>sorular_en.json</code>) over HTTPS from GitHub (<code>raw.githubusercontent.com</code> and <code>trmehmetkaya.github.io</code>) and caches them locally for offline play. No personal user data is sent with these requests.
+      </p>
+
+      <h2>3. Advertising (Google AdMob — Android App)</h2>
+      <p>
+        The Android version of the App uses <strong>Google AdMob</strong> to display banner, interstitial, and optional rewarded advertisements. To deliver ads, measure ad performance, and prevent fraud or invalid traffic, Google AdMob may automatically collect and process certain device and usage data, including:
+      </p>
+      <ul>
+        <li>Google Advertising ID (AAID).</li>
+        <li>IP address and approximate general location (country/region level).</li>
+        <li>Device information (device model, Android OS version, screen dimensions).</li>
+        <li>Ad interaction and diagnostic data (ad impressions, clicks, crash and performance logs).</li>
+      </ul>
+      <p>
+        Learn more about how Google uses data from partner apps at:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+      </p>
+      <p>
+        You can reset your Advertising ID or opt out of personalized advertising at any time through your Android settings (<strong>Settings &gt; Google &gt; Ads</strong>). Note: The companion web version currently does not serve third-party advertisements.
+      </p>
+
+      <h2>4. Local Evening Notifications</h2>
+      <p>
+        On Android, the App offers optional, non-intrusive evening match reminders scheduled strictly on your device using Android WorkManager (requiring the <code>POST_NOTIFICATIONS</code> permission on Android 13+). No push tokens or personal data are sent to external servers. You can enable, adjust the time of, or disable reminders at any time inside the App's Settings screen or your device's system settings.
+      </p>
+
+      <h2>5. Friend Duel Codes &amp; Links</h2>
+      <p>
+        When you choose to share a duel challenge, the App generates a text code/link containing only the game mode, your match score, and the question IDs played so your friend can play the exact same questions. No personal name, email address, or device identifier is embedded in duel links.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        The App is intended for a general audience aged 13 and older. We do not knowingly collect personally identifiable information from children under 13. If you believe a child under 13 has provided personal data through third-party ad services, please contact us so we can take appropriate action.
+      </p>
+
+      <h2>7. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app improvements or legal requirements. Any updates will be published on this page with a revised effective date.
+      </p>
+
+      <h2>8. Contact Us</h2>
+      <p>If you have any questions or requests regarding this Privacy Policy, please contact us:</p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Mehmet Kaya</p>
+        <p><strong>Email:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- ==================== TÜRKÇE ==================== -->
+    <section id="lang-tr" class="content-block">
+      <p>
+        <strong>Mehmet Kaya</strong> ("biz"), <strong>Futbol Bilgi Arenası / Football Trivia Arena</strong> mobil uygulamasını (Android paket adı: <code>com.futbolarena.app</code>) ve web sürümünü (birlikte "Uygulama") geliştirmiştir. Bu Gizlilik Politikası, Uygulamayı kullandığınızda verilerin nasıl işlendiğini açıklar.
+      </p>
+
+      <h2>1. Üyeliksiz Kullanım ve Yerel Veri Depolama</h2>
+      <p>
+        Uygulama herhangi bir hesap oluşturma, şifreyle giriş yapma veya kişisel kimlik bilgisi talep etmez. Oyun ilerlemeniz yalnızca kendi cihazınızda yerel olarak (Android Jetpack DataStore veya tarayıcı yerel hafızası) saklanır:
+      </p>
+      <ul>
+        <li>Maç skorlarınız, kariyer XP puanınız, seviye/rütbe bilginiz, en iyi kombo seriniz ve kategori istatistikleriniz.</li>
+        <li>Aynı sorunun tekrar sorulmasını önlemek amacıyla yalnızca doğru bildiğiniz soru kimlikleri (ID).</li>
+        <li>Dil tercihiniz (TR/EN), ses/titreşim ayarlarınız ve isteğe bağlı akşam bildirim tercihiniz.</li>
+      </ul>
+      <p>
+        Harici bir kullanıcı veritabanı işletmiyoruz ve oyun verilerinizi dış sunuculara göndermiyoruz. Uygulama rehberinize, kameranıza, mikrofonunuza veya hassas GPS konumunuza erişmez.
+      </p>
+
+      <h2>2. Soru Havuzu Güncellemeleri</h2>
+      <p>
+        Futbol sorularının güncel kalması için Uygulama, GitHub (<code>raw.githubusercontent.com</code> ve <code>trmehmetkaya.github.io</code>) üzerinden yalnızca okuma amaçlı soru dosyalarını (<code>sorular.json</code> / <code>sorular_en.json</code>) HTTPS ile indirir ve çevrimdışı oynanabilmesi için cihazınızda önbelleğe alır. Bu isteklerde hiçbir kişisel kullanıcı verisi gönderilmez.
+      </p>
+
+      <h2>3. Reklam Hizmetleri (Google AdMob — Android Uygulaması)</h2>
+      <p>
+        Uygulamanın Android sürümü; banner, geçiş (interstitial) ve isteğe bağlı ödüllü (rewarded) reklamları göstermek için <strong>Google AdMob</strong> kullanır. Google AdMob, reklam sunmak, performansı ölçmek ve geçersiz trafiği önlemek amacıyla aşağıdaki cihaz ve kullanım verilerini otomatik olarak işleyebilir:
+      </p>
+      <ul>
+        <li>Google Reklam Kimliği (AAID).</li>
+        <li>IP adresi ve genel yaklaşık konum (ülke/bölge düzeyinde).</li>
+        <li>Cihaz bilgileri (cihaz modeli, Android sürümü, ekran boyutları).</li>
+        <li>Reklam etkileşim ve tanılama verileri (gösterimler, tıklamalar, çökme ve performans günlükleri).</li>
+      </ul>
+      <p>
+        Google'ın iş ortağı uygulamalardan elde edilen verileri nasıl kullandığı hakkında ayrıntılı bilgi için:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+      </p>
+      <p>
+        Android cihaz ayarlarınızdan (<strong>Ayarlar &gt; Google &gt; Reklamlar</strong>) Reklam Kimliğinizi istediğiniz zaman sıfırlayabilir veya kişiselleştirilmiş reklamları kapatabilirsiniz. Not: Web sürümünde şu an üçüncü taraf reklam gösterilmemektedir.
+      </p>
+
+      <h2>4. Yerel Akşam Bildirimleri</h2>
+      <p>
+        Android uygulamasında, harici sunucu kullanmadan tamamen cihaz içinde Android WorkManager ile çalışan isteğe bağlı akşam maç davetleri sunulur (Android 13 ve üzeri için <code>POST_NOTIFICATIONS</code> izni gerekir). Dış sunuculara bildirim belirteci veya kişisel veri gönderilmez. Bildirimleri istediğiniz zaman Uygulama içindeki Ayarlar ekranından veya cihaz ayarlarından kapatabilirsiniz.
+      </p>
+
+      <h2>5. Arkadaş Düello Kodları ve Bağlantıları</h2>
+      <p>
+        Bir arkadaşınıza meydan okuma bağlantısı paylaştığınızda oluşturulan kod/link yalnızca oyun modunu, maç puanınızı ve oynanan soru kimliklerini içerir. Düello bağlantılarında adınız, e-posta adresiniz veya cihaz kimliğiniz yer almaz.
+      </p>
+
+      <h2>6. Çocukların Gizliliği</h2>
+      <p>
+        Uygulama 13 yaş ve üzeri genel kitleye yöneliktir. 13 yaşından küçük çocuklardan bilerek kişisel veri toplamıyoruz. 13 yaş altındaki bir çocuğun üçüncü taraf reklam hizmetleri aracılığıyla kişisel veri paylaştığını düşünüyorsanız lütfen bizimle iletişime geçin.
+      </p>
+
+      <h2>7. Politika Değişiklikleri</h2>
+      <p>
+        Bu Gizlilik Politikası zaman zaman güncellenebilir. Yapılan değişiklikler güncel yürürlük tarihiyle birlikte bu sayfada yayınlanır.
+      </p>
+
+      <h2>8. İletişim</h2>
+      <p>Bu Gizlilik Politikası ile ilgili soru veya talepleriniz için bize ulaşabilirsiniz:</p>
+      <div class="contact-box">
+        <p><strong>Geliştirici:</strong> Mehmet Kaya</p>
+        <p><strong>E-posta:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer id="page-footer">
+      &copy; 2026 Mehmet Kaya. All rights reserved.
+    </footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === "tr";
+      document.documentElement.lang = isTr ? "tr" : "en";
+      document.getElementById("lang-tr").classList.toggle("active", isTr);
+      document.getElementById("lang-en").classList.toggle("active", !isTr);
+      document.getElementById("btn-tr").classList.toggle("active", isTr);
+      document.getElementById("btn-en").classList.toggle("active", !isTr);
+
+      document.getElementById("page-heading").textContent = isTr ? "Gizlilik Politikası" : "Privacy Policy";
+      document.getElementById("page-meta").innerHTML = isTr
+        ? "<strong>Uygulama:</strong> Futbol Bilgi Arenası &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 28 Kasım 2026"
+        : "<strong>App:</strong> Football Trivia Arena (Futbol Bilgi Arenası) &nbsp;|&nbsp; <strong>Effective Date:</strong> November 28, 2026";
+      document.getElementById("page-footer").innerHTML = isTr
+        ? "&copy; 2026 Mehmet Kaya. Tüm hakları saklıdır."
+        : "&copy; 2026 Mehmet Kaya. All rights reserved.";
+    }
+
+    const sysLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+    setLang(sysLang.startsWith("tr") ? "tr" : "en");
+  </script>
+</body>
+</html>
