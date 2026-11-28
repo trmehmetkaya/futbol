@@ -13,7 +13,6 @@
   <style>
     :root {
       --bg: #071A14;
-      --bg-grad-top: #0A251C;
       --surface: #0E1B2A;
       --surface-2: #14263A;
       --border: rgba(255, 255, 255, 0.09);
@@ -61,7 +60,7 @@
       width: 100%;
       max-width: 460px;
       min-height: 100dvh;
-      padding: calc(12px + var(--safe-top)) 16px calc(18px + var(--safe-bottom));
+      padding: calc(10px + var(--safe-top)) 15px calc(16px + var(--safe-bottom));
       display: flex;
       flex-direction: column;
       position: relative;
@@ -71,51 +70,85 @@
       display: none;
       flex-direction: column;
       flex: 1;
-      gap: 12px;
+      gap: 11px;
       animation: fadeIn 0.2s ease-out;
     }
-    .screen.active {
-      display: flex;
-    }
+    .screen.active { display: flex; }
 
     @keyframes fadeIn {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
 
-    /* Header */
+    /* Header & Top-Left Language Switcher */
     .topbar {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 8px;
     }
+    .lang-pill {
+      display: inline-flex;
+      align-items: center;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 3px;
+      flex-shrink: 0;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 6px 9px;
+      border-radius: 9px;
+      cursor: pointer;
+      letter-spacing: 0.4px;
+      transition: background 0.15s, color 0.15s;
+    }
+    .lang-btn.active {
+      background: var(--gold);
+      color: #08121B;
+    }
+
     .brand {
       display: flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       min-width: 0;
+      flex: 1;
+      justify-content: center;
     }
     .brand-icon {
-      width: 42px;
-      height: 42px;
+      width: 30px;
+      height: 30px;
       flex-shrink: 0;
     }
+    .brand-text { min-width: 0; text-align: left; }
     .brand-title {
-      font-size: 19px;
-      font-weight: 800;
-      letter-spacing: 0.4px;
+      font-size: 15.5px;
+      font-weight: 900;
+      letter-spacing: 0.3px;
       line-height: 1.1;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .brand-sub {
-      font-size: 12px;
+      font-size: 10.5px;
       color: var(--muted);
       margin-top: 2px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
+
     .icon-btn {
-      width: 42px;
-      height: 42px;
-      border-radius: 13px;
+      width: 38px;
+      height: 38px;
+      border-radius: 12px;
       background: var(--surface);
       border: 1px solid var(--border);
       color: var(--gold);
@@ -124,7 +157,7 @@
       justify-content: center;
       cursor: pointer;
       flex-shrink: 0;
-      font-size: 18px;
+      font-size: 17px;
       transition: transform 0.1s, background 0.15s;
     }
     .icon-btn:active { transform: scale(0.95); background: var(--surface-2); }
@@ -134,10 +167,10 @@
       background: linear-gradient(155deg, #122336 0%, #0D1A28 100%);
       border: 1px solid var(--border-gold);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 15px;
       display: flex;
       flex-direction: column;
-      gap: 12px;
+      gap: 11px;
       box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
     }
     .level-row {
@@ -150,22 +183,26 @@
       display: flex;
       align-items: center;
       gap: 10px;
+      min-width: 0;
     }
     .level-medal {
-      width: 36px;
-      height: 36px;
+      width: 34px;
+      height: 34px;
       border-radius: 50%;
       background: rgba(245, 196, 81, 0.14);
       border: 1.5px solid var(--gold);
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 17px;
+      font-size: 16px;
       flex-shrink: 0;
     }
     .level-title {
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
     .level-xp {
       font-size: 11px;
@@ -173,8 +210,8 @@
       margin-top: 1px;
     }
     .pill {
-      font-size: 11px;
-      font-weight: 700;
+      font-size: 10.5px;
+      font-weight: 800;
       padding: 4px 9px;
       border-radius: 999px;
       letter-spacing: 0.3px;
@@ -209,21 +246,22 @@
       font-weight: 800;
       color: var(--green);
       letter-spacing: 0.7px;
-      margin-bottom: 4px;
+      margin-bottom: 3px;
     }
     .hero-desc {
-      font-size: 13px;
+      font-size: 12.5px;
       color: #CBD5E1;
       line-height: 1.4;
     }
+
     .btn-primary {
       width: 100%;
       border: none;
       border-radius: 14px;
-      padding: 15px 18px;
+      padding: 14px 18px;
       background: linear-gradient(180deg, #F8CD64 0%, #EAB32E 100%);
       color: #08121B;
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 800;
       letter-spacing: 0.5px;
       cursor: pointer;
@@ -243,7 +281,7 @@
       padding: 13px 16px;
       background: var(--surface);
       color: var(--text);
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 700;
       cursor: pointer;
       display: flex;
@@ -258,22 +296,22 @@
     .mode-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
-      gap: 12px;
+      gap: 11px;
       flex: 1;
     }
     .mode-card {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 15px;
+      padding: 14px;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      gap: 12px;
+      gap: 10px;
       cursor: pointer;
       text-align: left;
       transition: transform 0.12s, border-color 0.15s;
-      min-height: 136px;
+      min-height: 132px;
     }
     .mode-card:active { transform: scale(0.97); border-color: var(--border-gold); }
     .mode-head {
@@ -293,13 +331,13 @@
       font-size: 17px;
     }
     .mode-name {
-      font-size: 15px;
+      font-size: 14.5px;
       font-weight: 800;
       color: var(--text);
       margin-bottom: 3px;
     }
     .mode-sub {
-      font-size: 12px;
+      font-size: 11.5px;
       color: var(--muted);
       line-height: 1.3;
     }
@@ -325,21 +363,18 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 15px;
-      padding: 12px 8px;
+      padding: 11px 8px;
       text-align: center;
       display: flex;
       flex-direction: column;
       justify-content: center;
       gap: 3px;
     }
-    .stat-val {
-      font-size: 20px;
-      font-weight: 800;
-    }
+    .stat-val { font-size: 19px; font-weight: 800; }
     .stat-val.green { color: var(--green); }
     .stat-val.gold { color: var(--gold); }
     .stat-lbl {
-      font-size: 10.5px;
+      font-size: 10px;
       font-weight: 700;
       color: var(--muted);
       letter-spacing: 0.4px;
@@ -350,8 +385,8 @@
       background: rgba(245, 196, 81, 0.09);
       border: 1px solid rgba(245, 196, 81, 0.28);
       border-radius: 13px;
-      padding: 9px 12px;
-      font-size: 12px;
+      padding: 8px 11px;
+      font-size: 11.5px;
       color: #E2E8F0;
       display: flex;
       align-items: center;
@@ -363,7 +398,7 @@
       background: transparent;
       border: none;
       color: var(--muted);
-      font-size: 16px;
+      font-size: 15px;
       padding: 2px 6px;
       cursor: pointer;
     }
@@ -394,12 +429,7 @@
       font-weight: 700;
       white-space: nowrap;
     }
-    .chip-back {
-      width: 36px;
-      padding: 0;
-      cursor: pointer;
-      color: var(--text);
-    }
+    .chip-back { width: 36px; padding: 0; cursor: pointer; color: var(--text); }
     .chip-timer {
       background: rgba(34, 197, 94, 0.14);
       border-color: rgba(34, 197, 94, 0.35);
@@ -431,21 +461,14 @@
       justify-content: space-between;
       gap: 8px;
     }
-    .live-score {
-      font-size: 22px;
-      font-weight: 900;
-      color: var(--gold);
-    }
-    .live-score span {
+    .live-score { font-size: 22px; font-weight: 900; color: var(--gold); }
+    .live-score .pts-lbl {
       font-size: 11px;
       color: var(--muted);
       font-weight: 700;
-      margin-left: 3px;
+      margin-left: 4px;
     }
-    .joker-group {
-      display: flex;
-      gap: 6px;
-    }
+    .joker-group { display: flex; gap: 6px; }
     .joker-btn {
       height: 34px;
       padding: 0 10px;
@@ -488,29 +511,16 @@
     .stars { color: var(--gold); font-size: 13px; letter-spacing: 1px; }
     .stars .dim { opacity: 0.25; }
     .q-text {
-      font-size: 16.5px;
+      font-size: 16px;
       font-weight: 700;
       line-height: 1.45;
       color: #F8FAFC;
     }
 
     /* Ben Kimim Clues */
-    .bk-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .bk-title {
-      font-size: 16px;
-      font-weight: 900;
-      color: var(--gold);
-      letter-spacing: 0.5px;
-    }
-    .clue-list {
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
+    .bk-header { display: flex; align-items: center; justify-content: space-between; }
+    .bk-title { font-size: 15.5px; font-weight: 900; color: var(--gold); letter-spacing: 0.5px; }
+    .clue-list { display: flex; flex-direction: column; gap: 8px; }
     .clue-item {
       background: rgba(255,255,255,0.03);
       border: 1px solid rgba(255,255,255,0.09);
@@ -519,7 +529,7 @@
       display: flex;
       gap: 10px;
       align-items: flex-start;
-      font-size: 14px;
+      font-size: 13.5px;
       line-height: 1.4;
       animation: fadeIn 0.2s ease-out;
     }
@@ -543,7 +553,7 @@
       color: var(--gold);
       border-radius: 12px;
       padding: 10px 12px;
-      font-size: 13px;
+      font-size: 12.5px;
       font-weight: 700;
       cursor: pointer;
       text-align: center;
@@ -551,11 +561,7 @@
     .btn-clue:active { transform: scale(0.98); }
 
     /* Options */
-    .options {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
+    .options { display: flex; flex-direction: column; gap: 9px; }
     .opt-btn {
       width: 100%;
       background: var(--surface);
@@ -589,22 +595,10 @@
     }
     .opt-text { flex: 1; line-height: 1.3; }
     .opt-btn.eliminated { opacity: 0.25; text-decoration: line-through; }
-    .opt-btn.correct {
-      background: var(--green-bg);
-      border-color: var(--green);
-    }
-    .opt-btn.correct .opt-letter {
-      background: var(--green);
-      color: #052010;
-    }
-    .opt-btn.wrong {
-      background: var(--red-bg);
-      border-color: var(--red);
-    }
-    .opt-btn.wrong .opt-letter {
-      background: var(--red);
-      color: #fff;
-    }
+    .opt-btn.correct { background: var(--green-bg); border-color: var(--green); }
+    .opt-btn.correct .opt-letter { background: var(--green); color: #052010; }
+    .opt-btn.wrong { background: var(--red-bg); border-color: var(--red); }
+    .opt-btn.wrong .opt-letter { background: var(--red); color: #fff; }
 
     /* Feedback Card */
     .feedback-card {
@@ -630,29 +624,13 @@
     }
     .fb-title.ok { color: var(--green); }
     .fb-title.bad { color: var(--red); }
-    .fb-desc {
-      font-size: 13px;
-      color: #CBD5E1;
-      line-height: 1.45;
-    }
+    .fb-desc { font-size: 13px; color: #CBD5E1; line-height: 1.45; }
 
-    /* Sub-pages (Categories, Duel, Stats, Result) */
-    .page-header {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 4px;
-    }
-    .page-title {
-      font-size: 18px;
-      font-weight: 800;
-    }
+    /* Sub-pages */
+    .page-header { display: flex; align-items: center; gap: 10px; margin-bottom: 4px; }
+    .page-title { font-size: 18px; font-weight: 800; }
 
-    .cat-list {
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
+    .cat-list { display: flex; flex-direction: column; gap: 10px; }
     .cat-card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -673,15 +651,12 @@
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      padding: 16px;
+      padding: 15px;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
-    .input-row {
-      display: flex;
-      gap: 8px;
-    }
+    .input-row { display: flex; gap: 8px; }
     .text-input {
       flex: 1;
       background: #08121B;
@@ -706,6 +681,67 @@
       white-space: nowrap;
     }
 
+    /* Settings Toggle & Time Chips */
+    .setting-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .setting-title { font-size: 14px; font-weight: 700; }
+    .setting-sub { font-size: 11.5px; color: var(--muted); margin-top: 2px; line-height: 1.35; }
+    .switch {
+      position: relative;
+      width: 48px;
+      height: 28px;
+      flex-shrink: 0;
+    }
+    .switch input { opacity: 0; width: 0; height: 0; }
+    .slider {
+      position: absolute;
+      inset: 0;
+      background: rgba(255,255,255,0.14);
+      border-radius: 999px;
+      transition: 0.2s;
+      cursor: pointer;
+    }
+    .slider::before {
+      content: "";
+      position: absolute;
+      width: 22px;
+      height: 22px;
+      left: 3px;
+      top: 3px;
+      background: #fff;
+      border-radius: 50%;
+      transition: 0.2s;
+    }
+    .switch input:checked + .slider { background: var(--gold); }
+    .switch input:checked + .slider::before { transform: translateX(20px); background: #08121B; }
+
+    .time-chips {
+      display: flex;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .time-chip {
+      flex: 1;
+      padding: 8px 10px;
+      border-radius: 11px;
+      background: #08121B;
+      border: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 12.5px;
+      font-weight: 800;
+      cursor: pointer;
+      text-align: center;
+    }
+    .time-chip.active {
+      background: rgba(245, 196, 81, 0.16);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
     /* VS Card */
     .vs-card {
       background: linear-gradient(150deg, #132539, #0C1826);
@@ -717,26 +753,26 @@
       flex-direction: column;
       gap: 12px;
     }
-    .vs-grid {
-      display: grid;
-      grid-template-columns: 1fr auto 1fr;
-      align-items: center;
-      gap: 10px;
-    }
+    .vs-grid { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 10px; }
     .vs-score { font-size: 26px; font-weight: 900; }
     .vs-lbl { font-size: 11px; color: var(--muted); font-weight: 700; letter-spacing: 0.6px; }
     .vs-badge { font-size: 15px; font-weight: 900; color: var(--gold); }
 
-    .bar-row {
-      display: flex;
+    .bar-row { display: flex; flex-direction: column; gap: 5px; }
+    .bar-head { display: flex; justify-content: space-between; font-size: 12.5px; }
+
+    /* Gentle First-Match Reminder Card */
+    .reminder-prompt {
+      background: rgba(34, 197, 94, 0.1);
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      border-radius: 15px;
+      padding: 13px;
+      display: none;
       flex-direction: column;
-      gap: 5px;
+      gap: 9px;
+      text-align: left;
     }
-    .bar-head {
-      display: flex;
-      justify-content: space-between;
-      font-size: 12.5px;
-    }
+    .reminder-prompt.show { display: flex; }
 
     .toast {
       position: fixed;
@@ -758,10 +794,7 @@
       text-align: center;
       box-shadow: 0 10px 25px rgba(0,0,0,0.45);
     }
-    .toast.show {
-      opacity: 1;
-      transform: translateX(-50%) translateY(0);
-    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
   </style>
 </head>
 <body>
@@ -769,22 +802,28 @@
     <!-- ==================== HOME SCREEN ==================== -->
     <section id="screen-home" class="screen active">
       <div class="topbar">
+        <div class="lang-pill" role="group" aria-label="Language">
+          <button id="btn-lang-tr" class="lang-btn" onclick="setLanguage('tr')">TR</button>
+          <button id="btn-lang-en" class="lang-btn" onclick="setLanguage('en')">EN</button>
+        </div>
+
         <div class="brand">
           <svg class="brand-icon" viewBox="0 0 64 64" fill="none">
             <path d="M32 5L54 14V31C54 45 44.5 55.2 32 60C19.5 55.2 10 45 10 31V14L32 5Z" fill="#0E1B2A" stroke="#F5C451" stroke-width="3.5"/>
             <circle cx="32" cy="31" r="11" stroke="#22C55E" stroke-width="3"/>
             <polygon points="32,23 34.6,28.4 40.5,29 36,33 37.3,38.8 32,35.7 26.7,38.8 28,33 23.5,29 29.4,28.4" fill="#F5C451"/>
           </svg>
-          <div>
-            <div class="brand-title">FUTBOL BİLGİ ARENASI</div>
-            <div class="brand-sub">Türk &amp; Dünya Futbolu Bilgi Arenası</div>
+          <div class="brand-text">
+            <div class="brand-title" id="ui-app-title">FUTBOL BİLGİ ARENASI</div>
+            <div class="brand-sub" id="ui-app-sub">Türk &amp; Dünya Futbolu</div>
           </div>
         </div>
-        <button class="icon-btn" onclick="openStats()" title="İstatistikler">📊</button>
+
+        <button class="icon-btn" onclick="openStats()" id="btn-open-stats" title="İstatistikler & Ayarlar">📊</button>
       </div>
 
       <div id="pwa-tip" class="pwa-tip" style="display:none;">
-        <span>📲 <b>iPhone ipucu:</b> Safari'de <b>Paylaş → Ana Ekrana Ekle</b> ile tam ekran uygulama gibi oyna.</span>
+        <span id="ui-pwa-tip">📲 <b>iPhone ipucu:</b> Safari'de <b>Paylaş → Ana Ekrana Ekle</b> ile tam ekran oyna.</span>
         <button onclick="dismissPwaTip()">✕</button>
       </div>
 
@@ -792,7 +831,7 @@
         <div class="level-row">
           <div class="level-left">
             <div class="level-medal">🏅</div>
-            <div>
+            <div style="min-width:0">
               <div class="level-title" id="home-rank">SEVİYE 1 • Amatör Küme</div>
               <div class="level-xp" id="home-xp-text">0 / 500 XP</div>
             </div>
@@ -802,10 +841,10 @@
         <div class="xp-track"><div class="xp-fill" id="home-xp-bar" style="width:0%"></div></div>
         <div class="hero-copy-row">
           <div>
-            <div class="hero-kicker">STADYUM IŞIKLARI YANDI</div>
-            <div class="hero-desc">10 soruluk karma maçta kombo serini yakala, futbol bilgini kanıtla.</div>
+            <div class="hero-kicker" id="ui-hero-kicker">STADYUM IŞIKLARI YANDI</div>
+            <div class="hero-desc" id="ui-hero-desc">10 soruluk karma maçta kombo serini yakala, futbol bilgini kanıtla.</div>
           </div>
-          <svg width="48" height="48" viewBox="0 0 48 48" style="flex-shrink:0">
+          <svg width="46" height="46" viewBox="0 0 48 48" style="flex-shrink:0">
             <circle cx="24" cy="24" r="20" fill="none" stroke="#F5C451" stroke-width="2.5"/>
             <polygon points="24,14 33,20.5 29.5,31 18.5,31 15,20.5" fill="#22C55E" fill-opacity="0.22" stroke="#22C55E" stroke-width="2"/>
             <line x1="24" y1="4" x2="24" y2="14" stroke="#F5C451" stroke-width="2"/>
@@ -815,17 +854,17 @@
             <line x1="5" y1="18" x2="15" y2="20.5" stroke="#F5C451" stroke-width="2"/>
           </svg>
         </div>
-        <button class="btn-primary" onclick="startQuickMatch()">HIZLI MAÇ BAŞLAT →</button>
+        <button class="btn-primary" id="ui-btn-quick" onclick="startQuickMatch()">HIZLI MAÇ BAŞLAT →</button>
       </div>
 
       <div class="mode-grid">
         <button class="mode-card" onclick="startBenKimim()">
           <div class="mode-head">
             <div class="mode-ico">🕵️</div>
-            <span class="pill pill-gold">3 İPUCU</span>
+            <span class="pill pill-gold" id="ui-pill-clues">3 İPUCU</span>
           </div>
           <div>
-            <div class="mode-name">Ben Kimim?</div>
+            <div class="mode-name" id="ui-mode-bk">Ben Kimim?</div>
             <div class="mode-sub" id="home-bk-meta">Efsane oyuncular • 3 ipucu</div>
           </div>
           <div class="mode-foot"><span id="home-best-bk">Rekor: 0</span><span>→</span></div>
@@ -834,11 +873,11 @@
         <button class="mode-card" onclick="startTimeAttack()">
           <div class="mode-head">
             <div class="mode-ico">⏱️</div>
-            <span class="pill pill-green">90 SN</span>
+            <span class="pill pill-green" id="ui-pill-ta">90 SN</span>
           </div>
           <div>
-            <div class="mode-name">Zamana Karşı</div>
-            <div class="mode-sub">90 sn • +3sn / -5sn</div>
+            <div class="mode-name" id="ui-mode-ta">Zamana Karşı</div>
+            <div class="mode-sub" id="ui-sub-ta">90 sn • +3sn / -5sn</div>
           </div>
           <div class="mode-foot green"><span id="home-best-ta">Rekor: 0</span><span>→</span></div>
         </button>
@@ -846,40 +885,40 @@
         <button class="mode-card" onclick="openCategories()">
           <div class="mode-head">
             <div class="mode-ico">🏟️</div>
-            <span class="pill pill-blue">ÖZEL LİG</span>
+            <span class="pill pill-blue" id="ui-pill-cat">ÖZEL LİG</span>
           </div>
           <div>
-            <div class="mode-name">Kategori Arenası</div>
+            <div class="mode-name" id="ui-mode-cat">Kategori Arenası</div>
             <div class="mode-sub" id="home-cat-count">Lig &amp; tema seçimi</div>
           </div>
-          <div class="mode-foot blue"><span id="home-pool-count">Yükleniyor...</span><span>→</span></div>
+          <div class="mode-foot blue"><span id="home-pool-count">...</span><span>→</span></div>
         </button>
 
         <button class="mode-card" onclick="openDuel()">
           <div class="mode-head">
             <div class="mode-ico">⚔️</div>
-            <span class="pill pill-gold">DÜELLO</span>
+            <span class="pill pill-gold" id="ui-pill-duel">DÜELLO</span>
           </div>
           <div>
-            <div class="mode-name">Meydan Oku</div>
-            <div class="mode-sub">Aynı 10 soruda arkadaşınla kapış</div>
+            <div class="mode-name" id="ui-mode-duel">Meydan Oku</div>
+            <div class="mode-sub" id="ui-sub-duel">Aynı 10 soruda arkadaşınla kapış</div>
           </div>
-          <div class="mode-foot"><span>Kod Gir / Başlat</span><span>→</span></div>
+          <div class="mode-foot"><span id="ui-foot-duel">Kod Gir / Başlat</span><span>→</span></div>
         </button>
       </div>
 
       <div class="stats-row">
         <div class="stat-box">
           <div class="stat-val" id="stat-matches">0</div>
-          <div class="stat-lbl">TOPLAM MAÇ</div>
+          <div class="stat-lbl" id="ui-lbl-matches">TOPLAM MAÇ</div>
         </div>
         <div class="stat-box">
           <div class="stat-val green" id="stat-acc">%0</div>
-          <div class="stat-lbl">İSABET</div>
+          <div class="stat-lbl" id="ui-lbl-acc">İSABET</div>
         </div>
         <div class="stat-box">
           <div class="stat-val gold" id="stat-streak">0x</div>
-          <div class="stat-lbl">EN İYİ SERİ</div>
+          <div class="stat-lbl" id="ui-lbl-streak">EN İYİ SERİ</div>
         </div>
       </div>
     </section>
@@ -901,7 +940,7 @@
       <div class="progress-track"><div class="progress-fill" id="quiz-bar" style="width:100%"></div></div>
 
       <div class="score-joker-row">
-        <div class="live-score"><span id="quiz-score-val" style="font-size:22px;color:var(--gold);margin:0">0</span><span>PUAN</span></div>
+        <div class="live-score"><span id="quiz-score-val">0</span><span class="pts-lbl" id="ui-pts-lbl">PUAN</span></div>
         <div class="joker-group">
           <button class="joker-btn" id="btn-joker-50" onclick="useFiftyFifty()">50:50 (<span id="cnt-50">2</span>)</button>
           <button class="joker-btn" id="btn-joker-time" onclick="useExtraTime()">+10s (<span id="cnt-time">2</span>)</button>
@@ -910,32 +949,30 @@
 
       <div class="q-card">
         <div class="q-meta">
-          <span class="pill pill-gold" id="q-cat-pill">Süper Lig</span>
+          <span class="pill pill-gold" id="q-cat-pill"></span>
           <span class="stars" id="q-stars">★★<span class="dim">★★</span></span>
         </div>
 
-        <!-- Classic Question View -->
         <div id="classic-block">
           <div class="q-text" id="q-text"></div>
         </div>
 
-        <!-- Ben Kimim View -->
         <div id="bk-block" style="display:none; flex-direction:column; gap:10px;">
           <div class="bk-header">
-            <div class="bk-title">BEN KİMİM?</div>
-            <span class="pill pill-green" id="bk-reward-pill">ÖDÜL: 300 PUAN</span>
+            <div class="bk-title" id="ui-bk-title">BEN KİMİM?</div>
+            <span class="pill pill-green" id="bk-reward-pill"></span>
           </div>
           <div class="clue-list" id="bk-clues"></div>
-          <button class="btn-clue" id="btn-next-clue" onclick="revealNextClue()">+ Sonraki İpucunu Aç</button>
+          <button class="btn-clue" id="btn-next-clue" onclick="revealNextClue()"></button>
         </div>
       </div>
 
       <div class="options" id="options-box"></div>
 
       <div class="feedback-card" id="feedback-card">
-        <div class="fb-title" id="fb-title">DOĞRU CEVAP</div>
+        <div class="fb-title" id="fb-title"></div>
         <div class="fb-desc" id="fb-desc"></div>
-        <button class="btn-primary" id="btn-next-q" onclick="nextQuestion()">SONRAKİ SORU →</button>
+        <button class="btn-primary" id="btn-next-q" onclick="nextQuestion()"></button>
       </div>
     </section>
 
@@ -943,7 +980,7 @@
     <section id="screen-categories" class="screen">
       <div class="page-header">
         <button class="chip chip-back" onclick="showScreen('home')">←</button>
-        <div class="page-title">Kategori Arenası</div>
+        <div class="page-title" id="ui-cat-page-title">Kategori Arenası</div>
       </div>
       <div class="cat-list" id="cat-list"></div>
     </section>
@@ -952,68 +989,103 @@
     <section id="screen-duel" class="screen">
       <div class="page-header">
         <button class="chip chip-back" onclick="showScreen('home')">←</button>
-        <div class="page-title">Meydan Oku (Düello)</div>
+        <div class="page-title" id="ui-duel-page-title">Meydan Oku (Düello)</div>
       </div>
 
       <div class="panel">
-        <div style="font-size:15px;font-weight:800;">🔑 Arkadaşından Gelen Kodu / Linki Gir</div>
-        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;">
-          WhatsApp'tan gelen tüm mesajı, linki veya <b style="color:var(--gold)">FB2-...</b> kodunu yapıştır; birebir aynı sorularda kapış!
-        </div>
+        <div style="font-size:15px;font-weight:800;" id="ui-duel-enter-title">🔑 Arkadaşından Gelen Kodu / Linki Gir</div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;" id="ui-duel-enter-desc"></div>
         <div class="input-row">
-          <input id="duel-input" class="text-input" type="text" placeholder="FB2-HM-2450-tr_001,..." />
-          <button class="btn-small" onclick="pasteDuelCode()">Yapıştır</button>
+          <input id="duel-input" class="text-input" type="text" placeholder="FB2-HM-2450-tr_004,..." />
+          <button class="btn-small" id="ui-btn-paste" onclick="pasteDuelCode()">Yapıştır</button>
         </div>
         <div id="duel-error" style="font-size:12px;color:var(--red);display:none;"></div>
-        <button class="btn-primary" onclick="startDuelFromInput()">DÜELLOYU BAŞLAT ⚔️</button>
+        <button class="btn-primary" id="ui-btn-start-duel" onclick="startDuelFromInput()">DÜELLOYU BAŞLAT ⚔️</button>
       </div>
 
       <div class="panel">
-        <div style="font-size:15px;font-weight:800;">⚡ Yeni Düello Başlat &amp; Paylaş</div>
-        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;">
-          Önce 10 soruyu sen çöz, maç bitiminde oluşan linki Android veya iPhone kullanan arkadaşına gönder!
-        </div>
-        <button class="btn-secondary" onclick="startQuickMatch()">⚽ 10 Soruluk Hızlı Maç Düellosu</button>
-        <button class="btn-secondary" onclick="startBenKimim()">🕵️ Ben Kimim? Düellosu</button>
+        <div style="font-size:15px;font-weight:800;" id="ui-duel-new-title">⚡ Yeni Düello Başlat &amp; Paylaş</div>
+        <div style="font-size:12.5px;color:var(--muted);line-height:1.4;" id="ui-duel-new-desc"></div>
+        <button class="btn-secondary" id="ui-btn-duel-hm" onclick="startQuickMatch()"></button>
+        <button class="btn-secondary" id="ui-btn-duel-bk" onclick="startBenKimim()"></button>
       </div>
     </section>
 
-    <!-- ==================== STATS SCREEN ==================== -->
+    <!-- ==================== STATS & SETTINGS SCREEN ==================== -->
     <section id="screen-stats" class="screen">
       <div class="page-header">
         <button class="chip chip-back" onclick="showScreen('home')">←</button>
-        <div class="page-title">İstatistikler &amp; Havuz</div>
+        <div class="page-title" id="ui-stats-page-title">İstatistikler &amp; Ayarlar</div>
       </div>
 
       <div class="stats-row">
         <div class="stat-box">
           <div class="stat-val" id="st-total-q">0</div>
-          <div class="stat-lbl">ÇÖZÜLEN</div>
+          <div class="stat-lbl" id="ui-st-answered">ÇÖZÜLEN</div>
         </div>
         <div class="stat-box">
           <div class="stat-val green" id="st-correct-q">0</div>
-          <div class="stat-lbl">DOĞRU</div>
+          <div class="stat-lbl" id="ui-st-correct">DOĞRU</div>
         </div>
         <div class="stat-box">
           <div class="stat-val gold" id="st-locked-q">0</div>
-          <div class="stat-lbl">TAMAMLANAN</div>
+          <div class="stat-lbl" id="ui-st-locked">TAMAMLANAN</div>
+        </div>
+      </div>
+
+      <!-- Settings Panel: Sound & Evening Reminder -->
+      <div class="panel">
+        <div class="setting-row">
+          <div>
+            <div class="setting-title" id="ui-set-sound-title">🔊 Ses Efektleri</div>
+            <div class="setting-sub" id="ui-set-sound-sub">Doğru ve yanlış cevap tonları</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="chk-sound" onchange="toggleSound(this.checked)" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <hr style="border:none;border-top:1px solid var(--border);" />
+
+        <div class="setting-row">
+          <div>
+            <div class="setting-title" id="ui-set-rem-title">🔔 Akşam Maç Bildirimleri</div>
+            <div class="setting-sub" id="ui-set-rem-sub">Akşam saatinde nazik oyun daveti</div>
+          </div>
+          <label class="switch">
+            <input type="checkbox" id="chk-reminder" onchange="toggleReminder(this.checked)" />
+            <span class="slider"></span>
+          </label>
+        </div>
+
+        <div id="reminder-options" style="display:none;flex-direction:column;gap:8px;">
+          <div class="time-chips">
+            <button class="time-chip" data-time="19:30" onclick="selectReminderTime('19:30')">19:30</button>
+            <button class="time-chip" data-time="20:30" onclick="selectReminderTime('20:30')">20:30</button>
+            <button class="time-chip" data-time="21:30" onclick="selectReminderTime('21:30')">21:30</button>
+          </div>
+          <button class="btn-secondary" style="padding:10px 12px;font-size:12.5px;border-color:var(--border-gold);color:var(--gold);" id="ui-btn-ics" onclick="downloadCalendarReminder()">
+            📅 iPhone Takvim Hatırlatıcısı Ekle (20:30)
+          </button>
+          <div style="font-size:11px;color:var(--muted);line-height:1.35;" id="ui-rem-note"></div>
         </div>
       </div>
 
       <div class="panel" id="st-cat-panel">
-        <div style="font-size:14px;font-weight:800;">Kategori İsabet Oranları</div>
+        <div style="font-size:14px;font-weight:800;" id="ui-st-cat-title">Kategori İsabet Oranları</div>
         <div id="st-cat-bars" style="display:flex;flex-direction:column;gap:10px;"></div>
       </div>
 
       <div class="panel">
-        <div style="display:flex;justify-content:space-between;align-items:center;">
-          <div>
-            <div style="font-size:14px;font-weight:800;">Soru Havuzu</div>
-            <div style="font-size:12px;color:var(--muted);margin-top:2px;" id="st-pool-info">Yükleniyor...</div>
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+          <div style="min-width:0">
+            <div style="font-size:14px;font-weight:800;" id="ui-st-pool-title">Soru Havuzu</div>
+            <div style="font-size:12px;color:var(--muted);margin-top:2px;" id="st-pool-info">...</div>
           </div>
-          <button class="btn-small" style="height:36px;" onclick="syncQuestions(true)">Güncelle</button>
+          <button class="btn-small" style="height:36px;" id="ui-btn-sync" onclick="syncQuestions(currentLang, true)">Güncelle</button>
         </div>
-        <button class="btn-secondary" style="font-size:12.5px;color:#FCA5A5;" onclick="resetSolvedPool()">Çözülen Soru Hafızasını Sıfırla</button>
+        <button class="btn-secondary" style="font-size:12.5px;color:#FCA5A5;" id="ui-btn-reset" onclick="resetSolvedPool()">Çözülen Soru Hafızasını Sıfırla</button>
       </div>
     </section>
 
@@ -1028,12 +1100,12 @@
         <div id="res-vs-status" class="pill pill-green" style="align-self:center;font-size:13px;padding:6px 14px;">🏆 KAZANDIN!</div>
         <div class="vs-grid">
           <div>
-            <div class="vs-lbl">RAKİBİN</div>
+            <div class="vs-lbl" id="ui-vs-opp">RAKİBİN</div>
             <div class="vs-score" id="res-opp-score" style="color:var(--muted);">0</div>
           </div>
           <div class="vs-badge">VS</div>
           <div>
-            <div class="vs-lbl">SEN</div>
+            <div class="vs-lbl" id="ui-vs-you">SEN</div>
             <div class="vs-score" id="res-my-score" style="color:var(--gold);">0</div>
           </div>
         </div>
@@ -1042,81 +1114,335 @@
       <div class="hero-card" style="text-align:center;">
         <div style="font-size:12px;font-weight:800;color:var(--green);letter-spacing:0.8px;" id="res-subtitle">MAÇ TAMAMLANDI</div>
         <div style="font-size:44px;font-weight:900;color:var(--gold);line-height:1;" id="res-score">0</div>
-        <div style="font-size:12.5px;color:var(--muted);" id="res-xp-gained">+0 XP kazanıldı</div>
+        <div style="font-size:12.5px;color:var(--muted);" id="res-xp-gained">+0 XP</div>
 
         <div class="stats-row" style="margin-top:6px;">
           <div class="stat-box">
             <div class="stat-val green" id="res-correct">0</div>
-            <div class="stat-lbl">DOĞRU</div>
+            <div class="stat-lbl" id="ui-res-correct">DOĞRU</div>
           </div>
           <div class="stat-box">
             <div class="stat-val" id="res-wrong" style="color:var(--red);">0</div>
-            <div class="stat-lbl">YANLIŞ</div>
+            <div class="stat-lbl" id="ui-res-wrong">YANLIŞ</div>
           </div>
           <div class="stat-box">
             <div class="stat-val gold" id="res-combo">1x</div>
-            <div class="stat-lbl">MAKS KOMBO</div>
+            <div class="stat-lbl" id="ui-res-combo">MAKS KOMBO</div>
           </div>
         </div>
       </div>
 
+      <!-- Gentle First-Match Evening Reminder Invite -->
+      <div id="res-reminder-prompt" class="reminder-prompt">
+        <div style="font-size:13.5px;font-weight:800;color:var(--green);" id="ui-rem-ask-title">🔔 Akşam Maç Daveti İster misin?</div>
+        <div style="font-size:12px;color:#CBD5E1;line-height:1.4;" id="ui-rem-ask-desc"></div>
+        <div style="display:flex;gap:8px;">
+          <button class="btn-primary" style="padding:10px 12px;font-size:12.5px;" id="ui-rem-ask-yes" onclick="acceptFirstMatchReminder()"></button>
+          <button class="btn-secondary" style="padding:10px 12px;font-size:12.5px;" id="ui-rem-ask-no" onclick="dismissFirstMatchReminder()"></button>
+        </div>
+      </div>
+
       <button class="btn-primary" id="btn-share-duel" onclick="shareDuel()">⚔️ ARKADAŞINA MEYDAN OKU</button>
-      <button class="btn-secondary" onclick="replayLastMode()">🔄 Tekrar Oyna</button>
-      <button class="btn-secondary" onclick="showScreen('home')">🏠 Ana Menüye Dön</button>
+      <button class="btn-secondary" id="ui-btn-replay" onclick="replayLastMode()">🔄 Tekrar Oyna</button>
+      <button class="btn-secondary" id="ui-btn-home" onclick="showScreen('home')">🏠 Ana Menüye Dön</button>
     </section>
   </div>
 
   <div id="toast" class="toast"></div>
 
   <script>
-    // ==================== EMBEDDED FALLBACK QUESTIONS ====================
-    const FALLBACK_QUESTIONS = [
-      {id:"tr_001",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:1,soru:"Süper Lig tarihinde bir sezonu hiç mağlubiyet almadan (namağlup) tamamlayan tek takım hangisidir?",secenekler:["Galatasaray","Beşiktaş","Fenerbahçe","Trabzonspor"],dogru:"Beşiktaş",aciklama:"Beşiktaş, 1991-92 sezonunda Gordon Milne yönetiminde 30 maçta 23 galibiyet ve 7 beraberlikle namağlup şampiyon oldu."},
-      {id:"tr_003",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:1,soru:"Süper Lig tarihinde İstanbul dışından şampiyonluk çıkaran ilk Anadolu kulübü hangisidir?",secenekler:["Bursaspor","Trabzonspor","Eskişehirspor","Sivasspor"],dogru:"Trabzonspor",aciklama:"Trabzonspor, 1975-76 sezonunda Ahmet Suat Özyazıcı yönetiminde şampiyon olarak İstanbul hegemonyasını kırdı."},
-      {id:"tr_014",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:2,soru:"Trabzonspor'un 38 yıllık şampiyonluk hasretini bitirdiği 2021-22 sezonunda takımın teknik direktörü kimdi?",secenekler:["Ünal Karaman","Şenol Güneş","Abdullah Avcı","Ersun Yanal"],dogru:"Abdullah Avcı",aciklama:"Abdullah Avcı, 1983-84 sezonunun ardından Trabzonspor'a 2021-22'de bitime 3 hafta kala şampiyonluğu kazandırdı."},
-      {id:"tr_032",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:3,soru:"2023-24 Süper Lig sezonunu 102 puanla tamamlayarak lig tarihinde 100 puan barajını aşan ilk kulüp hangisidir?",secenekler:["Fenerbahçe","Galatasaray","Beşiktaş","Trabzonspor"],dogru:"Galatasaray",aciklama:"Okan Buruk yönetimindeki Galatasaray 102 puanla rekor kırarken, Fenerbahçe 99 puanla ikinci sırada yer aldı."},
-      {id:"tr_049",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:1,soru:"Euro 2008'de Türkiye'nin Çek Cumhuriyeti'ni 2-0'dan gelip 3-2 yendiği unutulmaz maçta son iki golü kim attı?",secenekler:["Arda Turan","Semih Şentürk","Nihat Kahveci","Tuncay Şanlı"],dogru:"Nihat Kahveci",aciklama:"Arda Turan'ın golünün ardından Nihat Kahveci 87. ve 89. dakikalarda fileleri havalandırarak tarihi geri dönüşü tamamladı."},
-      {id:"tr_056",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:2,soru:"Euro 2024 son 16 turunda Türkiye'nin Avusturya'yı 2-1 mağlup ettiği maçta iki golümüzü de hangi stoper kaydetti?",secenekler:["Abdülkerim Bardakcı","Merih Demiral","Samet Akaydin","Kaan Ayhan"],dogru:"Merih Demiral",aciklama:"Merih Demiral 57. saniyede ve 59. dakikada attığı gollerle maçın yıldızı olurken, Mert Günok 90+4'te tarihi bir kurtarış yaptı."},
-      {id:"tr_057",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:2,soru:"Euro 2024'te Gürcistan'a attığı muhteşem golle Avrupa Şampiyonası tarihinde ilk maçında gol atan en genç oyuncu olan yıldızımız kimdir?",secenekler:["Kenan Yıldız","Arda Güler","Semih Kılıçsoy","Ferdi Kadıoğlu"],dogru:"Arda Güler",aciklama:"Arda Güler, Cristiano Ronaldo'ya ait olan 'ilk Euro maçında gol atan en genç oyuncu' rekorunu Gürcistan karşısında kırdı."},
-      {id:"tr_074",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:1,soru:"Fenerbahçe, 2007-08 UEFA Şampiyonlar Ligi çeyrek finalinde hangi İngiliz ekibine elendi?",secenekler:["Arsenal","Liverpool","Chelsea","Manchester United"],dogru:"Chelsea",aciklama:"Kadıköy'de 2-1 kazanan Fenerbahçe, Stamford Bridge'deki rövanşı 2-0 kaybederek yarı finalin eşiğinden döndü."},
-      {id:"tr_077",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:2,soru:"2017-18 sezonunda Şampiyonlar Ligi grubunu namağlup (14 puanla) lider tamamlayan ilk Türk kulübü hangisidir?",secenekler:["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],dogru:"Beşiktaş",aciklama:"Şenol Güneş yönetimindeki Beşiktaş; Porto, Leipzig ve Monaco'nun bulunduğu grupta 4 galibiyet 2 beraberlikle rekor kırdı."},
-      {id:"wd_008",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:2,soru:"Euro 2024 finalinde İngiltere'yi 2-1 mağlup ederek Avrupa Şampiyonası'nı 4 kez kazanan ilk ülke hangisi oldu?",secenekler:["Almanya","İspanya","Fransa","İtalya"],dogru:"İspanya",aciklama:"İspanya; 1964, 2008, 2012 ve 2024 zaferleriyle Avrupa Şampiyonası tarihinin en çok şampiyon olan ülkesi oldu."},
-      {id:"wd_011",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:2,soru:"2023-24 sezonunda Xabi Alonso yönetiminde Bundesliga tarihinin ilk namağlup şampiyonu olan kulüp hangisidir?",secenekler:["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","RB Leipzig"],dogru:"Bayer Leverkusen",aciklama:"Bayer Leverkusen, 28 galibiyet ve 6 beraberlikle Bayern Münih'in 11 yıllık hegemonyasına namağlup son verdi."},
-      {id:"wd_043",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:2,soru:"2023 yılında İstanbul Atatürk Olimpiyat Stadyumu'nda oynanan Şampiyonlar Ligi finalinde Inter'i 1-0 yenerek tarihindeki ilk kupayı kazanan kulüp hangisidir?",secenekler:["Paris Saint-Germain","Manchester City","Arsenal","Tottenham"],dogru:"Manchester City",aciklama:"Pep Guardiola yönetimindeki Manchester City, Rodri'nin 68. dakikadaki golüyle kupayı kaldırıp üçleme (Treble) yaptı."},
-      {id:"tr_096",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["1972 yılında Sakarya'da doğdum, santrfor olarak oynadım.","2002 Dünya Kupası'nda Güney Kore'ye 11. saniyede turnuva tarihinin en hızlı golünü attım.","A Milli Takım formasıyla 51 gol atarak tüm zamanların gol rekorunu kırdım."],secenekler:["Hakan Şükür","Burak Yılmaz","Tanju Çolak","Nihat Kahveci"],dogru:"Hakan Şükür",aciklama:"Hakan Şükür, Süper Lig (249) ve A Milli Takım (51) tarihinin en çok gol atan oyuncusudur."},
-      {id:"tr_098",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Brezilya'da Coritiba, Palmeiras ve Cruzeiro takımlarında yıldızlaştım.","2004-2012 arasında Fenerbahçe formasıyla iki kez Süper Lig gol kralı oldum.","Kadıköy Yoğurtçu Parkı'na taraftarların girişimiyle heykelim dikildi."],secenekler:["Roberto Carlos","Alex de Souza","Lincoln","Deivid"],dogru:"Alex de Souza",aciklama:"Alex de Souza, Fenerbahçe tarihinde 136 Süper Lig golüyle kulübün en ikonik yabancı oyuncusudur."},
-      {id:"tr_110",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:2,ipuclari:["Portekiz Milli Takımı ile Euro 2016 şampiyonluğu yaşadım.","Ayak dışıyla yaptığım 'Trivela' vuruşları ve rabona ortalarımla tanınırım.","Beşiktaş'ta iki farklı dönemde forma giyip taraftarın sevgilisi oldum."],secenekler:["Simao Sabrosa","Ricardo Quaresma","Pepe","Nani"],dogru:"Ricardo Quaresma",aciklama:"Ricardo Quaresma, Beşiktaş formasıyla iki Süper Lig ve bir Türkiye Kupası şampiyonluğu kazandı."},
-      {id:"tr_111",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:2,ipuclari:["Ajax, Real Madrid ve Inter gibi Avrupa devlerinde 10 numara oynadım.","2010'da Inter ile üçleme (Treble) yapıp Hollanda ile Dünya Kupası finali oynadım.","2013-2017 arasında Galatasaray formasıyla Juventus'a karlı maçta unutulmaz bir gol attım."],secenekler:["Didier Drogba","Wesley Sneijder","Dirk Kuyt","Robin van Persie"],dogru:"Wesley Sneijder",aciklama:"Wesley Sneijder, Galatasaray ile 2 Süper Lig şampiyonluğu ve 3 Türkiye Kupası kazandı."},
-      {id:"wd_096",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["1987 yılında Arjantin'in Rosario şehrinde doğdum ve La Masia altyapısında yetiştim.","8 kez Ballon d'Or (Altın Top) kazanarak kırılması imkansıza yakın bir rekor kırdım.","2022 Katar Dünya Kupası'nda Arjantin'in kaptanı olarak kupayı kaldırdım."],secenekler:["Diego Maradona","Lionel Messi","Ángel Di María","Sergio Agüero"],dogru:"Lionel Messi",aciklama:"Lionel Messi, kulüp ve milli takım düzeyinde kazanılabilecek tüm büyük kupaları müzesine götüren efsanedir."},
-      {id:"wd_097",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Portekiz'in Madeira adasında doğdum; Sporting, Manchester United, Real Madrid ve Juventus formaları giydim.","UEFA Şampiyonlar Ligi tarihinin 140 golle en çok gol atan futbolcusuyum.","5 Ballon d'Or ödülüm ve Portekiz ile Euro 2016 şampiyonluğum var."],secenekler:["Luís Figo","Cristiano Ronaldo","Eusébio","Bruno Fernandes"],dogru:"Cristiano Ronaldo",aciklama:"Cristiano Ronaldo, hem kulüp hem de milli takımlar düzeyinde resmi maç gol rekorlarının sahibidir."}
+    // ==================== I18N STRINGS (TR & EN) ====================
+    const I18N = {
+      tr: {
+        docTitle: "Futbol Bilgi Arenası",
+        appTitle: "FUTBOL BİLGİ ARENASI",
+        appSub: "Türk & Dünya Futbolu",
+        pwaTip: "📲 <b>iPhone ipucu:</b> Safari'de <b>Paylaş → Ana Ekrana Ekle</b> ile tam ekran uygulama gibi oyna.",
+        heroKicker: "STADYUM IŞIKLARI YANDI",
+        heroDesc: "10 soruluk karma maçta kombo serini yakala, futbol bilgini kanıtla.",
+        btnQuick: "HIZLI MAÇ BAŞLAT →",
+        pillClues: "3 İPUCU",
+        modeBk: "Ben Kimim?",
+        pillTa: "90 SN",
+        modeTa: "Zamana Karşı",
+        subTa: "90 sn • +3sn / -5sn",
+        pillCat: "ÖZEL LİG",
+        modeCat: "Kategori Arenası",
+        pillDuel: "DÜELLO",
+        modeDuel: "Meydan Oku",
+        subDuel: "Aynı 10 soruda arkadaşınla kapış",
+        footDuel: "Kod Gir / Başlat",
+        lblMatches: "TOPLAM MAÇ",
+        lblAcc: "İSABET",
+        lblStreak: "EN İYİ SERİ",
+        levelPrefix: "SEVİYE",
+        maxLevel: "MAKS SEVİYE",
+        recordCap: "REKOR",
+        recordLbl: "Rekor",
+        legendsSub: (n) => `${n} efsane • 3 ipucu`,
+        catSub: (n) => `${n} lig & tema seçimi`,
+        poolReady: (n) => `${n} soru hazır`,
+        ptsLbl: "PUAN",
+        bkTitle: "BEN KİMİM?",
+        bkReward: (p) => `ÖDÜL: ${p} PUAN`,
+        bkNextClue: (idx, p) => `+ ${idx}. İpucunu Aç (Ödül: ${p} Puan)`,
+        taProgress: (n) => `${n}. Soru`,
+        correctTitle: "✔ DOĞRU CEVAP",
+        wrongTitle: "✖ YANLIŞ CEVAP",
+        timeoutTitle: "✖ SÜRE DOLDU",
+        lifeLost: "-1 CAN",
+        ptsGained: (p) => `+${p} PUAN`,
+        btnNextQ: "SONRAKİ SORU →",
+        btnSeeResult: "SONUCU GÖR →",
+        extraTimeToast: "⏱ +10 saniye eklendi!",
+        catPageTitle: "Kategori Arenası",
+        catItemMeta: (tot, done) => `${tot} soru • ${done} doğru tamamlandı`,
+        playBtn: "OYNA →",
+        duelPageTitle: "Meydan Oku (Düello)",
+        duelEnterTitle: "🔑 Arkadaşından Gelen Kodu / Linki Gir",
+        duelEnterDesc: "WhatsApp'tan gelen tüm mesajı, linki veya <b style='color:var(--gold)'>FB2-...</b> kodunu yapıştır; birebir aynı sorularda kapış!",
+        btnPaste: "Yapıştır",
+        btnStartDuel: "DÜELLOYU BAŞLAT ⚔️",
+        duelNewTitle: "⚡ Yeni Düello Başlat & Paylaş",
+        duelNewDesc: "Önce 10 soruyu sen çöz, maç bitiminde oluşan linki Android veya iPhone kullanan arkadaşına gönder!",
+        btnDuelHm: "⚽ 10 Soruluk Hızlı Maç Düellosu",
+        btnDuelBk: "🕵️ Ben Kimim? Düellosu",
+        duelInvalid: "Geçersiz düello kodu. Örnek: FB2-HM-2450-tr_004,tr_014,...",
+        pastedToast: "📋 Panodan yapıştırıldı",
+        pasteManualToast: "Metin kutusuna uzun basıp yapıştırabilirsin.",
+        statsPageTitle: "İstatistikler & Ayarlar",
+        stAnswered: "ÇÖZÜLEN",
+        stCorrect: "DOĞRU",
+        stLocked: "TAMAMLANAN",
+        setSoundTitle: "🔊 Ses Efektleri",
+        setSoundSub: "Doğru ve yanlış cevap tonları",
+        setRemTitle: "🔔 Akşam Maç Bildirimleri",
+        setRemSub: "Rahatsız etmeyen akşam davet hatırlatıcısı",
+        btnIcs: (t) => `📅 iPhone Takvim Hatırlatıcısı Ekle (${t})`,
+        remNote: "iPhone Safari arka planda sunucusuz bildirim göndermediği için yukarıdaki butonla Apple Takvim'e tek dokunuşla sessiz akşam hatırlatıcısı (20:30 vb.) ekleyebilirsin.",
+        stCatTitle: "Kategori İsabet Oranları",
+        stPoolTitle: "Soru Havuzu (TR)",
+        btnSync: "Güncelle",
+        btnReset: "Çözülen Soru Hafızasını Sıfırla",
+        poolInfo: (n, v, src) => `${n} soru • v${v} (${src})`,
+        srcLive: "GitHub Canlı",
+        srcCache: "Önbellek",
+        srcFallback: "Yedek Paket",
+        syncOkToast: (n, v) => `✅ ${n} soru güncellendi (v${v})`,
+        syncFailToast: "ℹ️ Güncel paket indirilemedi, mevcut havuz aktif.",
+        resetToast: "🔄 Çözülen soru hafızası sıfırlandı.",
+        modeTitleHM: "Hızlı Maç",
+        modeTitleBK: "Ben Kimim?",
+        modeTitleTA: "Zamana Karşı",
+        modeTitleDuelHM: "Meydan Oku Düellosu",
+        modeTitleDuelBK: "Ben Kimim? Düellosu",
+        resComplete: "MAÇ TAMAMLANDI",
+        resNoLives: "CANLARIN TÜKENDİ",
+        resXp: (x) => `+${x} XP kazanıldı`,
+        resCorrect: "DOĞRU",
+        resWrong: "YANLIŞ",
+        resCombo: "MAKS KOMBO",
+        vsOpp: "RAKİBİN",
+        vsYou: "SEN",
+        vsWin: "🏆 KAZANDIN!",
+        vsDraw: "🤝 BERABERE!",
+        vsLose: "🔥 KAYBETTİN!",
+        btnShareDuel: "⚔️ ARKADAŞINA MEYDAN OKU",
+        btnShareRematch: "⚔️ RÖVANŞ LİNKİ PAYLAŞ",
+        btnReplay: "🔄 Tekrar Oyna",
+        btnHome: "🏠 Ana Menüye Dön",
+        shareTitle: "Futbol Bilgi Arenası Düellosu",
+        shareMsg: (score, url, code) => `⚽ Futbol Bilgi Arenası'nda ${score} puan yaptım! Aynı sorularda beni geçebilir misin?\n\n📱 iPhone / Tarayıcıdan hemen oyna:\n${url}\n\n🔑 Android Düello Kodu:\n${code}`,
+        copiedToast: "📋 Düello linki kopyalandı, WhatsApp'tan gönderebilirsin!",
+        copyPrompt: "Düello mesajını kopyala:",
+        remAskTitle: "🔔 Akşam Maç Daveti İster misin?",
+        remAskDesc: "Her akşam 20:30'da rahatsız etmeyen bir futbol hatırlatıcısı eklemek ister misin? İstediğin zaman Ayarlar'dan kapatabilirsin.",
+        remAskYes: "Evet, 20:30 Ekle",
+        remAskNo: "Şimdilik Hayır",
+        icsToast: "📅 Takvim hatırlatıcısı indirildi! Açıp 'Ekle'ye dokunman yeterli.",
+        icsSummary: "⚽ Futbol Bilgi Arenası — Akşam Maçı",
+        icsDesc: "Stadyum ışıkları yandı! 10 soruluk hızlı bir futbol maçına hazır mısın?",
+        ranks: [
+          { xp: 0, lv: 1, name: "Amatör Küme" },
+          { xp: 500, lv: 2, name: "Bölgesel Lig" },
+          { xp: 1500, lv: 3, name: "1. Lig" },
+          { xp: 3500, lv: 4, name: "Süper Lig" },
+          { xp: 7000, lv: 5, name: "Şampiyonlar Ligi" },
+          { xp: 12000, lv: 6, name: "Futbol Ordinaryüsü" }
+        ]
+      },
+      en: {
+        docTitle: "Football Trivia Arena",
+        appTitle: "FOOTBALL ARENA",
+        appSub: "Global Football Trivia",
+        pwaTip: "📲 <b>iPhone tip:</b> Tap <b>Share → Add to Home Screen</b> in Safari to play fullscreen like an app.",
+        heroKicker: "STADIUM LIGHTS ARE ON",
+        heroDesc: "Build your combo streak in a 10-question mixed match and prove your football IQ.",
+        btnQuick: "START QUICK MATCH →",
+        pillClues: "3 CLUES",
+        modeBk: "Who Am I?",
+        pillTa: "90 SEC",
+        modeTa: "Time Attack",
+        subTa: "90s • +3s / -5s",
+        pillCat: "LEAGUES",
+        modeCat: "Category Arena",
+        pillDuel: "DUEL",
+        modeDuel: "Challenge",
+        subDuel: "Play the exact same 10 questions",
+        footDuel: "Enter Code / Play",
+        lblMatches: "MATCHES",
+        lblAcc: "ACCURACY",
+        lblStreak: "BEST STREAK",
+        levelPrefix: "LEVEL",
+        maxLevel: "MAX LEVEL",
+        recordCap: "BEST",
+        recordLbl: "Best",
+        legendsSub: (n) => `${n} icons • 3 clues`,
+        catSub: (n) => `${n} leagues & topics`,
+        poolReady: (n) => `${n} questions ready`,
+        ptsLbl: "PTS",
+        bkTitle: "WHO AM I?",
+        bkReward: (p) => `REWARD: ${p} PTS`,
+        bkNextClue: (idx, p) => `+ Reveal Clue #${idx} (Reward: ${p} Pts)`,
+        taProgress: (n) => `Q #${n}`,
+        correctTitle: "✔ CORRECT",
+        wrongTitle: "✖ WRONG ANSWER",
+        timeoutTitle: "✖ TIME'S UP",
+        lifeLost: "-1 LIFE",
+        ptsGained: (p) => `+${p} PTS`,
+        btnNextQ: "NEXT QUESTION →",
+        btnSeeResult: "SEE RESULT →",
+        extraTimeToast: "⏱ +10 seconds added!",
+        catPageTitle: "Category Arena",
+        catItemMeta: (tot, done) => `${tot} questions • ${done} solved`,
+        playBtn: "PLAY →",
+        duelPageTitle: "Challenge (Duel)",
+        duelEnterTitle: "🔑 Enter Friend's Code / Link",
+        duelEnterDesc: "Paste the full message, link, or <b style='color:var(--gold)'>FB2-...</b> code to play the exact same questions!",
+        btnPaste: "Paste",
+        btnStartDuel: "START DUEL ⚔️",
+        duelNewTitle: "⚡ Start & Share New Duel",
+        duelNewDesc: "Finish a 10-question match first, then share the challenge link with friends on Android or iPhone!",
+        btnDuelHm: "⚽ 10-Question Quick Match Duel",
+        btnDuelBk: "🕵️ Who Am I? Duel",
+        duelInvalid: "Invalid duel code. Example: FB2-HM-2450-en_001,en_046,...",
+        pastedToast: "📋 Pasted from clipboard",
+        pasteManualToast: "Long-press the input box to paste.",
+        statsPageTitle: "Stats & Settings",
+        stAnswered: "ANSWERED",
+        stCorrect: "CORRECT",
+        stLocked: "MASTERED",
+        setSoundTitle: "🔊 Sound Effects",
+        setSoundSub: "Audio feedback on answers",
+        setRemTitle: "🔔 Evening Match Reminders",
+        setRemSub: "Non-intrusive evening match invite",
+        btnIcs: (t) => `📅 Add iPhone Calendar Reminder (${t})`,
+        remNote: "iOS Safari cannot trigger offline background push notifications, so tap above to add a gentle recurring Apple Calendar reminder at your chosen evening time.",
+        stCatTitle: "Category Accuracy",
+        stPoolTitle: "Question Pool (EN)",
+        btnSync: "Update",
+        btnReset: "Reset Solved Question Memory",
+        poolInfo: (n, v, src) => `${n} questions • v${v} (${src})`,
+        srcLive: "GitHub Live",
+        srcCache: "Cached",
+        srcFallback: "Offline Pack",
+        syncOkToast: (n, v) => `✅ Updated ${n} questions (v${v})`,
+        syncFailToast: "ℹ️ Could not fetch remote pack, keeping active pool.",
+        resetToast: "🔄 Solved question memory reset.",
+        modeTitleHM: "Quick Match",
+        modeTitleBK: "Who Am I?",
+        modeTitleTA: "Time Attack",
+        modeTitleDuelHM: "Challenge Duel",
+        modeTitleDuelBK: "Who Am I? Duel",
+        resComplete: "MATCH COMPLETE",
+        resNoLives: "OUT OF LIVES",
+        resXp: (x) => `+${x} XP earned`,
+        resCorrect: "CORRECT",
+        resWrong: "WRONG",
+        resCombo: "MAX COMBO",
+        vsOpp: "OPPONENT",
+        vsYou: "YOU",
+        vsWin: "🏆 YOU WON!",
+        vsDraw: "🤝 IT'S A DRAW!",
+        vsLose: "🔥 YOU LOST!",
+        btnShareDuel: "⚔️ CHALLENGE A FRIEND",
+        btnShareRematch: "⚔️ SHARE REMATCH LINK",
+        btnReplay: "🔄 Play Again",
+        btnHome: "🏠 Back to Home",
+        shareTitle: "Football Trivia Arena Duel",
+        shareMsg: (score, url, code) => `⚽ I scored ${score} pts in Football Trivia Arena! Can you beat me on the exact same questions?\n\n📱 Play instantly on iPhone / Web:\n${url}\n\n🔑 Android Duel Code:\n${code}`,
+        copiedToast: "📋 Duel link copied! Share it on WhatsApp.",
+        copyPrompt: "Copy challenge message:",
+        remAskTitle: "🔔 Want an Evening Match Reminder?",
+        remAskDesc: "Would you like a gentle 20:30 evening reminder so you never miss a quick match? You can disable it anytime in Settings.",
+        remAskYes: "Yes, Add 20:30",
+        remAskNo: "Not Now",
+        icsToast: "📅 Calendar reminder downloaded! Tap to add to Apple Calendar.",
+        icsSummary: "⚽ Football Trivia Arena — Evening Match",
+        icsDesc: "Stadium lights are on! Ready for a quick 10-question football match tonight?",
+        ranks: [
+          { xp: 0, lv: 1, name: "Amateur League" },
+          { xp: 500, lv: 2, name: "Regional Division" },
+          { xp: 1500, lv: 3, name: "Second Tier" },
+          { xp: 3500, lv: 4, name: "Premier Tier" },
+          { xp: 7000, lv: 5, name: "Champions League" },
+          { xp: 12000, lv: 6, name: "Football Legend" }
+        ]
+      }
+    };
+
+    // ==================== 10 VERIFIED POST-2005 FALLBACK QUESTIONS PER LANGUAGE ====================
+    const FALLBACK_TR = [
+      {id:"tr_004",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:1,soru:"2009-10 sezonunda Süper Lig şampiyonu olarak lig tarihinde kupayı kaldıran beşinci farklı kulüp hangisidir?",secenekler:["Bursaspor","Başakşehir","Sivasspor","Gaziantepspor"],dogru:"Bursaspor",aciklama:"Ertuğrul Sağlam yönetimindeki Bursaspor, 2009-10 sezonunu 75 puanla zirvede tamamlayarak tarihi bir şampiyonluk yaşadı."},
+      {id:"tr_032",tip:"coktan_secmeli",kategori:"Süper Lig & Türk Futbolu",zorluk:2,soru:"2023-24 Süper Lig sezonunu 102 puanla tamamlayarak lig tarihinde 100 puan barajını aşan ilk kulüp hangisidir?",secenekler:["Fenerbahçe","Galatasaray","Beşiktaş","Trabzonspor"],dogru:"Galatasaray",aciklama:"Okan Buruk yönetimindeki Galatasaray 102 puanla rekor kırarken, Fenerbahçe 99 puanla ikinci sırada yer aldı."},
+      {id:"tr_056",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:2,soru:"Euro 2024 son 16 turunda Türkiye'nin Avusturya'yı 2-1 mağlup ettiği maçta iki golümüzü de hangi stoper kaydetti?",secenekler:["Abdülkerim Bardakcı","Merih Demiral","Samet Akaydin","Kaan Ayhan"],dogru:"Merih Demiral",aciklama:"Merih Demiral 57. saniyede ve 59. dakikada attığı gollerle maçın yıldızı oldu."},
+      {id:"tr_057",tip:"coktan_secmeli",kategori:"Milli Takım",zorluk:1,soru:"Euro 2024'te Gürcistan'a attığı muhteşem golle Avrupa Şampiyonası tarihinde ilk maçında gol atan en genç oyuncu olan yıldızımız kimdir?",secenekler:["Kenan Yıldız","Arda Güler","Semih Kılıçsoy","Ferdi Kadıoğlu"],dogru:"Arda Güler",aciklama:"Arda Güler, ilk Euro maçında gol atan en genç oyuncu rekorunu Gürcistan karşısında kırdı."},
+      {id:"tr_077",tip:"coktan_secmeli",kategori:"Avrupa Geceleri",zorluk:2,soru:"2017-18 sezonunda Şampiyonlar Ligi grubunu namağlup (14 puanla) lider tamamlayan ilk Türk kulübü hangisidir?",secenekler:["Galatasaray","Fenerbahçe","Beşiktaş","Trabzonspor"],dogru:"Beşiktaş",aciklama:"Şenol Güneş yönetimindeki Beşiktaş grupta 4 galibiyet 2 beraberlikle rekor kırdı."},
+      {id:"wd_008",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:1,soru:"Euro 2024 finalinde İngiltere'yi 2-1 mağlup ederek Avrupa Şampiyonası'nı 4 kez kazanan ilk ülke hangisi oldu?",secenekler:["Almanya","İspanya","Fransa","İtalya"],dogru:"İspanya",aciklama:"İspanya, Euro 2024 zaferiyle Avrupa Şampiyonası tarihinin en çok şampiyon olan ülkesi oldu."},
+      {id:"wd_011",tip:"coktan_secmeli",kategori:"Dünya Futbolu",zorluk:2,soru:"2023-24 sezonunda Xabi Alonso yönetiminde Bundesliga tarihinin ilk namağlup şampiyonu olan kulüp hangisidir?",secenekler:["Bayern Münih","Borussia Dortmund","Bayer Leverkusen","RB Leipzig"],dogru:"Bayer Leverkusen",aciklama:"Bayer Leverkusen, 28 galibiyet ve 6 beraberlikle namağlup şampiyonluğa ulaştı."},
+      {id:"tr_184",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Gençlerbirliği altyapısından yetişip 2023 yazında Fenerbahçe'den Real Madrid'e transfer oldum.","Euro 2024'te Gürcistan'a attığım sol ayak füzesiyle turnuvaya damga vurdum.","2023-24 sezonunda Real Madrid ile Şampiyonlar Ligi şampiyonluğu yaşayan 2005 doğumlu milli yıldızım."],secenekler:["Kenan Yıldız","Arda Güler","Semih Kılıçsoy","Can Uzun"],dogru:"Arda Güler",aciklama:"Arda Güler, Real Madrid ile hem LaLiga hem de UEFA Şampiyonlar Ligi zaferi yaşadı."},
+      {id:"tr_098",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Brezilya'da Coritiba, Palmeiras ve Cruzeiro takımlarında yıldızlaştım.","2005-2012 arasında Fenerbahçe kaptanı olarak iki kez Süper Lig gol kralı oldum.","Kadıköy Yoğurtçu Parkı'na taraftarların girişimiyle heykelim dikildi."],secenekler:["Roberto Carlos","Alex de Souza","Lincoln","Deivid"],dogru:"Alex de Souza",aciklama:"Alex de Souza, Fenerbahçe tarihinin en ikonik yabancı kaptanıdır."},
+      {id:"wd_096",tip:"ben_kimim",kategori:"Efsane Futbolcular",zorluk:1,ipuclari:["Arjantin'in Rosario şehrinde doğdum ve Barcelona'nın La Masia altyapısından yetiştim.","8 kez Ballon d'Or (Altın Top) kazanarak tarihi bir rekor kırdım.","2022 Katar Dünya Kupası'nda Arjantin'in kaptanı olarak kupayı kaldırdım."],secenekler:["Diego Maradona","Lionel Messi","Ángel Di María","Sergio Agüero"],dogru:"Lionel Messi",aciklama:"Lionel Messi, 8 Ballon d'Or ve 2022 Dünya Kupası zaferiyle futbol tarihine geçti."}
     ];
 
-    const RANKS = [
-      { xp: 0, lv: 1, name: "Amatör Küme" },
-      { xp: 500, lv: 2, name: "Bölgesel Lig" },
-      { xp: 1500, lv: 3, name: "1. Lig" },
-      { xp: 3500, lv: 4, name: "Süper Lig" },
-      { xp: 7000, lv: 5, name: "Şampiyonlar Ligi" },
-      { xp: 12000, lv: 6, name: "Futbol Ordinaryüsü" }
+    const FALLBACK_EN = [
+      {id:"en_001",tip:"coktan_secmeli",kategori:"Champions League & Europe",zorluk:1,soru:"Which club came back from 3-0 down at halftime to defeat AC Milan on penalties in the 2005 UEFA Champions League final in Istanbul?",secenekler:["Manchester United","Liverpool","Chelsea","Arsenal"],dogru:"Liverpool",aciklama:"Liverpool scored three goals in six second-half minutes before winning on penalties in Istanbul."},
+      {id:"en_005",tip:"coktan_secmeli",kategori:"Champions League & Europe",zorluk:1,soru:"Which club won their first-ever UEFA Champions League trophy in 2023 by defeating Inter Milan 1-0 in Istanbul?",secenekler:["Paris Saint-Germain","Manchester City","Arsenal","Tottenham Hotspur"],dogru:"Manchester City",aciklama:"Rodri's 68th-minute strike sealed Manchester City's maiden Champions League title and historic Treble."},
+      {id:"en_046",tip:"coktan_secmeli",kategori:"Premier League",zorluk:1,soru:"Which club pulled off a 5000-to-1 miracle to win the 2015-16 Premier League title under Claudio Ranieri?",secenekler:["Nottingham Forest","Leicester City","Aston Villa","Newcastle United"],dogru:"Leicester City",aciklama:"Led by Jamie Vardy, Riyad Mahrez, and N'Golo Kanté, Leicester City won the Premier League by 10 points."},
+      {id:"en_048",tip:"coktan_secmeli",kategori:"Premier League",zorluk:1,soru:"Who scored a record 36 goals in the 2022-23 Premier League season for Manchester City?",secenekler:["Mohamed Salah","Erling Haaland","Harry Kane","Son Heung-min"],dogru:"Erling Haaland",aciklama:"Erling Haaland broke the single-season Premier League scoring record in his debut campaign."},
+      {id:"en_086",tip:"coktan_secmeli",kategori:"World Cup & Euros",zorluk:1,soru:"Which nation won the 2022 FIFA World Cup in Qatar by defeating France on penalties after a thrilling 3-3 draw?",secenekler:["Brazil","Argentina","Croatia","Spain"],dogru:"Argentina",aciklama:"Lionel Messi scored twice in the final as Argentina won the shootout 4-2."},
+      {id:"en_087",tip:"coktan_secmeli",kategori:"World Cup & Euros",zorluk:1,soru:"Which country became the first nation to win four UEFA European Championships by beating England 2-1 in the Euro 2024 final?",secenekler:["Germany","Spain","France","Italy"],dogru:"Spain",aciklama:"Spain won all seven of their matches at Euro 2024 in Germany."},
+      {id:"en_121",tip:"coktan_secmeli",kategori:"Top European Leagues",zorluk:1,soru:"Which club completed the first unbeaten season in Bundesliga history in 2023-24 under manager Xabi Alonso?",secenekler:["Bayern Munich","Borussia Dortmund","Bayer Leverkusen","RB Leipzig"],dogru:"Bayer Leverkusen",aciklama:"Bayer Leverkusen won 28 and drew 6 of their 34 matches to finish unbeaten."},
+      {id:"en_201",tip:"ben_kimim",kategori:"Football Icons",zorluk:1,ipuclari:["I graduated from Barcelona's La Masia academy and won a record eight Ballon d'Or trophies.","After leaving Barcelona in 2021, I played for Paris Saint-Germain before joining Inter Miami.","I captained Argentina to glory at the 2022 FIFA World Cup in Qatar."],secenekler:["Ángel Di María","Lionel Messi","Sergio Agüero","Lautaro Martínez"],dogru:"Lionel Messi",aciklama:"Lionel Messi is the most decorated player in football history."},
+      {id:"en_203",tip:"ben_kimim",kategori:"Football Icons",zorluk:1,ipuclari:["I scored in the 2018 World Cup final as a 19-year-old to help France lift the trophy.","After becoming Paris Saint-Germain's all-time top scorer, I joined Real Madrid in summer 2024.","I scored a hat-trick in the 2022 World Cup final against Argentina."],secenekler:["Ousmane Dembélé","Kylian Mbappé","Antoine Griezmann","Karim Benzema"],dogru:"Kylian Mbappé",aciklama:"Kylian Mbappé won the 2022 World Cup Golden Boot with eight goals."},
+      {id:"en_205",tip:"ben_kimim",kategori:"Football Icons",zorluk:1,ipuclari:["I rose through Birmingham City's academy and starred at Borussia Dortmund before joining Real Madrid in 2023.","Wearing the number 5 shirt, I won LaLiga Player of the Season and the Champions League in my debut Madrid year.","I am famous for my arms-outstretched celebration and a 95th-minute bicycle kick at Euro 2024."],secenekler:["Phil Foden","Jude Bellingham","Bukayo Saka","Declan Rice"],dogru:"Jude Bellingham",aciklama:"Jude Bellingham became an instant superstar at the Santiago Bernabéu."}
     ];
 
-    const STORAGE_KEY = "futbol_arena_state_v1";
-    const CACHE_KEY = "futbol_arena_pool_cache_v1";
+    const STORAGE_KEY = "futbol_arena_state_v2";
+    const CACHE_KEY_PREFIX = "futbol_arena_pool_cache_v2_";
     const BASE_WEB_URL = "https://trmehmetkaya.github.io/futbol/";
-    const RAW_JSON_URL = "https://raw.githubusercontent.com/trmehmetkaya/futbol/main/sorular.json";
+    const REMOTE_URLS = {
+      tr: ["./sorular.json", "https://raw.githubusercontent.com/trmehmetkaya/futbol/main/sorular.json"],
+      en: ["./sorular_en.json", "https://raw.githubusercontent.com/trmehmetkaya/futbol/main/sorular_en.json"]
+    };
 
     // ==================== STATE ====================
-    let pool = [...FALLBACK_QUESTIONS];
-    let poolVersion = "Başlangıç";
-    let poolSource = "Gömülü Yedek";
-
     let user = loadUser();
+    let currentLang = detectInitialLang();
+    let pools = { tr: [...FALLBACK_TR], en: [...FALLBACK_EN] };
+    let poolMeta = {
+      tr: { version: "1.0", sourceKey: "srcFallback" },
+      en: { version: "1.0", sourceKey: "srcFallback" }
+    };
+
     let match = null;
     let timerHandle = null;
     let lastModeConfig = null;
+    let audioCtx = null;
 
     function defaultUser() {
       return {
+        lang: null, // null = auto-detect on first launch
         xp: 0,
         matches: 0,
         totalAnswered: 0,
@@ -1127,13 +1453,18 @@
         bestTA: 0,
         correctIds: [],
         catStats: {},
-        pwaTipDismissed: false
+        pwaTipDismissed: false,
+        soundEnabled: true,
+        reminderEnabled: false,
+        reminderTime: "20:30",
+        reminderPromptSeen: false
       };
     }
 
     function loadUser() {
       try {
-        const raw = localStorage.getItem(STORAGE_KEY);
+        // Migrate v1 state seamlessly if present
+        const raw = localStorage.getItem(STORAGE_KEY) || localStorage.getItem("futbol_arena_state_v1");
         if (!raw) return defaultUser();
         return { ...defaultUser(), ...JSON.parse(raw) };
       } catch (e) {
@@ -1145,7 +1476,49 @@
       try { localStorage.setItem(STORAGE_KEY, JSON.stringify(user)); } catch (e) {}
     }
 
-    // Generate clean PNG apple-touch-icon for iOS home screen
+    function detectInitialLang() {
+      if (user.lang === "tr" || user.lang === "en") return user.lang;
+      const sys = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+      return sys.startsWith("tr") ? "tr" : "en";
+    }
+
+    function t() { return I18N[currentLang]; }
+    function activePool() { return pools[currentLang]; }
+
+    // ==================== SOUND (Web Audio API) ====================
+    function playTone(isCorrect) {
+      if (!user.soundEnabled) return;
+      try {
+        const AudioCtor = window.AudioContext || window.webkitAudioContext;
+        if (!AudioCtor) return;
+        if (!audioCtx) audioCtx = new AudioCtor();
+        if (audioCtx.state === "suspended") audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        if (isCorrect) {
+          osc.type = "sine";
+          osc.frequency.setValueAtTime(523.25, now);
+          osc.frequency.exponentialRampToValueAtTime(783.99, now + 0.14);
+          gain.gain.setValueAtTime(0.12, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.22);
+          osc.start(now);
+          osc.stop(now + 0.23);
+        } else {
+          osc.type = "triangle";
+          osc.frequency.setValueAtTime(240, now);
+          osc.frequency.exponentialRampToValueAtTime(140, now + 0.18);
+          gain.gain.setValueAtTime(0.14, now);
+          gain.gain.exponentialRampToValueAtTime(0.001, now + 0.24);
+          osc.start(now);
+          osc.stop(now + 0.25);
+        }
+      } catch (e) {}
+    }
+
+    // ==================== APPLE TOUCH ICON ====================
     function buildAppleIcon() {
       try {
         const c = document.createElement("canvas");
@@ -1170,41 +1543,225 @@
       } catch (e) {}
     }
 
-    // ==================== DATA SYNC ====================
-    function loadCachedPool() {
-      try {
-        const raw = localStorage.getItem(CACHE_KEY);
-        if (!raw) return;
-        const parsed = JSON.parse(raw);
-        if (parsed && Array.isArray(parsed.sorular) && parsed.sorular.length >= 10) {
-          pool = parsed.sorular;
-          poolVersion = parsed.versiyon || "1.0.0";
-          poolSource = "Önbellek";
-        }
-      } catch (e) {}
+    // ==================== LANGUAGE SWITCH & STATIC UI ====================
+    async function setLanguage(lang, persist = true) {
+      if (lang !== "tr" && lang !== "en") return;
+      currentLang = lang;
+      if (persist) {
+        user.lang = lang;
+        saveUser();
+      }
+      document.documentElement.lang = lang;
+      applyTranslations();
+      renderHome();
+      renderStats();
+      if (pools[lang].length <= 10) {
+        await syncQuestions(lang, false);
+      }
     }
 
-    async function syncQuestions(manual = false) {
-      const urls = ["./sorular.json?t=" + Date.now(), RAW_JSON_URL + "?t=" + Date.now()];
-      for (const url of urls) {
+    function applyTranslations() {
+      const s = t();
+      document.title = s.docTitle;
+      document.getElementById("btn-lang-tr").classList.toggle("active", currentLang === "tr");
+      document.getElementById("btn-lang-en").classList.toggle("active", currentLang === "en");
+
+      document.getElementById("ui-app-title").textContent = s.appTitle;
+      document.getElementById("ui-app-sub").textContent = s.appSub;
+      document.getElementById("btn-open-stats").title = s.statsPageTitle;
+      document.getElementById("ui-pwa-tip").innerHTML = s.pwaTip;
+      document.getElementById("ui-hero-kicker").textContent = s.heroKicker;
+      document.getElementById("ui-hero-desc").textContent = s.heroDesc;
+      document.getElementById("ui-btn-quick").textContent = s.btnQuick;
+      document.getElementById("ui-pill-clues").textContent = s.pillClues;
+      document.getElementById("ui-mode-bk").textContent = s.modeBk;
+      document.getElementById("ui-pill-ta").textContent = s.pillTa;
+      document.getElementById("ui-mode-ta").textContent = s.modeTa;
+      document.getElementById("ui-sub-ta").textContent = s.subTa;
+      document.getElementById("ui-pill-cat").textContent = s.pillCat;
+      document.getElementById("ui-mode-cat").textContent = s.modeCat;
+      document.getElementById("ui-pill-duel").textContent = s.pillDuel;
+      document.getElementById("ui-mode-duel").textContent = s.modeDuel;
+      document.getElementById("ui-sub-duel").textContent = s.subDuel;
+      document.getElementById("ui-foot-duel").textContent = s.footDuel;
+      document.getElementById("ui-lbl-matches").textContent = s.lblMatches;
+      document.getElementById("ui-lbl-acc").textContent = s.lblAcc;
+      document.getElementById("ui-lbl-streak").textContent = s.lblStreak;
+
+      document.getElementById("ui-pts-lbl").textContent = s.ptsLbl;
+      document.getElementById("ui-bk-title").textContent = s.bkTitle;
+
+      document.getElementById("ui-cat-page-title").textContent = s.catPageTitle;
+      document.getElementById("ui-duel-page-title").textContent = s.duelPageTitle;
+      document.getElementById("ui-duel-enter-title").textContent = s.duelEnterTitle;
+      document.getElementById("ui-duel-enter-desc").innerHTML = s.duelEnterDesc;
+      document.getElementById("duel-input").placeholder = currentLang === "tr" ? "FB2-HM-2450-tr_004,..." : "FB2-HM-2450-en_001,...";
+      document.getElementById("ui-btn-paste").textContent = s.btnPaste;
+      document.getElementById("ui-btn-start-duel").textContent = s.btnStartDuel;
+      document.getElementById("ui-duel-new-title").textContent = s.duelNewTitle;
+      document.getElementById("ui-duel-new-desc").textContent = s.duelNewDesc;
+      document.getElementById("ui-btn-duel-hm").textContent = s.btnDuelHm;
+      document.getElementById("ui-btn-duel-bk").textContent = s.btnDuelBk;
+
+      document.getElementById("ui-stats-page-title").textContent = s.statsPageTitle;
+      document.getElementById("ui-st-answered").textContent = s.stAnswered;
+      document.getElementById("ui-st-correct").textContent = s.stCorrect;
+      document.getElementById("ui-st-locked").textContent = s.stLocked;
+      document.getElementById("ui-set-sound-title").textContent = s.setSoundTitle;
+      document.getElementById("ui-set-sound-sub").textContent = s.setSoundSub;
+      document.getElementById("ui-set-rem-title").textContent = s.setRemTitle;
+      document.getElementById("ui-set-rem-sub").textContent = s.setRemSub;
+      document.getElementById("ui-btn-ics").textContent = s.btnIcs(user.reminderTime);
+      document.getElementById("ui-rem-note").textContent = s.remNote;
+      document.getElementById("ui-st-cat-title").textContent = s.stCatTitle;
+      document.getElementById("ui-st-pool-title").textContent = s.stPoolTitle;
+      document.getElementById("ui-btn-sync").textContent = s.btnSync;
+      document.getElementById("ui-btn-reset").textContent = s.btnReset;
+
+      document.getElementById("ui-vs-opp").textContent = s.vsOpp;
+      document.getElementById("ui-vs-you").textContent = s.vsYou;
+      document.getElementById("ui-res-correct").textContent = s.resCorrect;
+      document.getElementById("ui-res-wrong").textContent = s.resWrong;
+      document.getElementById("ui-res-combo").textContent = s.resCombo;
+      document.getElementById("ui-btn-replay").textContent = s.btnReplay;
+      document.getElementById("ui-btn-home").textContent = s.btnHome;
+      document.getElementById("ui-rem-ask-title").textContent = s.remAskTitle;
+      document.getElementById("ui-rem-ask-desc").textContent = s.remAskDesc;
+      document.getElementById("ui-rem-ask-yes").textContent = s.remAskYes;
+      document.getElementById("ui-rem-ask-no").textContent = s.remAskNo;
+    }
+
+    // ==================== DATA SYNC (SEPARATE TR / EN POOLS) ====================
+    function loadCachedPools() {
+      ["tr", "en"].forEach(lang => {
         try {
-          const resp = await fetch(url, { cache: "no-store" });
+          const raw = localStorage.getItem(CACHE_KEY_PREFIX + lang);
+          if (!raw) return;
+          const parsed = JSON.parse(raw);
+          if (parsed && Array.isArray(parsed.sorular) && parsed.sorular.length >= 10) {
+            pools[lang] = parsed.sorular;
+            poolMeta[lang] = { version: parsed.versiyon || "1.0.0", sourceKey: "srcCache" };
+          }
+        } catch (e) {}
+      });
+    }
+
+    async function syncQuestions(lang = currentLang, manual = false) {
+      const urls = REMOTE_URLS[lang] || REMOTE_URLS.tr;
+      for (const base of urls) {
+        try {
+          const resp = await fetch(`${base}?t=${Date.now()}`, { cache: "no-store" });
           if (!resp.ok) continue;
           const data = await resp.json();
           if (data && Array.isArray(data.sorular) && data.sorular.length >= 10) {
-            pool = data.sorular;
-            poolVersion = data.versiyon || "1.0.0";
-            poolSource = "GitHub Canlı";
-            try { localStorage.setItem(CACHE_KEY, JSON.stringify(data)); } catch (e) {}
-            renderHome();
-            renderStats();
-            if (manual) showToast(`✅ ${pool.length} soru güncellendi (v${poolVersion})`);
+            pools[lang] = data.sorular;
+            poolMeta[lang] = { version: data.versiyon || "1.0.0", sourceKey: "srcLive" };
+            try { localStorage.setItem(CACHE_KEY_PREFIX + lang, JSON.stringify(data)); } catch (e) {}
+            if (lang === currentLang) {
+              renderHome();
+              renderStats();
+            }
+            if (manual) showToast(t().syncOkToast(data.sorular.length, poolMeta[lang].version));
             return true;
           }
         } catch (e) {}
       }
-      if (manual) showToast("ℹ️ Güncel sorular.json henüz bulunamadı, yedek havuz aktif.");
+      if (manual) showToast(t().syncFailToast);
       return false;
+    }
+
+    // ==================== SETTINGS & EVENING REMINDER (.ICS) ====================
+    function toggleSound(enabled) {
+      user.soundEnabled = enabled;
+      saveUser();
+      if (enabled) playTone(true);
+    }
+
+    function toggleReminder(enabled) {
+      user.reminderEnabled = enabled;
+      user.reminderPromptSeen = true;
+      saveUser();
+      renderSettingsControls();
+      if (enabled && "Notification" in window && Notification.permission === "default") {
+        try { Notification.requestPermission(); } catch (e) {}
+      }
+    }
+
+    function selectReminderTime(timeStr) {
+      user.reminderTime = timeStr;
+      saveUser();
+      renderSettingsControls();
+    }
+
+    function renderSettingsControls() {
+      document.getElementById("chk-sound").checked = !!user.soundEnabled;
+      document.getElementById("chk-reminder").checked = !!user.reminderEnabled;
+      const optBox = document.getElementById("reminder-options");
+      optBox.style.display = user.reminderEnabled ? "flex" : "none";
+      document.querySelectorAll(".time-chip").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.time === user.reminderTime);
+      });
+      document.getElementById("ui-btn-ics").textContent = t().btnIcs(user.reminderTime);
+    }
+
+    function downloadCalendarReminder() {
+      const s = t();
+      const [hh, mm] = (user.reminderTime || "20:30").split(":");
+      const now = new Date();
+      const pad = n => String(n).padStart(2, "0");
+      const dtStart = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}T${hh}${mm}00`;
+      const endMin = (parseInt(mm, 10) + 10) % 60;
+      const endHr = pad((parseInt(hh, 10) + Math.floor((parseInt(mm, 10) + 10) / 60)) % 24);
+      const dtEnd = `${now.getFullYear()}${pad(now.getMonth() + 1)}${pad(now.getDate())}T${endHr}${pad(endMin)}00`;
+
+      const ics = [
+        "BEGIN:VCALENDAR",
+        "VERSION:2.0",
+        "PRODID:-//Futbol Bilgi Arenasi//Evening Match//EN",
+        "BEGIN:VEVENT",
+        `UID:futbol-arena-evening-${hh}${mm}@trmehmetkaya.github.io`,
+        `DTSTART:${dtStart}`,
+        `DTEND:${dtEnd}`,
+        "RRULE:FREQ=DAILY;INTERVAL=2",
+        `SUMMARY:${s.icsSummary}`,
+        `DESCRIPTION:${s.icsDesc}\\n${BASE_WEB_URL}`,
+        `URL:${BASE_WEB_URL}`,
+        "BEGIN:VALARM",
+        "TRIGGER:-PT0M",
+        "ACTION:DISPLAY",
+        `DESCRIPTION:${s.icsSummary}`,
+        "END:VALARM",
+        "END:VEVENT",
+        "END:VCALENDAR"
+      ].join("\r\n");
+
+      const blob = new Blob([ics], { type: "text/calendar;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "futbol-arena-reminder.ics";
+      document.body.appendChild(a);
+      a.click();
+      setTimeout(() => {
+        document.body.removeChild(a);
+        URL.revokeObjectURL(url);
+      }, 250);
+      showToast(s.icsToast);
+    }
+
+    function acceptFirstMatchReminder() {
+      user.reminderEnabled = true;
+      user.reminderTime = "20:30";
+      user.reminderPromptSeen = true;
+      saveUser();
+      document.getElementById("res-reminder-prompt").classList.remove("show");
+      downloadCalendarReminder();
+    }
+
+    function dismissFirstMatchReminder() {
+      user.reminderPromptSeen = true;
+      saveUser();
+      document.getElementById("res-reminder-prompt").classList.remove("show");
     }
 
     // ==================== HELPERS ====================
@@ -1234,11 +1791,12 @@
     }
 
     function getRank(xp) {
-      let cur = RANKS[0], next = RANKS[1];
-      for (let i = 0; i < RANKS.length; i++) {
-        if (xp >= RANKS[i].xp) {
-          cur = RANKS[i];
-          next = RANKS[i + 1] || null;
+      const ranks = t().ranks;
+      let cur = ranks[0], next = ranks[1];
+      for (let i = 0; i < ranks.length; i++) {
+        if (xp >= ranks[i].xp) {
+          cur = ranks[i];
+          next = ranks[i + 1] || null;
         }
       }
       return { cur, next };
@@ -1246,8 +1804,8 @@
 
     function pickUnsolvedDeck(candidates, count, progressive = true) {
       const solvedSet = new Set(user.correctIds);
-      let fresh = candidates.filter(q => !solvedSet.has(q.id));
-      let old = candidates.filter(q => solvedSet.has(q.id));
+      const fresh = candidates.filter(q => !solvedSet.has(q.id));
+      const old = candidates.filter(q => solvedSet.has(q.id));
 
       let picked = [];
       if (progressive) {
@@ -1275,30 +1833,32 @@
 
     // ==================== HOME ====================
     function renderHome() {
+      const s = t();
+      const pool = activePool();
       const { cur, next } = getRank(user.xp);
-      document.getElementById("home-rank").textContent = `SEVİYE ${cur.lv} • ${cur.name}`;
+      document.getElementById("home-rank").textContent = `${s.levelPrefix} ${cur.lv} • ${cur.name}`;
       if (next) {
         const pct = Math.min(100, Math.round(((user.xp - cur.xp) / (next.xp - cur.xp)) * 100));
         document.getElementById("home-xp-text").textContent = `${user.xp} / ${next.xp} XP`;
         document.getElementById("home-xp-bar").style.width = pct + "%";
       } else {
-        document.getElementById("home-xp-text").textContent = `${user.xp} XP • MAKS SEVİYE`;
+        document.getElementById("home-xp-text").textContent = `${user.xp} XP • ${s.maxLevel}`;
         document.getElementById("home-xp-bar").style.width = "100%";
       }
 
       const bkCount = pool.filter(q => q.tip === "ben_kimim").length;
       const cats = [...new Set(pool.map(q => q.kategori))];
 
-      document.getElementById("home-best-hm").textContent = `REKOR ${user.bestHM}`;
-      document.getElementById("home-best-bk").textContent = `Rekor: ${user.bestBK}`;
-      document.getElementById("home-best-ta").textContent = `Rekor: ${user.bestTA}`;
-      document.getElementById("home-bk-meta").textContent = `${bkCount} efsane • 3 ipucu`;
-      document.getElementById("home-cat-count").textContent = `${cats.length} lig & tema seçimi`;
-      document.getElementById("home-pool-count").textContent = `${pool.length} soru hazır`;
+      document.getElementById("home-best-hm").textContent = `${s.recordCap} ${user.bestHM}`;
+      document.getElementById("home-best-bk").textContent = `${s.recordLbl}: ${user.bestBK}`;
+      document.getElementById("home-best-ta").textContent = `${s.recordLbl}: ${user.bestTA}`;
+      document.getElementById("home-bk-meta").textContent = s.legendsSub(bkCount);
+      document.getElementById("home-cat-count").textContent = s.catSub(cats.length);
+      document.getElementById("home-pool-count").textContent = s.poolReady(pool.length);
 
       document.getElementById("stat-matches").textContent = user.matches;
       const acc = user.totalAnswered > 0 ? Math.round((user.totalCorrect / user.totalAnswered) * 100) : 0;
-      document.getElementById("stat-acc").textContent = `%${acc}`;
+      document.getElementById("stat-acc").textContent = currentLang === "tr" ? `%${acc}` : `${acc}%`;
       document.getElementById("stat-streak").textContent = `${user.bestCombo}x`;
 
       const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent);
@@ -1314,33 +1874,33 @@
 
     // ==================== START MODES ====================
     function startQuickMatch() {
-      const deck = pickUnsolvedDeck(pool, 10, true);
+      const deck = pickUnsolvedDeck(activePool(), 10, true);
       lastModeConfig = { fn: startQuickMatch };
-      beginMatch({ mode: "HM", title: "Hızlı Maç", deck, timeAttack: false, opponentScore: null });
+      beginMatch({ mode: "HM", title: t().modeTitleHM, deck, timeAttack: false, opponentScore: null });
     }
 
     function startBenKimim() {
-      const bkPool = pool.filter(q => q.tip === "ben_kimim");
+      const bkPool = activePool().filter(q => q.tip === "ben_kimim");
       const deck = pickUnsolvedDeck(bkPool, Math.min(10, bkPool.length), true);
       lastModeConfig = { fn: startBenKimim };
-      beginMatch({ mode: "BK", title: "Ben Kimim?", deck, timeAttack: false, opponentScore: null });
+      beginMatch({ mode: "BK", title: t().modeTitleBK, deck, timeAttack: false, opponentScore: null });
     }
 
     function startTimeAttack() {
-      const mcPool = pool.filter(q => q.tip === "coktan_secmeli");
+      const mcPool = activePool().filter(q => q.tip === "coktan_secmeli");
       const deck = pickUnsolvedDeck(mcPool, mcPool.length, false);
       lastModeConfig = { fn: startTimeAttack };
-      beginMatch({ mode: "TA", title: "Zamana Karşı", deck, timeAttack: true, opponentScore: null });
+      beginMatch({ mode: "TA", title: t().modeTitleTA, deck, timeAttack: true, opponentScore: null });
     }
 
     function startCategoryMatch(catName) {
-      const catPool = pool.filter(q => q.kategori === catName);
+      const catPool = activePool().filter(q => q.kategori === catName);
       const deck = pickUnsolvedDeck(catPool, Math.min(10, catPool.length), true);
       lastModeConfig = { fn: () => startCategoryMatch(catName) };
       beginMatch({ mode: "CAT", title: catName, deck, timeAttack: false, opponentScore: null });
     }
 
-    // ==================== DUEL CODEC (FB2 Compatible with Android) ====================
+    // ==================== DUEL CODEC (FB2 Cross-Platform TR & EN) ====================
     function extractDuelCode(rawText) {
       if (!rawText) return null;
       const cleaned = rawText.trim();
@@ -1371,36 +1931,43 @@
       try {
         const txt = await navigator.clipboard.readText();
         document.getElementById("duel-input").value = txt;
-        showToast("📋 Panodan yapıştırıldı");
+        showToast(t().pastedToast);
       } catch (e) {
-        showToast("Metin kutusuna uzun basıp yapıştırabilirsin.");
+        showToast(t().pasteManualToast);
       }
     }
 
-    function startDuelFromInput() {
+    async function startDuelFromInput() {
       const val = document.getElementById("duel-input").value;
       const parsed = extractDuelCode(val);
       const errEl = document.getElementById("duel-error");
       if (!parsed) {
-        errEl.textContent = "Geçersiz düello kodu. Örnek: FB2-HM-2450-tr_001,tr_014,...";
+        errEl.textContent = t().duelInvalid;
         errEl.style.display = "block";
         return;
       }
       errEl.style.display = "none";
-      launchDuel(parsed);
+      await launchDuel(parsed);
     }
 
-    function launchDuel(parsed) {
-      const byId = new Map(pool.map(q => [q.id, q]));
+    async function launchDuel(parsed) {
+      // Auto-detect pool language from question IDs (en_... => EN, tr_/wd_ => TR)
+      const isEnDuel = parsed.ids.some(id => id.startsWith("en_"));
+      const targetLang = isEnDuel ? "en" : "tr";
+      if (pools[targetLang].length <= 10) {
+        await syncQuestions(targetLang, false);
+      }
+      const sourcePool = pools[targetLang];
+      const byId = new Map(sourcePool.map(q => [q.id, q]));
       let deck = parsed.ids.map(id => byId.get(id)).filter(Boolean);
       if (deck.length === 0) {
-        const fallbackPool = parsed.mode === "BK" ? pool.filter(q => q.tip === "ben_kimim") : pool;
+        const fallbackPool = parsed.mode === "BK" ? sourcePool.filter(q => q.tip === "ben_kimim") : sourcePool;
         deck = shuffle(fallbackPool).slice(0, 10);
       }
       lastModeConfig = { fn: () => launchDuel(parsed) };
       beginMatch({
         mode: parsed.mode,
-        title: parsed.mode === "BK" ? "Ben Kimim? Düellosu" : "Meydan Oku Düellosu",
+        title: parsed.mode === "BK" ? t().modeTitleDuelBK : t().modeTitleDuelHM,
         deck,
         timeAttack: false,
         opponentScore: parsed.oppScore,
@@ -1468,12 +2035,10 @@
         document.getElementById("q-text").textContent = q.soru;
       }
 
-      // Render shuffled options
       const optsBox = document.getElementById("options-box");
       optsBox.innerHTML = "";
       const letters = ["A", "B", "C", "D"];
-      const shuffledOpts = shuffle(q.secenekler);
-      shuffledOpts.forEach((optText, i) => {
+      shuffle(q.secenekler).forEach((optText, i) => {
         const btn = document.createElement("button");
         btn.className = "opt-btn";
         btn.dataset.value = optText;
@@ -1485,16 +2050,16 @@
 
       const fb = document.getElementById("feedback-card");
       fb.classList.remove("show", "ok", "bad");
-
       startTimer();
     }
 
     function renderClues() {
+      const s = t();
       const q = match.deck[match.index];
       const clues = q.ipuclari || [];
       const rewards = [300, 200, 100];
       const rw = rewards[Math.min(match.clueIndex, 2)];
-      document.getElementById("bk-reward-pill").textContent = `ÖDÜL: ${rw} PUAN`;
+      document.getElementById("bk-reward-pill").textContent = s.bkReward(rw);
 
       const list = document.getElementById("bk-clues");
       list.innerHTML = "";
@@ -1509,7 +2074,7 @@
       const nextBtn = document.getElementById("btn-next-clue");
       if (match.clueIndex < clues.length - 1 && !match.answered) {
         const nextRw = rewards[Math.min(match.clueIndex + 1, 2)];
-        nextBtn.textContent = `+ ${match.clueIndex + 2}. İpucunu Aç (Ödül: ${nextRw} Puan)`;
+        nextBtn.textContent = s.bkNextClue(match.clueIndex + 2, nextRw);
         nextBtn.style.display = "block";
       } else {
         nextBtn.style.display = "none";
@@ -1527,7 +2092,7 @@
 
     function updateQuizHud() {
       document.getElementById("quiz-progress-chip").textContent = match.timeAttack
-        ? `${match.index + 1}. Soru`
+        ? t().taProgress(match.index + 1)
         : `${match.index + 1}/${match.deck.length}`;
 
       const heartsEl = document.getElementById("quiz-hearts");
@@ -1563,11 +2128,8 @@
           match.timeLeft = 0;
           updateQuizHud();
           clearInterval(timerHandle);
-          if (match.timeAttack) {
-            finishMatch();
-          } else {
-            handleTimeout();
-          }
+          if (match.timeAttack) finishMatch();
+          else handleTimeout();
           return;
         }
         updateQuizHud();
@@ -1578,8 +2140,7 @@
       if (!match || match.answered || match.joker50 <= 0 || match.used50ThisQ) return;
       const q = match.deck[match.index];
       const btns = [...document.querySelectorAll("#options-box .opt-btn")];
-      const wrongBtns = shuffle(btns.filter(b => b.dataset.value !== q.dogru)).slice(0, 2);
-      wrongBtns.forEach(b => {
+      shuffle(btns.filter(b => b.dataset.value !== q.dogru)).slice(0, 2).forEach(b => {
         b.classList.add("eliminated");
         b.disabled = true;
       });
@@ -1594,7 +2155,7 @@
       if (match.timeLeft > match.maxTime) match.maxTime = match.timeLeft;
       match.jokerTime--;
       updateQuizHud();
-      showToast("⏱ +10 saniye eklendi!");
+      showToast(t().extraTimeToast);
     }
 
     function recordAnswerStats(q, isCorrect) {
@@ -1604,11 +2165,13 @@
       if (isCorrect) {
         user.totalCorrect++;
         user.catStats[q.kategori].correct++;
-        // Immediately lock correctly answered question (only correct ones!)
         if (!user.correctIds.includes(q.id)) {
           user.correctIds.push(q.id);
-          if (user.correctIds.length >= pool.length) {
-            user.correctIds = [];
+          // Reset only current language pool IDs if all mastered
+          const langPoolIds = new Set(activePool().map(item => item.id));
+          const masteredInLang = user.correctIds.filter(id => langPoolIds.has(id)).length;
+          if (masteredInLang >= langPoolIds.size) {
+            user.correctIds = user.correctIds.filter(id => !langPoolIds.has(id));
           }
         }
       }
@@ -1622,8 +2185,9 @@
 
       const q = match.deck[match.index];
       const isCorrect = choice === q.dogru;
-      const btns = [...document.querySelectorAll("#options-box .opt-btn")];
-      btns.forEach(b => {
+      playTone(isCorrect);
+
+      [...document.querySelectorAll("#options-box .opt-btn")].forEach(b => {
         b.disabled = true;
         if (b.dataset.value === q.dogru) b.classList.add("correct");
       });
@@ -1652,29 +2216,24 @@
         clickedBtn.classList.add("wrong");
         match.wrong++;
         match.combo = 0;
-        if (match.timeAttack) {
-          match.timeLeft = Math.max(0, match.timeLeft - 5);
-        } else {
-          match.lives = Math.max(0, match.lives - 1);
-        }
+        if (match.timeAttack) match.timeLeft = Math.max(0, match.timeLeft - 5);
+        else match.lives = Math.max(0, match.lives - 1);
       }
 
       recordAnswerStats(q, isCorrect);
       updateQuizHud();
 
       if (match.timeAttack) {
-        setTimeout(() => {
-          match.index++;
-          renderQuestion();
-        }, 550);
+        setTimeout(() => { match.index++; renderQuestion(); }, 550);
         return;
       }
 
-      showFeedback(isCorrect, gained, q.aciklama);
+      showFeedback(isCorrect, gained, q.aciklama, false);
     }
 
     function handleTimeout() {
       match.answered = true;
+      playTone(false);
       const q = match.deck[match.index];
       [...document.querySelectorAll("#options-box .opt-btn")].forEach(b => {
         b.disabled = true;
@@ -1685,10 +2244,11 @@
       match.lives = Math.max(0, match.lives - 1);
       recordAnswerStats(q, false);
       updateQuizHud();
-      showFeedback(false, 0, q.aciklama, "SÜRE DOLDU");
+      showFeedback(false, 0, q.aciklama, true);
     }
 
-    function showFeedback(isCorrect, gained, explanation, customBadTitle = null) {
+    function showFeedback(isCorrect, gained, explanation, isTimeout) {
+      const s = t();
       const fb = document.getElementById("feedback-card");
       const title = document.getElementById("fb-title");
       fb.classList.remove("ok", "bad");
@@ -1696,32 +2256,26 @@
       if (isCorrect) {
         fb.classList.add("ok");
         title.classList.add("ok");
-        title.innerHTML = `<span>✔ DOĞRU CEVAP</span><span>+${gained} PUAN</span>`;
+        title.innerHTML = `<span>${s.correctTitle}</span><span>${s.ptsGained(gained)}</span>`;
       } else {
         fb.classList.add("bad");
         title.classList.add("bad");
-        title.innerHTML = `<span>✖ ${customBadTitle || "YANLIŞ CEVAP"}</span><span>-1 CAN</span>`;
+        title.innerHTML = `<span>${isTimeout ? s.timeoutTitle : s.wrongTitle}</span><span>${s.lifeLost}</span>`;
       }
       document.getElementById("fb-desc").textContent = explanation || "";
       const isLast = match.index >= match.deck.length - 1 || match.lives <= 0;
-      document.getElementById("btn-next-q").textContent = isLast ? "SONUCU GÖR →" : "SONRAKİ SORU →";
+      document.getElementById("btn-next-q").textContent = isLast ? s.btnSeeResult : s.btnNextQ;
       fb.classList.add("show");
       fb.scrollIntoView({ behavior: "smooth", block: "nearest" });
     }
 
-    function nextQuestion() {
-      match.index++;
-      renderQuestion();
-    }
-
-    function confirmExitQuiz() {
-      clearInterval(timerHandle);
-      showScreen("home");
-    }
+    function nextQuestion() { match.index++; renderQuestion(); }
+    function confirmExitQuiz() { clearInterval(timerHandle); showScreen("home"); }
 
     // ==================== FINISH & SHARE ====================
     function finishMatch() {
       clearInterval(timerHandle);
+      const s = t();
       const earnedXp = Math.max(20, Math.round(match.score / 10) + match.correct * 15);
       user.xp += earnedXp;
       user.matches++;
@@ -1731,9 +2285,9 @@
       saveUser();
 
       document.getElementById("res-mode-title").textContent = match.title;
-      document.getElementById("res-subtitle").textContent = (!match.timeAttack && match.lives <= 0) ? "CANLARIN TÜKENDİ" : "MAÇ TAMAMLANDI";
+      document.getElementById("res-subtitle").textContent = (!match.timeAttack && match.lives <= 0) ? s.resNoLives : s.resComplete;
       document.getElementById("res-score").textContent = match.score;
-      document.getElementById("res-xp-gained").textContent = `+${earnedXp} XP kazanıldı`;
+      document.getElementById("res-xp-gained").textContent = s.resXp(earnedXp);
       document.getElementById("res-correct").textContent = match.correct;
       document.getElementById("res-wrong").textContent = match.wrong;
       document.getElementById("res-combo").textContent = `${Math.max(1, match.maxCombo)}x`;
@@ -1748,18 +2302,26 @@
         const st = document.getElementById("res-vs-status");
         st.className = "pill";
         if (match.score > match.opponentScore) {
-          st.classList.add("pill-green"); st.textContent = "🏆 KAZANDIN!";
+          st.classList.add("pill-green"); st.textContent = s.vsWin;
         } else if (match.score === match.opponentScore) {
-          st.classList.add("pill-gold"); st.textContent = "🤝 BERABERE!";
+          st.classList.add("pill-gold"); st.textContent = s.vsDraw;
         } else {
-          st.classList.add("pill-red"); st.textContent = "🔥 KAYBETTİN!";
+          st.classList.add("pill-red"); st.textContent = s.vsLose;
         }
-        shareBtn.textContent = "⚔️ RÖVANŞ LİNKİ PAYLAŞ";
+        shareBtn.textContent = s.btnShareRematch;
         shareBtn.style.display = "flex";
       } else {
         vsCard.style.display = "none";
-        shareBtn.textContent = "⚔️ ARKADAŞINA MEYDAN OKU";
+        shareBtn.textContent = s.btnShareDuel;
         shareBtn.style.display = (match.mode === "HM" || match.mode === "BK") ? "flex" : "none";
+      }
+
+      // Gentle first-match evening reminder invite (never on launch!)
+      const remPrompt = document.getElementById("res-reminder-prompt");
+      if (!user.reminderPromptSeen && !user.reminderEnabled && user.matches >= 1) {
+        remPrompt.classList.add("show");
+      } else {
+        remPrompt.classList.remove("show");
       }
 
       showScreen("result");
@@ -1767,21 +2329,22 @@
 
     async function shareDuel() {
       if (!match) return;
+      const s = t();
       const code = buildDuelCode(match.mode, match.score, match.deck);
       const url = `${BASE_WEB_URL}?d=${encodeURIComponent(code)}`;
-      const text = `⚽ Futbol Bilgi Arenası'nda ${match.score} puan yaptım! Aynı sorularda beni geçebilir misin?\n\n📱 iPhone / Tarayıcıdan hemen oyna:\n${url}\n\n🔑 Android Düello Kodu:\n${code}`;
+      const text = s.shareMsg(match.score, url, code);
 
       if (navigator.share) {
         try {
-          await navigator.share({ title: "Futbol Bilgi Arenası Düellosu", text });
+          await navigator.share({ title: s.shareTitle, text });
           return;
         } catch (e) {}
       }
       try {
         await navigator.clipboard.writeText(text);
-        showToast("📋 Düello linki kopyalandı, WhatsApp'tan gönderebilirsin!");
+        showToast(s.copiedToast);
       } catch (e) {
-        prompt("Düello mesajını kopyala:", text);
+        prompt(s.copyPrompt, text);
       }
     }
 
@@ -1792,6 +2355,8 @@
 
     // ==================== CATEGORIES & STATS ====================
     function openCategories() {
+      const s = t();
+      const pool = activePool();
       const list = document.getElementById("cat-list");
       list.innerHTML = "";
       const solvedSet = new Set(user.correctIds);
@@ -1809,9 +2374,9 @@
         btn.innerHTML = `
           <div>
             <div class="cat-name"></div>
-            <div class="cat-meta">${items.length} soru • ${done} doğru tamamlandı</div>
+            <div class="cat-meta">${s.catItemMeta(items.length, done)}</div>
           </div>
-          <span style="color:var(--gold);font-weight:800;">OYNA →</span>
+          <span style="color:var(--gold);font-weight:800;">${s.playBtn}</span>
         `;
         btn.querySelector(".cat-name").textContent = cat;
         btn.onclick = () => startCategoryMatch(cat);
@@ -1826,10 +2391,17 @@
     }
 
     function renderStats() {
+      const s = t();
+      const pool = activePool();
+      const meta = poolMeta[currentLang];
+      const langIds = new Set(pool.map(q => q.id));
+      const masteredCount = user.correctIds.filter(id => langIds.has(id)).length;
+
       document.getElementById("st-total-q").textContent = user.totalAnswered;
       document.getElementById("st-correct-q").textContent = user.totalCorrect;
-      document.getElementById("st-locked-q").textContent = `${user.correctIds.length}/${pool.length}`;
-      document.getElementById("st-pool-info").textContent = `${pool.length} soru • v${poolVersion} (${poolSource})`;
+      document.getElementById("st-locked-q").textContent = `${masteredCount}/${pool.length}`;
+      document.getElementById("st-pool-info").textContent = s.poolInfo(pool.length, meta.version, s[meta.sourceKey]);
+      renderSettingsControls();
 
       const bars = document.getElementById("st-cat-bars");
       bars.innerHTML = "";
@@ -1837,10 +2409,11 @@
       cats.forEach(cat => {
         const st = user.catStats[cat] || { total: 0, correct: 0 };
         const pct = st.total > 0 ? Math.round((st.correct / st.total) * 100) : 0;
+        const pctText = currentLang === "tr" ? `%${pct}` : `${pct}%`;
         const row = document.createElement("div");
         row.className = "bar-row";
         row.innerHTML = `
-          <div class="bar-head"><span></span><span style="color:var(--muted)">${st.correct}/${st.total} (%${pct})</span></div>
+          <div class="bar-head"><span></span><span style="color:var(--muted)">${st.correct}/${st.total} (${pctText})</span></div>
           <div class="xp-track"><div class="xp-fill" style="width:${pct}%"></div></div>
         `;
         row.querySelector("span").textContent = cat;
@@ -1849,28 +2422,29 @@
     }
 
     function resetSolvedPool() {
-      user.correctIds = [];
+      const langIds = new Set(activePool().map(q => q.id));
+      user.correctIds = user.correctIds.filter(id => !langIds.has(id));
       saveUser();
       renderStats();
-      showToast("🔄 Çözülen soru hafızası sıfırlandı.");
+      showToast(t().resetToast);
     }
 
     // ==================== BOOT ====================
     async function init() {
       buildAppleIcon();
-      loadCachedPool();
+      loadCachedPools();
+      document.documentElement.lang = currentLang;
+      applyTranslations();
       renderHome();
 
-      // Check incoming duel URL param (?d=FB2-...)
       const params = new URLSearchParams(window.location.search);
       const incoming = params.get("d") || params.get("duel");
       const parsedDuel = extractDuelCode(incoming);
 
-      await syncQuestions(false);
+      await syncQuestions(currentLang, false);
 
       if (parsedDuel) {
-        launchDuel(parsedDuel);
-        // Clean URL without reload
+        await launchDuel(parsedDuel);
         try { window.history.replaceState({}, document.title, window.location.pathname); } catch (e) {}
       }
     }
