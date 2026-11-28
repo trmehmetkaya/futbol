@@ -1,0 +1,3966 @@
+{
+  "versiyon": "1.0.0",
+  "guncelleme_tarihi": "2026-11-28",
+  "toplam_soru": 250,
+  "kategoriler": [
+    "Champions League & Europe",
+    "Football Icons",
+    "Managers & Stadiums",
+    "Premier League",
+    "Rules, Tactics & Records",
+    "Top European Leagues",
+    "World Cup & Euros"
+  ],
+  "sorular": [
+    {
+      "id": "en_001",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which club came back from 3-0 down at halftime to defeat AC Milan on penalties in the 2005 UEFA Champions League final in Istanbul?",
+      "secenekler": [
+        "Manchester United",
+        "Liverpool",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "dogru": "Liverpool",
+      "aciklama": "Liverpool scored three goals in six second-half minutes before winning on penalties in the famous 'Miracle of Istanbul'."
+    },
+    {
+      "id": "en_002",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which club has won the most UEFA Champions League titles in history?",
+      "secenekler": [
+        "AC Milan",
+        "Bayern Munich",
+        "Real Madrid",
+        "Liverpool"
+      ],
+      "dogru": "Real Madrid",
+      "aciklama": "Real Madrid captured their record-extending 15th European Cup / Champions League title at Wembley in 2024."
+    },
+    {
+      "id": "en_003",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Who is the all-time top goalscorer in UEFA Champions League history?",
+      "secenekler": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Robert Lewandowski",
+        "Karim Benzema"
+      ],
+      "dogru": "Cristiano Ronaldo",
+      "aciklama": "Cristiano Ronaldo scored 140 Champions League goals across spells with Manchester United, Real Madrid, and Juventus."
+    },
+    {
+      "id": "en_004",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which Spanish club holds the record for the most UEFA Europa League titles with seven trophies?",
+      "secenekler": [
+        "Atletico Madrid",
+        "Valencia",
+        "Sevilla",
+        "Villarreal"
+      ],
+      "dogru": "Sevilla",
+      "aciklama": "Sevilla won every single Europa League / UEFA Cup final they reached, lifting seven trophies between 2006 and 2023."
+    },
+    {
+      "id": "en_005",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which club won their first-ever UEFA Champions League trophy in 2023 by defeating Inter Milan 1-0 in Istanbul?",
+      "secenekler": [
+        "Paris Saint-Germain",
+        "Manchester City",
+        "Arsenal",
+        "Tottenham Hotspur"
+      ],
+      "dogru": "Manchester City",
+      "aciklama": "Rodri's 68th-minute strike sealed Manchester City's maiden Champions League title and completed a historic Treble."
+    },
+    {
+      "id": "en_006",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Who managed Real Madrid to three consecutive UEFA Champions League titles in 2016, 2017, and 2018?",
+      "secenekler": [
+        "Carlo Ancelotti",
+        "Zinedine Zidane",
+        "José Mourinho",
+        "Rafael Benítez"
+      ],
+      "dogru": "Zinedine Zidane",
+      "aciklama": "Zinedine Zidane became the first manager to win three straight titles in the Champions League era."
+    },
+    {
+      "id": "en_007",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which club defeated Borussia Dortmund 2-0 at Wembley to win the 2024 UEFA Champions League final?",
+      "secenekler": [
+        "Bayern Munich",
+        "Real Madrid",
+        "Manchester City",
+        "Paris Saint-Germain"
+      ],
+      "dogru": "Real Madrid",
+      "aciklama": "Second-half goals from Dani Carvajal and Vinícius Júnior secured Real Madrid's 15th Champions League crown."
+    },
+    {
+      "id": "en_008",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "In the 2012 UEFA Champions League final, which club defeated Bayern Munich on penalties in Munich to win their first Champions League title?",
+      "secenekler": [
+        "Chelsea",
+        "Inter Milan",
+        "Liverpool",
+        "Arsenal"
+      ],
+      "dogru": "Chelsea",
+      "aciklama": "Didier Drogba headed an 88th-minute equalizer before converting the decisive spot kick at the Allianz Arena."
+    },
+    {
+      "id": "en_009",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "In 2017, Barcelona overturned a 4-0 first-leg deficit by winning 6-1 at Camp Nou ('La Remontada') against which club?",
+      "secenekler": [
+        "Juventus",
+        "Paris Saint-Germain",
+        "Bayern Munich",
+        "Chelsea"
+      ],
+      "dogru": "Paris Saint-Germain",
+      "aciklama": "Sergi Roberto's 95th-minute finish completed the biggest comeback in UEFA Champions League knockout history."
+    },
+    {
+      "id": "en_010",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 1,
+      "soru": "Which player scored a 93rd-minute equalizer in the 2014 Champions League final to force extra time for Real Madrid against Atletico Madrid?",
+      "secenekler": [
+        "Pepe",
+        "Sergio Ramos",
+        "Gareth Bale",
+        "Cristiano Ronaldo"
+      ],
+      "dogru": "Sergio Ramos",
+      "aciklama": "Sergio Ramos headed home at 92:48 before Real Madrid went on to win 4-1 in extra time for 'La Décima'."
+    },
+    {
+      "id": "en_011",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Liverpool defender took the famous quick corner ('Corner taken quickly') for Divock Origi's decisive goal against Barcelona in 2019?",
+      "secenekler": [
+        "Andrew Robertson",
+        "Trent Alexander-Arnold",
+        "Jordan Henderson",
+        "James Milner"
+      ],
+      "dogru": "Trent Alexander-Arnold",
+      "aciklama": "Liverpool overturned a 3-0 first-leg loss with a 4-0 win at Anfield to reach the 2019 Champions League final."
+    },
+    {
+      "id": "en_012",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who came off the bench to score a spectacular overhead kick and a second goal for Real Madrid in the 2018 Champions League final against Liverpool?",
+      "secenekler": [
+        "Marco Asensio",
+        "Gareth Bale",
+        "Isco",
+        "Lucas Vázquez"
+      ],
+      "dogru": "Gareth Bale",
+      "aciklama": "Gareth Bale's 64th-minute bicycle kick in Kyiv is widely ranked among the greatest goals ever scored in a European final."
+    },
+    {
+      "id": "en_013",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which club won the inaugural UEFA Europa Conference League trophy in 2022 by beating Feyenoord 1-0 in Tirana?",
+      "secenekler": [
+        "West Ham United",
+        "AS Roma",
+        "Fiorentina",
+        "Olympiacos"
+      ],
+      "dogru": "AS Roma",
+      "aciklama": "Nicolò Zaniolo scored the winner as José Mourinho guided Roma to their first major European trophy."
+    },
+    {
+      "id": "en_014",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who scored the winning goal for Chelsea in the 2021 UEFA Champions League final against Manchester City?",
+      "secenekler": [
+        "Timo Werner",
+        "Kai Havertz",
+        "Mason Mount",
+        "Christian Pulisic"
+      ],
+      "dogru": "Kai Havertz",
+      "aciklama": "Kai Havertz rounded Ederson in the 42nd minute in Porto to secure Chelsea's second Champions League title."
+    },
+    {
+      "id": "en_015",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which club thrashed Barcelona 8-2 in the single-leg 2020 UEFA Champions League quarterfinal in Lisbon?",
+      "secenekler": [
+        "Liverpool",
+        "Bayern Munich",
+        "Paris Saint-Germain",
+        "Manchester City"
+      ],
+      "dogru": "Bayern Munich",
+      "aciklama": "Hansi Flick's Bayern Munich went on to win all 11 of their Champions League matches that season."
+    },
+    {
+      "id": "en_016",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Atalanta forward scored a hat-trick in the 2024 UEFA Europa League final to end Bayer Leverkusen's 51-match unbeaten run?",
+      "secenekler": [
+        "Gianluca Scamacca",
+        "Ademola Lookman",
+        "Charles De Ketelaere",
+        "Teun Koopmeiners"
+      ],
+      "dogru": "Ademola Lookman",
+      "aciklama": "Ademola Lookman became the first player to score a hat-trick in a one-legged UEFA Europa League final."
+    },
+    {
+      "id": "en_017",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who scored twice in the 90th and 91st minutes for Real Madrid against Manchester City in the 2022 Champions League semifinal second leg?",
+      "secenekler": [
+        "Vinícius Júnior",
+        "Rodrygo",
+        "Karim Benzema",
+        "Federico Valverde"
+      ],
+      "dogru": "Rodrygo",
+      "aciklama": "Rodrygo's 90-second brace stunned City at the Bernabéu before Benzema won the tie with an extra-time penalty."
+    },
+    {
+      "id": "en_018",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Tottenham Hotspur player scored a second-half hat-trick against Ajax in Amsterdam to reach the 2019 Champions League final?",
+      "secenekler": [
+        "Son Heung-min",
+        "Lucas Moura",
+        "Harry Kane",
+        "Dele Alli"
+      ],
+      "dogru": "Lucas Moura",
+      "aciklama": "Lucas Moura struck in the 55th, 59th, and 96th minutes as Spurs advanced on away goals."
+    },
+    {
+      "id": "en_019",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who made nine saves to earn Man of the Match as Real Madrid beat Liverpool 1-0 in the 2022 UEFA Champions League final?",
+      "secenekler": [
+        "Keylor Navas",
+        "Thibaut Courtois",
+        "Andriy Lunin",
+        "Alisson Becker"
+      ],
+      "dogru": "Thibaut Courtois",
+      "aciklama": "Thibaut Courtois repeatedly denied Mohamed Salah and Sadio Mané in Paris for an all-time great goalkeeping display."
+    },
+    {
+      "id": "en_020",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who scored the 89th-minute winner for Bayern Munich against Borussia Dortmund in the all-German 2013 Champions League final at Wembley?",
+      "secenekler": [
+        "Franck Ribéry",
+        "Arjen Robben",
+        "Thomas Müller",
+        "Mario Mandžukić"
+      ],
+      "dogru": "Arjen Robben",
+      "aciklama": "Arjen Robben finished neatly from Ribéry's backheel to clinch a 2-1 victory and Bayern's historic Treble."
+    },
+    {
+      "id": "en_021",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Argentine striker scored both goals as Inter Milan beat Bayern Munich 2-0 in the 2010 Champions League final?",
+      "secenekler": [
+        "Samuel Eto'o",
+        "Diego Milito",
+        "Esteban Cambiasso",
+        "Javier Zanetti"
+      ],
+      "dogru": "Diego Milito",
+      "aciklama": "Diego Milito's clinical brace at the Santiago Bernabéu sealed Inter's Treble under José Mourinho."
+    },
+    {
+      "id": "en_022",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which English club won the 2023 UEFA Europa Conference League final by beating Fiorentina 2-1 in Prague?",
+      "secenekler": [
+        "Aston Villa",
+        "West Ham United",
+        "Leicester City",
+        "Tottenham Hotspur"
+      ],
+      "dogru": "West Ham United",
+      "aciklama": "Jarrod Bowen scored a 90th-minute winner in Prague to give West Ham their first major European trophy in nearly six decades."
+    },
+    {
+      "id": "en_023",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Greek club won the 2024 UEFA Europa Conference League final in Athens to become the first Greek side to lift a senior UEFA trophy?",
+      "secenekler": [
+        "Panathinaikos",
+        "Olympiacos",
+        "PAOK",
+        "AEK Athens"
+      ],
+      "dogru": "Olympiacos",
+      "aciklama": "Ayoub El Kaabi headed an extra-time winner against Fiorentina in the 116th minute."
+    },
+    {
+      "id": "en_024",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who scored the winning goal for Bayern Munich against Paris Saint-Germain in the 2020 UEFA Champions League final?",
+      "secenekler": [
+        "Robert Lewandowski",
+        "Kingsley Coman",
+        "Serge Gnabry",
+        "Thomas Müller"
+      ],
+      "dogru": "Kingsley Coman",
+      "aciklama": "Former PSG youth graduate Kingsley Coman headed home Joshua Kimmich's cross in the 59th minute in Lisbon."
+    },
+    {
+      "id": "en_025",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "In the 2008 Moscow Champions League final between Manchester United and Chelsea, which Chelsea captain slipped while taking a potentially decisive penalty?",
+      "secenekler": [
+        "Frank Lampard",
+        "John Terry",
+        "Ashley Cole",
+        "Nicolas Anelka"
+      ],
+      "dogru": "John Terry",
+      "aciklama": "John Terry slipped on the wet turf and hit the post before Edwin van der Sar saved Nicolas Anelka's penalty to win it for United."
+    },
+    {
+      "id": "en_026",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which club did Barcelona defeat in both the 2009 and 2011 UEFA Champions League finals?",
+      "secenekler": [
+        "Chelsea",
+        "Manchester United",
+        "Arsenal",
+        "Juventus"
+      ],
+      "dogru": "Manchester United",
+      "aciklama": "Pep Guardiola's Barcelona beat Sir Alex Ferguson's Manchester United 2-0 in Rome (2009) and 3-1 at Wembley (2011)."
+    },
+    {
+      "id": "en_027",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which Spanish club defeated Manchester United 11-10 on penalties in the 2021 UEFA Europa League final?",
+      "secenekler": [
+        "Sevilla",
+        "Villarreal",
+        "Real Betis",
+        "Athletic Club"
+      ],
+      "dogru": "Villarreal",
+      "aciklama": "Goalkeeper Gerónimo Rulli scored his own spot kick and then saved David de Gea's effort in Gdańsk."
+    },
+    {
+      "id": "en_028",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Who scored a stunning bicycle kick for Real Madrid away at Juventus in the 2018 Champions League quarterfinals, earning a standing ovation from home fans?",
+      "secenekler": [
+        "Karim Benzema",
+        "Cristiano Ronaldo",
+        "Gareth Bale",
+        "Luka Modrić"
+      ],
+      "dogru": "Cristiano Ronaldo",
+      "aciklama": "Cristiano Ronaldo rose over two meters off the ground in Turin to strike one of the most iconic goals in Champions League history."
+    },
+    {
+      "id": "en_029",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "In the 2006 UEFA Champions League final in Paris, Barcelona came from behind to beat which 10-man English club 2-1?",
+      "secenekler": [
+        "Liverpool",
+        "Arsenal",
+        "Chelsea",
+        "Manchester United"
+      ],
+      "dogru": "Arsenal",
+      "aciklama": "After Jens Lehmann's early red card, Sol Campbell put Arsenal ahead before Samuel Eto'o and Juliano Belletti turned the final around."
+    },
+    {
+      "id": "en_030",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 2,
+      "soru": "Which club did Liverpool beat 2-0 in Madrid to win their sixth UEFA Champions League title in 2019?",
+      "secenekler": [
+        "Manchester City",
+        "Tottenham Hotspur",
+        "Chelsea",
+        "Ajax"
+      ],
+      "dogru": "Tottenham Hotspur",
+      "aciklama": "Mohamed Salah converted an early penalty and Divock Origi sealed the victory late in the second half."
+    },
+    {
+      "id": "en_031",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Who holds the record for the fastest goal in UEFA Champions League history, scoring after 10.12 seconds for Bayern Munich against Real Madrid in 2007?",
+      "secenekler": [
+        "Claudio Pizarro",
+        "Roy Makaay",
+        "Miroslav Klose",
+        "Lukas Podolski"
+      ],
+      "dogru": "Roy Makaay",
+      "aciklama": "Roy Makaay capitalized immediately on a misplaced touch from kickoff to set a record that still stands."
+    },
+    {
+      "id": "en_032",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which German club defeated Rangers on penalties in Seville to win the 2022 UEFA Europa League?",
+      "secenekler": [
+        "RB Leipzig",
+        "Eintracht Frankfurt",
+        "Bayer Leverkusen",
+        "Borussia Dortmund"
+      ],
+      "dogru": "Eintracht Frankfurt",
+      "aciklama": "Oliver Glasner's Eintracht Frankfurt went unbeaten throughout the tournament and won the shootout 5-4."
+    },
+    {
+      "id": "en_033",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "In 2007, AC Milan avenged their 2005 Istanbul defeat by beating Liverpool 2-1 in Athens thanks to two goals from which Italian striker?",
+      "secenekler": [
+        "Alberto Gilardino",
+        "Filippo Inzaghi",
+        "Kaká",
+        "Andriy Shevchenko"
+      ],
+      "dogru": "Filippo Inzaghi",
+      "aciklama": "Filippo Inzaghi deflected Andrea Pirlo's free kick in the first half and rounded Pepe Reina for the second."
+    },
+    {
+      "id": "en_034",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Who scored a memorable hat-trick for Real Madrid against Paris Saint-Germain in 17 second-half minutes in the 2022 Champions League Round of 16?",
+      "secenekler": [
+        "Vinícius Júnior",
+        "Karim Benzema",
+        "Luka Modrić",
+        "Rodrygo"
+      ],
+      "dogru": "Karim Benzema",
+      "aciklama": "Karim Benzema scored in the 61st, 76th, and 78th minutes to overturn a 2-0 aggregate deficit at the Bernabéu."
+    },
+    {
+      "id": "en_035",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which club beat Juventus 3-1 in the 2015 UEFA Champions League final in Berlin to complete their second Treble?",
+      "secenekler": [
+        "Real Madrid",
+        "Barcelona",
+        "Bayern Munich",
+        "Atletico Madrid"
+      ],
+      "dogru": "Barcelona",
+      "aciklama": "Ivan Rakitić, Luis Suárez, and Neymar scored as Luis Enrique's Barcelona claimed their fifth Champions League title."
+    },
+    {
+      "id": "en_036",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Who was the first player to score five goals in a single UEFA Champions League match, achieving the feat for Barcelona against Bayer Leverkusen in 2012?",
+      "secenekler": [
+        "Cristiano Ronaldo",
+        "Lionel Messi",
+        "Luiz Adriano",
+        "Erling Haaland"
+      ],
+      "dogru": "Lionel Messi",
+      "aciklama": "Lionel Messi netted five times in Barcelona's 7-1 Round of 16 second-leg win; Luiz Adriano and Erling Haaland later matched the feat."
+    },
+    {
+      "id": "en_037",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which Ukrainian club won the final edition of the UEFA Cup in 2009 (before it was rebranded as the Europa League) by beating Werder Bremen in Istanbul?",
+      "secenekler": [
+        "Dynamo Kyiv",
+        "Shakhtar Donetsk",
+        "Dnipro",
+        "Metalist Kharkiv"
+      ],
+      "dogru": "Shakhtar Donetsk",
+      "aciklama": "Shakhtar Donetsk won 2-1 after extra time at Şükrü Saracoğlu Stadium under manager Mircea Lucescu."
+    },
+    {
+      "id": "en_038",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "In 2018, AS Roma overturned a 4-1 first-leg loss to eliminate Barcelona with a 3-0 home win thanks to a late header by which Greek defender?",
+      "secenekler": [
+        "Sokratis Papastathopoulos",
+        "Kostas Manolas",
+        "Vasilis Torosidis",
+        "Kyriakos Papadopoulos"
+      ],
+      "dogru": "Kostas Manolas",
+      "aciklama": "Kostas Manolas headed home an 82nd-minute corner at the Stadio Olimpico to send Roma through on away goals."
+    },
+    {
+      "id": "en_039",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which player scored four goals in a single Champions League semifinal match for Borussia Dortmund against Real Madrid in 2013?",
+      "secenekler": [
+        "Marco Reus",
+        "Robert Lewandowski",
+        "Mario Götze",
+        "Pierre-Emerick Aubameyang"
+      ],
+      "dogru": "Robert Lewandowski",
+      "aciklama": "Robert Lewandowski became the first player ever to score four goals in a UEFA Champions League semifinal."
+    },
+    {
+      "id": "en_040",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which club won the 2017 UEFA Europa League final in Stockholm by defeating Ajax 2-0?",
+      "secenekler": [
+        "Arsenal",
+        "Manchester United",
+        "Chelsea",
+        "Liverpool"
+      ],
+      "dogru": "Manchester United",
+      "aciklama": "Paul Pogba and Henrikh Mkhitaryan scored as José Mourinho guided Manchester United to their first Europa League title."
+    },
+    {
+      "id": "en_041",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "Which Colombian striker scored a hat-trick in the 2012 UEFA Super Cup for Atletico Madrid against Chelsea?",
+      "secenekler": [
+        "James Rodríguez",
+        "Radamel Falcao",
+        "Carlos Bacca",
+        "Jackson Martínez"
+      ],
+      "dogru": "Radamel Falcao",
+      "aciklama": "Radamel Falcao tore Chelsea apart in the first half in Monaco as Atletico Madrid won 4-1."
+    },
+    {
+      "id": "en_042",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 3,
+      "soru": "In 2017, Real Madrid beat Juventus 4-1 in the Cardiff Champions League final, during which which Juventus forward scored a stunning bicycle kick?",
+      "secenekler": [
+        "Paulo Dybala",
+        "Mario Mandžukić",
+        "Gonzalo Higuaín",
+        "Juan Cuadrado"
+      ],
+      "dogru": "Mario Mandžukić",
+      "aciklama": "Mario Mandžukić's chest-and-overhead volley briefly leveled the match at 1-1 before Real Madrid pulled away."
+    },
+    {
+      "id": "en_043",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 4,
+      "soru": "Who holds the record for the fastest hat-trick in UEFA Champions League history, scoring three goals in 6 minutes and 12 seconds against Rangers in 2022?",
+      "secenekler": [
+        "Bafétimbi Gomis",
+        "Mohamed Salah",
+        "Robert Lewandowski",
+        "Kylian Mbappé"
+      ],
+      "dogru": "Mohamed Salah",
+      "aciklama": "Coming off the bench at Ibrox, Mohamed Salah smashed Bafétimbi Gomis's previous 8-minute record."
+    },
+    {
+      "id": "en_044",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 4,
+      "soru": "Which club did Chelsea defeat 4-1 in the 2019 UEFA Europa League final in Baku, where Eden Hazard scored twice in his final Chelsea match?",
+      "secenekler": [
+        "Tottenham Hotspur",
+        "Arsenal",
+        "Valencia",
+        "Eintracht Frankfurt"
+      ],
+      "dogru": "Arsenal",
+      "aciklama": "Olivier Giroud, Pedro, and a brace from Eden Hazard powered Chelsea to victory in the all-London final."
+    },
+    {
+      "id": "en_045",
+      "tip": "coktan_secmeli",
+      "kategori": "Champions League & Europe",
+      "zorluk": 4,
+      "soru": "Which Russian club defeated Rangers 2-0 in Manchester to win the 2008 UEFA Cup under Dick Advocaat?",
+      "secenekler": [
+        "CSKA Moscow",
+        "Zenit Saint Petersburg",
+        "Spartak Moscow",
+        "Rubin Kazan"
+      ],
+      "dogru": "Zenit Saint Petersburg",
+      "aciklama": "Inspired by Andrey Arshavin, Zenit beat Bayern Munich in the semifinals and Rangers in the final."
+    },
+    {
+      "id": "en_046",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which club pulled off a 5000-to-1 miracle to win the 2015-16 Premier League title under Claudio Ranieri?",
+      "secenekler": [
+        "Nottingham Forest",
+        "Leicester City",
+        "Aston Villa",
+        "Newcastle United"
+      ],
+      "dogru": "Leicester City",
+      "aciklama": "Led by Jamie Vardy, Riyad Mahrez, and N'Golo Kanté, Leicester City won the top flight by 10 points."
+    },
+    {
+      "id": "en_047",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which club became the first team in English top-flight history to win four consecutive league titles from 2020-21 to 2023-24?",
+      "secenekler": [
+        "Manchester United",
+        "Manchester City",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "dogru": "Manchester City",
+      "aciklama": "Pep Guardiola's Manchester City edged Arsenal on the final day of 2023-24 to secure an unprecedented fourth straight title."
+    },
+    {
+      "id": "en_048",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Who scored a record 36 goals in the 2022-23 Premier League season for Manchester City?",
+      "secenekler": [
+        "Mohamed Salah",
+        "Erling Haaland",
+        "Harry Kane",
+        "Son Heung-min"
+      ],
+      "dogru": "Erling Haaland",
+      "aciklama": "Erling Haaland broke the previous 34-goal single-season Premier League record in his debut campaign in England."
+    },
+    {
+      "id": "en_049",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Who scored the iconic 93:20 stoppage-time winner against QPR to clinch Manchester City's first Premier League title in 2012?",
+      "secenekler": [
+        "Carlos Tevez",
+        "Sergio Agüero",
+        "Edin Džeko",
+        "David Silva"
+      ],
+      "dogru": "Sergio Agüero",
+      "aciklama": "Sergio Agüero's dramatic finish snatched the title from rivals Manchester United on goal difference."
+    },
+    {
+      "id": "en_050",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which manager ended Liverpool's 30-year wait for an English league title in the 2019-20 season?",
+      "secenekler": [
+        "Brendan Rodgers",
+        "Jürgen Klopp",
+        "Rafael Benítez",
+        "Arne Slot"
+      ],
+      "dogru": "Jürgen Klopp",
+      "aciklama": "Jürgen Klopp guided Liverpool to 99 points in 2019-20, winning the title with seven games to spare."
+    },
+    {
+      "id": "en_051",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which club became the first and only team to reach 100 points in a single Premier League season (2017-18)?",
+      "secenekler": [
+        "Liverpool",
+        "Manchester City",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "dogru": "Manchester City",
+      "aciklama": "Gabriel Jesus's 94th-minute goal at Southampton on the final day gave Manchester City the 'Centurions' record."
+    },
+    {
+      "id": "en_052",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which Egyptian winger broke the 38-game Premier League scoring record at the time with 32 goals in his first Liverpool season (2017-18)?",
+      "secenekler": [
+        "Sadio Mané",
+        "Mohamed Salah",
+        "Riyad Mahrez",
+        "Omar Marmoush"
+      ],
+      "dogru": "Mohamed Salah",
+      "aciklama": "Mohamed Salah won his first Premier League Golden Boot and PFA Players' Player of the Year award in 2017-18."
+    },
+    {
+      "id": "en_053",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which club's nickname is 'The Gunners'?",
+      "secenekler": [
+        "Chelsea",
+        "Arsenal",
+        "West Ham United",
+        "Tottenham Hotspur"
+      ],
+      "dogru": "Arsenal",
+      "aciklama": "Founded by munitions workers in Woolwich, London, Arsenal have been known as The Gunners since their early days."
+    },
+    {
+      "id": "en_054",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 1,
+      "soru": "Which striker holds the Premier League record for scoring in 11 consecutive matches during Leicester City's 2015-16 title run?",
+      "secenekler": [
+        "Harry Kane",
+        "Jamie Vardy",
+        "Wayne Rooney",
+        "Erling Haaland"
+      ],
+      "dogru": "Jamie Vardy",
+      "aciklama": "Jamie Vardy broke Ruud van Nistelrooy's 10-match streak by scoring against Manchester United in November 2015."
+    },
+    {
+      "id": "en_055",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Who was the first Asian player to win the Premier League Golden Boot, sharing the 2021-22 award with Mohamed Salah on 23 goals?",
+      "secenekler": [
+        "Park Ji-sung",
+        "Son Heung-min",
+        "Kaoru Mitoma",
+        "Hwang Hee-chan"
+      ],
+      "dogru": "Son Heung-min",
+      "aciklama": "Son Heung-min scored all 23 of his Premier League goals in 2021-22 without taking a single penalty."
+    },
+    {
+      "id": "en_056",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which club finished as Premier League runners-up in 2018-19 despite losing only one match all season and earning 97 points?",
+      "secenekler": [
+        "Arsenal",
+        "Liverpool",
+        "Chelsea",
+        "Tottenham Hotspur"
+      ],
+      "dogru": "Liverpool",
+      "aciklama": "Liverpool's 97 points in 2018-19 is the highest points total ever recorded by a runner-up in English top-flight history, finishing one point behind Man City."
+    },
+    {
+      "id": "en_057",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which French midfielder won back-to-back Premier League titles with two different clubs—Leicester City (2016) and Chelsea (2017)?",
+      "secenekler": [
+        "Paul Pogba",
+        "N'Golo Kanté",
+        "Claude Makélélé",
+        "Olivier Giroud"
+      ],
+      "dogru": "N'Golo Kanté",
+      "aciklama": "N'Golo Kanté was also named PFA Players' Player of the Year for his dominant 2016-17 campaign with Chelsea."
+    },
+    {
+      "id": "en_058",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Who scored a famous bicycle kick in the February 2011 Manchester derby that was voted the Best Goal of the Premier League's first 20 seasons?",
+      "secenekler": [
+        "Cristiano Ronaldo",
+        "Wayne Rooney",
+        "Dimitar Berbatov",
+        "Robin van Persie"
+      ],
+      "dogru": "Wayne Rooney",
+      "aciklama": "Wayne Rooney met Nani's deflected cross with an acrobatic overhead kick to seal a 2-1 win at Old Trafford."
+    },
+    {
+      "id": "en_059",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which Dutch striker left Arsenal for Manchester United in 2012 and immediately won the Golden Boot and the 2012-13 Premier League title?",
+      "secenekler": [
+        "Ruud van Nistelrooy",
+        "Robin van Persie",
+        "Dirk Kuyt",
+        "Memphis Depay"
+      ],
+      "dogru": "Robin van Persie",
+      "aciklama": "Robin van Persie scored 26 league goals in Sir Alex Ferguson's final season before retirement."
+    },
+    {
+      "id": "en_060",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Who shares the Premier League single-season assist record of 20 assists alongside Thierry Henry, achieving it for Manchester City in 2019-20?",
+      "secenekler": [
+        "Mesut Özil",
+        "Kevin De Bruyne",
+        "Cesc Fàbregas",
+        "Bruno Fernandes"
+      ],
+      "dogru": "Kevin De Bruyne",
+      "aciklama": "Kevin De Bruyne tied Henry's 20-assist benchmark while also scoring 13 goals in the 2019-20 campaign."
+    },
+    {
+      "id": "en_061",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which midfielder became the first player in Premier League history to win the Player of the Season award while playing for Chelsea in 2014-15?",
+      "secenekler": [
+        "Cesc Fàbregas",
+        "Eden Hazard",
+        "Diego Costa",
+        "John Terry"
+      ],
+      "dogru": "Eden Hazard",
+      "aciklama": "Eden Hazard starred with 14 goals and 9 assists as Chelsea won the 2014-15 title under José Mourinho."
+    },
+    {
+      "id": "en_062",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Who was named 2023-24 Premier League Player of the Season after scoring 19 goals in Manchester City's fourth straight title win?",
+      "secenekler": [
+        "Rodri",
+        "Phil Foden",
+        "Erling Haaland",
+        "Cole Palmer"
+      ],
+      "dogru": "Phil Foden",
+      "aciklama": "Phil Foden swept both the Premier League Player of the Season and FWA Footballer of the Year honors in 2023-24."
+    },
+    {
+      "id": "en_063",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which Uruguayan striker won the 2013-14 Premier League Golden Boot with 31 goals for Liverpool despite missing the first five games of the season?",
+      "secenekler": [
+        "Edinson Cavani",
+        "Luis Suárez",
+        "Darwin Núñez",
+        "Diego Forlán"
+      ],
+      "dogru": "Luis Suárez",
+      "aciklama": "Luis Suárez also shared the European Golden Shoe with Cristiano Ronaldo for his remarkable 2013-14 season."
+    },
+    {
+      "id": "en_064",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which club holds the record for the most Premier League titles overall, with 13 championships?",
+      "secenekler": [
+        "Manchester City",
+        "Manchester United",
+        "Chelsea",
+        "Arsenal"
+      ],
+      "dogru": "Manchester United",
+      "aciklama": "Sir Alex Ferguson guided Manchester United to all 13 of their Premier League crowns before retiring in 2013."
+    },
+    {
+      "id": "en_065",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which goalkeeper holds the all-time Premier League record for clean sheets with 202 shutouts for Chelsea and Arsenal?",
+      "secenekler": [
+        "Edwin van der Sar",
+        "Petr Čech",
+        "David de Gea",
+        "Alisson Becker"
+      ],
+      "dogru": "Petr Čech",
+      "aciklama": "Petr Čech won four Premier League Golden Glove awards and kept 202 clean sheets across 443 appearances."
+    },
+    {
+      "id": "en_066",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which Tottenham Hotspur legend left the club in 2023 as the Premier League's second all-time top scorer with 213 goals?",
+      "secenekler": [
+        "Wayne Rooney",
+        "Harry Kane",
+        "Sergio Agüero",
+        "Jermain Defoe"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Harry Kane won three Premier League Golden Boots at Spurs before joining Bayern Munich in August 2023."
+    },
+    {
+      "id": "en_067",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which Chelsea attacker scored 22 goals and provided 11 assists in his debut 2023-24 season to win Premier League Young Player of the Season?",
+      "secenekler": [
+        "Bukayo Saka",
+        "Cole Palmer",
+        "Kobbie Mainoo",
+        "Alejandro Garnacho"
+      ],
+      "dogru": "Cole Palmer",
+      "aciklama": "Signed from Manchester City in September 2023, Cole Palmer quickly became Chelsea's talisman."
+    },
+    {
+      "id": "en_068",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which English midfielder set the Premier League all-time appearances benchmark of 653 matches across Aston Villa, Man City, Everton, and West Brom?",
+      "secenekler": [
+        "James Milner",
+        "Gareth Barry",
+        "Frank Lampard",
+        "Ryan Giggs"
+      ],
+      "dogru": "Gareth Barry",
+      "aciklama": "Gareth Barry set the benchmark at 653 Premier League matches across Aston Villa, Man City, Everton, and West Brom."
+    },
+    {
+      "id": "en_069",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which Italian manager guided Chelsea to the 2016-17 Premier League title after switching to a famous 3-4-3 formation?",
+      "secenekler": [
+        "Carlo Ancelotti",
+        "Antonio Conte",
+        "Maurizio Sarri",
+        "Roberto Di Matteo"
+      ],
+      "dogru": "Antonio Conte",
+      "aciklama": "Following a 3-0 loss to Arsenal, Antonio Conte switched to three at the back and Chelsea won 13 league games in a row."
+    },
+    {
+      "id": "en_070",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which defender became the first center-back since 2005 to win PFA Players' Player of the Year in 2018-19 with Liverpool?",
+      "secenekler": [
+        "Rúben Dias",
+        "Virgil van Dijk",
+        "Vincent Kompany",
+        "William Saliba"
+      ],
+      "dogru": "Virgil van Dijk",
+      "aciklama": "Virgil van Dijk transformed Liverpool's defense and finished runner-up to Lionel Messi in the 2019 Ballon d'Or."
+    },
+    {
+      "id": "en_071",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Who holds the record for the fastest hat-trick in Premier League history, scoring three goals in 2 minutes and 56 seconds for Southampton against Aston Villa in 2015?",
+      "secenekler": [
+        "Robbie Fowler",
+        "Sadio Mané",
+        "Sergio Agüero",
+        "Erling Haaland"
+      ],
+      "dogru": "Sadio Mané",
+      "aciklama": "Sadio Mané shattered Robbie Fowler's long-standing 4 minute 33 second record in May 2015."
+    },
+    {
+      "id": "en_072",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 2,
+      "soru": "Which club scored a record 103 goals under Carlo Ancelotti to win the 2009-10 Premier League title?",
+      "secenekler": [
+        "Manchester United",
+        "Chelsea",
+        "Arsenal",
+        "Manchester City"
+      ],
+      "dogru": "Chelsea",
+      "aciklama": "Didier Drogba's 29 goals helped Chelsea become the first Premier League team to break the 100-goal barrier."
+    },
+    {
+      "id": "en_073",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Who scored the fastest goal in Premier League history after just 7.69 seconds for Southampton against Watford in April 2019?",
+      "secenekler": [
+        "Philip Billing",
+        "Shane Long",
+        "Abdoulaye Doucouré",
+        "Christian Eriksen"
+      ],
+      "dogru": "Shane Long",
+      "aciklama": "Shane Long charged down a clearance straight from kickoff to beat Ledley King's 9.82-second mark."
+    },
+    {
+      "id": "en_074",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which club recorded the lowest points total in Premier League history, finishing the 2007-08 season with just 11 points?",
+      "secenekler": [
+        "Sunderland",
+        "Derby County",
+        "Sheffield United",
+        "Huddersfield Town"
+      ],
+      "dogru": "Derby County",
+      "aciklama": "Derby County won only one match all season (against Newcastle United in September) and drew eight."
+    },
+    {
+      "id": "en_075",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which English club famously beat Manchester United 7-0 at Anfield in March 2023?",
+      "secenekler": [
+        "Manchester City",
+        "Liverpool",
+        "Arsenal",
+        "Chelsea"
+      ],
+      "dogru": "Liverpool",
+      "aciklama": "Cody Gakpo, Darwin Núñez, and Mohamed Salah all scored twice alongside Roberto Firmino in Liverpool's biggest-ever win over United."
+    },
+    {
+      "id": "en_076",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which midfielder became the highest-scoring midfielder in Premier League history with 177 goals?",
+      "secenekler": [
+        "Steven Gerrard",
+        "Frank Lampard",
+        "Paul Scholes",
+        "Yaya Touré"
+      ],
+      "dogru": "Frank Lampard",
+      "aciklama": "Frank Lampard scored 10 or more Premier League goals in 10 consecutive seasons for Chelsea."
+    },
+    {
+      "id": "en_077",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which Midlands club finished fourth in the 2023-24 Premier League under Unai Emery to reach the UEFA Champions League?",
+      "secenekler": [
+        "Newcastle United",
+        "Aston Villa",
+        "Brighton & Hove Albion",
+        "Wolverhampton Wanderers"
+      ],
+      "dogru": "Aston Villa",
+      "aciklama": "Unai Emery guided Aston Villa back to Europe's premier club competition for the first time in over four decades."
+    },
+    {
+      "id": "en_078",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Who scored a stunning 30-yard thunderbolt against Leicester City in May 2019 that proved decisive in Manchester City's 98-point title win?",
+      "secenekler": [
+        "Fernandinho",
+        "Vincent Kompany",
+        "İlkay Gündoğan",
+        "Bernardo Silva"
+      ],
+      "dogru": "Vincent Kompany",
+      "aciklama": "Ignoring teammates yelling 'Don't shoot!', captain Vincent Kompany fired into the top corner in his final Etihad appearance."
+    },
+    {
+      "id": "en_079",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which trio shared the 2018-19 Premier League Golden Boot on 22 goals each?",
+      "secenekler": [
+        "Salah, Kane, and Agüero",
+        "Salah, Mané, and Aubameyang",
+        "Mané, Sterling, and Vardy",
+        "Kane, Vardy, and Son"
+      ],
+      "dogru": "Salah, Mané, and Aubameyang",
+      "aciklama": "Mohamed Salah, Sadio Mané, and Pierre-Emerick Aubameyang made it an all-African three-way tie for the Golden Boot."
+    },
+    {
+      "id": "en_080",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which Liverpool goalkeeper scored a dramatic 95th-minute headed winner against West Bromwich Albion in May 2021?",
+      "secenekler": [
+        "Ederson",
+        "Alisson Becker",
+        "Caoimhín Kelleher",
+        "Adrián"
+      ],
+      "dogru": "Alisson Becker",
+      "aciklama": "Alisson Becker's stoppage-time header from a Trent Alexander-Arnold corner kept Liverpool's top-four bid alive."
+    },
+    {
+      "id": "en_081",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which striker holds the all-time Premier League record for the most hat-tricks with 12?",
+      "secenekler": [
+        "Alan Shearer",
+        "Sergio Agüero",
+        "Harry Kane",
+        "Thierry Henry"
+      ],
+      "dogru": "Sergio Agüero",
+      "aciklama": "Sergio Agüero surpassed Alan Shearer's 11 hat-tricks in January 2020 against Aston Villa."
+    },
+    {
+      "id": "en_082",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 3,
+      "soru": "Which Argentine forward joined Manchester City in 2022 and won the World Cup, Premier League, FA Cup, and Champions League in a single season?",
+      "secenekler": [
+        "Lautaro Martínez",
+        "Julián Álvarez",
+        "Alejandro Garnacho",
+        "Enzo Fernández"
+      ],
+      "dogru": "Julián Álvarez",
+      "aciklama": "Julián Álvarez won the World Cup, Premier League, FA Cup, and Champions League in his extraordinary 2022-23 campaign."
+    },
+    {
+      "id": "en_083",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 4,
+      "soru": "Which club beat Southampton 9-0 in October 2019 to equal the biggest winning margin in Premier League history—and set a new away-win record?",
+      "secenekler": [
+        "Manchester City",
+        "Leicester City",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "dogru": "Leicester City",
+      "aciklama": "Ayoze Pérez and Jamie Vardy both scored hat-tricks as Leicester won 9-0 at St Mary's Stadium."
+    },
+    {
+      "id": "en_084",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 4,
+      "soru": "Which Norwegian midfielder became Arsenal's club captain in July 2022 after previously playing for Real Madrid?",
+      "secenekler": [
+        "Sander Berge",
+        "Martin Ødegaard",
+        "Erling Haaland",
+        "Kristoffer Ajer"
+      ],
+      "dogru": "Martin Ødegaard",
+      "aciklama": "Martin Ødegaard became Arsenal's creative centerpiece under Mikel Arteta and led consecutive title challenges."
+    },
+    {
+      "id": "en_085",
+      "tip": "coktan_secmeli",
+      "kategori": "Premier League",
+      "zorluk": 4,
+      "soru": "Who was the first goalkeeper to keep 100 Premier League clean sheets for a single club in fewer than 180 appearances (doing so in 166 games for Chelsea)?",
+      "secenekler": [
+        "Alisson Becker",
+        "Petr Čech",
+        "Ederson",
+        "Thibaut Courtois"
+      ],
+      "dogru": "Petr Čech",
+      "aciklama": "Petr Čech reached 100 Premier League clean sheets in record speed in August 2009."
+    },
+    {
+      "id": "en_086",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which nation won the 2022 FIFA World Cup in Qatar by defeating France on penalties after a thrilling 3-3 draw?",
+      "secenekler": [
+        "Brazil",
+        "Argentina",
+        "Croatia",
+        "Spain"
+      ],
+      "dogru": "Argentina",
+      "aciklama": "Lionel Messi scored twice in the final as Argentina won the shootout 4-2 to lift their third World Cup."
+    },
+    {
+      "id": "en_087",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which country became the first nation to win four UEFA European Championships by beating England 2-1 in the Euro 2024 final?",
+      "secenekler": [
+        "Germany",
+        "Spain",
+        "France",
+        "Italy"
+      ],
+      "dogru": "Spain",
+      "aciklama": "Spain won all seven of their matches at Euro 2024, with Mikel Oyarzabal scoring the late winner in Berlin."
+    },
+    {
+      "id": "en_088",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Who scored a hat-trick for France in the 2022 FIFA World Cup final and won the tournament's Golden Boot with eight goals?",
+      "secenekler": [
+        "Antoine Griezmann",
+        "Kylian Mbappé",
+        "Olivier Giroud",
+        "Ousmane Dembélé"
+      ],
+      "dogru": "Kylian Mbappé",
+      "aciklama": "Kylian Mbappé became only the second man in history to score a World Cup final hat-trick."
+    },
+    {
+      "id": "en_089",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which nation won three consecutive major international trophies—Euro 2008, the 2010 World Cup, and Euro 2012?",
+      "secenekler": [
+        "Germany",
+        "France",
+        "Spain",
+        "Italy"
+      ],
+      "dogru": "Spain",
+      "aciklama": "Spain's golden generation dominated world football with their tiki-taka possession style."
+    },
+    {
+      "id": "en_090",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Who scored the 116th-minute extra-time winner for Spain against the Netherlands in the 2010 FIFA World Cup final?",
+      "secenekler": [
+        "Xavi Hernández",
+        "David Villa",
+        "Andrés Iniesta",
+        "Fernando Torres"
+      ],
+      "dogru": "Andrés Iniesta",
+      "aciklama": "Andrés Iniesta struck from Cesc Fàbregas's pass in Johannesburg to deliver Spain's first World Cup title."
+    },
+    {
+      "id": "en_091",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which African nation made history at the 2022 FIFA World Cup by becoming the first African team to reach the semifinals?",
+      "secenekler": [
+        "Senegal",
+        "Morocco",
+        "Ghana",
+        "Cameroon"
+      ],
+      "dogru": "Morocco",
+      "aciklama": "Morocco topped their group and eliminated Spain and Portugal on their unforgettable run in Qatar."
+    },
+    {
+      "id": "en_092",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which country defeated hosts Brazil 7-1 in the semifinals of the 2014 FIFA World Cup?",
+      "secenekler": [
+        "Argentina",
+        "Netherlands",
+        "Germany",
+        "Spain"
+      ],
+      "dogru": "Germany",
+      "aciklama": "Germany raced to a 5-0 lead inside 29 minutes in Belo Horizonte before going on to win the tournament."
+    },
+    {
+      "id": "en_093",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Who scored the 113th-minute extra-time winner for Germany against Argentina in the 2014 FIFA World Cup final?",
+      "secenekler": [
+        "Thomas Müller",
+        "Mario Götze",
+        "Toni Kroos",
+        "Miroslav Klose"
+      ],
+      "dogru": "Mario Götze",
+      "aciklama": "Substitute Mario Götze chested down André Schürrle's cross and volleyed past Sergio Romero at the Maracanã."
+    },
+    {
+      "id": "en_094",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which country won the 2018 FIFA World Cup in Russia by defeating Croatia 4-2 in the final?",
+      "secenekler": [
+        "Belgium",
+        "France",
+        "England",
+        "Brazil"
+      ],
+      "dogru": "France",
+      "aciklama": "Didier Deschamps became only the third person to win the World Cup as both a player and a manager."
+    },
+    {
+      "id": "en_095",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 1,
+      "soru": "Which Spanish teenager became the youngest goalscorer in UEFA European Championship history at 16 years and 362 days against France at Euro 2024?",
+      "secenekler": [
+        "Pedri",
+        "Gavi",
+        "Lamine Yamal",
+        "Nico Williams"
+      ],
+      "dogru": "Lamine Yamal",
+      "aciklama": "Lamine Yamal curled a stunning equalizer into the top corner in Munich and won Euro 2024 Young Player of the Tournament."
+    },
+    {
+      "id": "en_096",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which nation won Euro 2020 (played in 2021) by defeating England on penalties at Wembley Stadium?",
+      "secenekler": [
+        "Spain",
+        "Italy",
+        "Denmark",
+        "Belgium"
+      ],
+      "dogru": "Italy",
+      "aciklama": "Gianluigi Donnarumma saved two England penalties to earn Player of the Tournament as Italy lifted their second Euro title."
+    },
+    {
+      "id": "en_097",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Who scored the 109th-minute extra-time winner for Portugal against hosts France in the Euro 2016 final?",
+      "secenekler": [
+        "Nani",
+        "Éder",
+        "Ricardo Quaresma",
+        "Renato Sanches"
+      ],
+      "dogru": "Éder",
+      "aciklama": "After Cristiano Ronaldo went off injured early, substitute Éder struck from 25 yards to deliver Portugal's first major trophy."
+    },
+    {
+      "id": "en_098",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which country won the 2006 FIFA World Cup in Germany by beating France on penalties in Berlin?",
+      "secenekler": [
+        "Germany",
+        "Italy",
+        "Brazil",
+        "Portugal"
+      ],
+      "dogru": "Italy",
+      "aciklama": "Fabio Grosso converted the decisive penalty after Zinedine Zidane had been sent off in extra time."
+    },
+    {
+      "id": "en_099",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which Asian team shocked eventual champions Argentina 2-1 in their opening match of the 2022 FIFA World Cup, ending Argentina's 36-game unbeaten run?",
+      "secenekler": [
+        "Japan",
+        "Saudi Arabia",
+        "South Korea",
+        "Iran"
+      ],
+      "dogru": "Saudi Arabia",
+      "aciklama": "Goals from Saleh Al-Shehri and Salem Al-Dawsari produced one of the biggest upsets in World Cup history."
+    },
+    {
+      "id": "en_100",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which Argentine goalkeeper won the 2022 World Cup Golden Glove after making a famous 123rd-minute save against Randal Kolo Muani?",
+      "secenekler": [
+        "Franco Armani",
+        "Emiliano Martínez",
+        "Gerónimo Rulli",
+        "Sergio Romero"
+      ],
+      "dogru": "Emiliano Martínez",
+      "aciklama": "Emiliano Martínez stretched out his left leg in the dying seconds of extra time before starring in the shootout."
+    },
+    {
+      "id": "en_101",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which German striker became the all-time top scorer in FIFA World Cup history with 16 goals during the 2014 tournament?",
+      "secenekler": [
+        "Thomas Müller",
+        "Miroslav Klose",
+        "Lukas Podolski",
+        "Mario Gomez"
+      ],
+      "dogru": "Miroslav Klose",
+      "aciklama": "Miroslav Klose scored his 16th World Cup goal in the 7-1 semifinal against Brazil to surpass Ronaldo Nazário's 15."
+    },
+    {
+      "id": "en_102",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which Colombian playmaker won the 2014 World Cup Golden Boot with six goals and claimed the Puskás Award for his volley against Uruguay?",
+      "secenekler": [
+        "Radamel Falcao",
+        "James Rodríguez",
+        "Juan Cuadrado",
+        "Luis Díaz"
+      ],
+      "dogru": "James Rodríguez",
+      "aciklama": "James Rodríguez's brilliant tournament earned him a summer 2014 move from Monaco to Real Madrid."
+    },
+    {
+      "id": "en_103",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which England captain won the 2018 FIFA World Cup Golden Boot with six goals in Russia?",
+      "secenekler": [
+        "Raheem Sterling",
+        "Harry Kane",
+        "Marcus Rashford",
+        "Dele Alli"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Harry Kane scored a hat-trick against Panama as England reached their first World Cup semifinal in 28 years."
+    },
+    {
+      "id": "en_104",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Who won the Golden Ball as Best Player of the 2018 FIFA World Cup after captaining Croatia to the final?",
+      "secenekler": [
+        "Kylian Mbappé",
+        "Luka Modrić",
+        "Eden Hazard",
+        "Antoine Griezmann"
+      ],
+      "dogru": "Luka Modrić",
+      "aciklama": "Luka Modrić's tireless midfield displays also propelled him to the 2018 Ballon d'Or."
+    },
+    {
+      "id": "en_105",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Who won the Golden Ball as Best Player of the 2010 FIFA World Cup after scoring five goals for fourth-placed Uruguay?",
+      "secenekler": [
+        "Luis Suárez",
+        "Diego Forlán",
+        "Wesley Sneijder",
+        "David Villa"
+      ],
+      "dogru": "Diego Forlán",
+      "aciklama": "Diego Forlán mastered the unpredictable Jabulani match ball better than anyone else in South Africa."
+    },
+    {
+      "id": "en_106",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which country won the 2024 Copa América by defeating Colombia 1-0 after extra time to claim a record 16th title?",
+      "secenekler": [
+        "Brazil",
+        "Argentina",
+        "Uruguay",
+        "Chile"
+      ],
+      "dogru": "Argentina",
+      "aciklama": "Lautaro Martínez scored the 112th-minute winner in Miami and finished as the tournament's top scorer."
+    },
+    {
+      "id": "en_107",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which country won back-to-back Copa América titles in 2015 and 2016, defeating Argentina on penalties in both finals?",
+      "secenekler": [
+        "Uruguay",
+        "Chile",
+        "Colombia",
+        "Brazil"
+      ],
+      "dogru": "Chile",
+      "aciklama": "Alexis Sánchez and Arturo Vidal helped Chile claim their first two Copa América trophies in successive summers."
+    },
+    {
+      "id": "en_108",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which country won the inaugural UEFA Nations League in 2019 by defeating the Netherlands 1-0 in Porto?",
+      "secenekler": [
+        "France",
+        "Portugal",
+        "Spain",
+        "England"
+      ],
+      "dogru": "Portugal",
+      "aciklama": "Gonçalo Guedes scored the winner as Portugal added the Nations League to their Euro 2016 crown."
+    },
+    {
+      "id": "en_109",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Which striker scored the only goal of the Euro 2008 final as Spain beat Germany 1-0 in Vienna?",
+      "secenekler": [
+        "David Villa",
+        "Fernando Torres",
+        "Xavi Hernández",
+        "Cesc Fàbregas"
+      ],
+      "dogru": "Fernando Torres",
+      "aciklama": "Fernando Torres outpaced Philipp Lahm and chipped Jens Lehmann in the 33rd minute."
+    },
+    {
+      "id": "en_110",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 2,
+      "soru": "Who was named Player of the Tournament at Euro 2024 before winning the 2024 Ballon d'Or?",
+      "secenekler": [
+        "Lamine Yamal",
+        "Rodri",
+        "Dani Olmo",
+        "Fabian Ruiz"
+      ],
+      "dogru": "Rodri",
+      "aciklama": "Rodri anchored Spain's midfield throughout Euro 2024 and became Manchester City's first Ballon d'Or winner."
+    },
+    {
+      "id": "en_111",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which striker scored a memorable flying diving header for the Netherlands against Spain in their 5-1 win at the 2014 World Cup?",
+      "secenekler": [
+        "Arjen Robben",
+        "Robin van Persie",
+        "Wesley Sneijder",
+        "Memphis Depay"
+      ],
+      "dogru": "Robin van Persie",
+      "aciklama": "Robin van Persie's looping header from Daley Blind's long ball earned him the nickname 'The Flying Dutchman'."
+    },
+    {
+      "id": "en_112",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which nation stunned England 2-1 in the Round of 16 at Euro 2016 in their very first major international tournament?",
+      "secenekler": [
+        "Wales",
+        "Iceland",
+        "Northern Ireland",
+        "Slovakia"
+      ],
+      "dogru": "Iceland",
+      "aciklama": "Iceland became the smallest nation by population ever to reach a European Championship knockout victory."
+    },
+    {
+      "id": "en_113",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "At the 2010 World Cup, which Uruguayan forward was sent off in the 120th minute against Ghana for a deliberate goal-line handball before Uruguay won on penalties?",
+      "secenekler": [
+        "Edinson Cavani",
+        "Luis Suárez",
+        "Diego Forlán",
+        "Sebastián Abreu"
+      ],
+      "dogru": "Luis Suárez",
+      "aciklama": "Asamoah Gyan hit the crossbar from the resulting penalty, and Uruguay went on to reach the semifinals."
+    },
+    {
+      "id": "en_114",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which England midfielder scored an overhead kick in the 95th minute against Slovakia to save England from elimination at Euro 2024?",
+      "secenekler": [
+        "Phil Foden",
+        "Jude Bellingham",
+        "Bukayo Saka",
+        "Declan Rice"
+      ],
+      "dogru": "Jude Bellingham",
+      "aciklama": "Jude Bellingham's acrobatic stoppage-time equalizer forced extra time, where Harry Kane headed the winner."
+    },
+    {
+      "id": "en_115",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which French forward won the Euro 2016 Golden Boot with six goals and was named Player of the Tournament?",
+      "secenekler": [
+        "Olivier Giroud",
+        "Antoine Griezmann",
+        "Dimitri Payet",
+        "Paul Pogba"
+      ],
+      "dogru": "Antoine Griezmann",
+      "aciklama": "Antoine Griezmann scored both goals in France's 2-0 semifinal victory over Germany."
+    },
+    {
+      "id": "en_116",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which nation won the 2023 Africa Cup of Nations (played in early 2024) on home soil after firing their head coach mid-tournament?",
+      "secenekler": [
+        "Nigeria",
+        "Ivory Coast",
+        "Senegal",
+        "Morocco"
+      ],
+      "dogru": "Ivory Coast",
+      "aciklama": "Under interim coach Emerse Faé, Ivory Coast barely escaped the group stage before beating Nigeria 2-1 in the final."
+    },
+    {
+      "id": "en_117",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Which player scored the 57-second opening goal for Türkiye against Austria at Euro 2024, the fastest knockout goal in Euro history?",
+      "secenekler": [
+        "Arda Güler",
+        "Merih Demiral",
+        "Hakan Çalhanoğlu",
+        "Kerem Aktürkoğlu"
+      ],
+      "dogru": "Merih Demiral",
+      "aciklama": "Center-back Merih Demiral scored both goals in Türkiye's 2-1 Round of 16 win in Leipzig."
+    },
+    {
+      "id": "en_118",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 3,
+      "soru": "Who became the first player to score in five different FIFA World Cup tournaments during the 2022 World Cup in Qatar?",
+      "secenekler": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Thomas Müller",
+        "Luka Modrić"
+      ],
+      "dogru": "Cristiano Ronaldo",
+      "aciklama": "Cristiano Ronaldo's penalty against Ghana meant he had scored in 2006, 2010, 2014, 2018, and 2022."
+    },
+    {
+      "id": "en_119",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 4,
+      "soru": "Which defender captained Italy to the 2006 World Cup title and became the last defender to win the Ballon d'Or that same year?",
+      "secenekler": [
+        "Alessandro Nesta",
+        "Fabio Cannavaro",
+        "Marco Materazzi",
+        "Gianluca Zambrotta"
+      ],
+      "dogru": "Fabio Cannavaro",
+      "aciklama": "Fabio Cannavaro led a defense that conceded only two goals all tournament—an own goal and a penalty."
+    },
+    {
+      "id": "en_120",
+      "tip": "coktan_secmeli",
+      "kategori": "World Cup & Euros",
+      "zorluk": 4,
+      "soru": "Which country won the 2023 UEFA Nations League final in Rotterdam by beating Croatia on penalties?",
+      "secenekler": [
+        "Italy",
+        "Spain",
+        "Netherlands",
+        "France"
+      ],
+      "dogru": "Spain",
+      "aciklama": "Dani Carvajal chipped a Panenka penalty to seal Spain's first trophy in 11 years before their Euro 2024 triumph."
+    },
+    {
+      "id": "en_121",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which club completed the first unbeaten season in Bundesliga history in 2023-24 under manager Xabi Alonso?",
+      "secenekler": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Bayer Leverkusen",
+        "RB Leipzig"
+      ],
+      "dogru": "Bayer Leverkusen",
+      "aciklama": "Bayer Leverkusen won 28 and drew 6 of their 34 league matches to end Bayern Munich's 11-year title streak."
+    },
+    {
+      "id": "en_122",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "What is the world-famous name of the LaLiga rivalry between Real Madrid and Barcelona?",
+      "secenekler": [
+        "Superclásico",
+        "El Clásico",
+        "Der Klassiker",
+        "Derby della Madonnina"
+      ],
+      "dogru": "El Clásico",
+      "aciklama": "El Clásico is among the most watched annual club sporting events on the planet."
+    },
+    {
+      "id": "en_123",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which Brazilian superstar broke the world transfer record in 2017 when Paris Saint-Germain triggered his €222 million Barcelona release clause?",
+      "secenekler": [
+        "Vinícius Júnior",
+        "Neymar",
+        "Philippe Coutinho",
+        "Casemiro"
+      ],
+      "dogru": "Neymar",
+      "aciklama": "Neymar's €222 million move from Barcelona to PSG remains the highest transfer fee in football history."
+    },
+    {
+      "id": "en_124",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which club won a record nine consecutive Serie A titles from 2011-12 to 2019-20?",
+      "secenekler": [
+        "Inter Milan",
+        "Juventus",
+        "AC Milan",
+        "Napoli"
+      ],
+      "dogru": "Juventus",
+      "aciklama": "Juventus dominated Italian football across the eras of Antonio Conte, Massimiliano Allegri, and Maurizio Sarri."
+    },
+    {
+      "id": "en_125",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which Polish striker broke the single-season Bundesliga scoring record with 41 goals for Bayern Munich in 2020-21?",
+      "secenekler": [
+        "Erling Haaland",
+        "Robert Lewandowski",
+        "Harry Kane",
+        "Timo Werner"
+      ],
+      "dogru": "Robert Lewandowski",
+      "aciklama": "Robert Lewandowski netted his 41st goal in the 90th minute of the final matchday against Augsburg."
+    },
+    {
+      "id": "en_126",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which English striker won the 2023-24 European Golden Shoe after scoring 36 goals in his debut Bundesliga season with Bayern Munich?",
+      "secenekler": [
+        "Jude Bellingham",
+        "Harry Kane",
+        "Jadon Sancho",
+        "Ollie Watkins"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Harry Kane became the first Englishman since Kevin Phillips to win the European Golden Shoe."
+    },
+    {
+      "id": "en_127",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which club won their 20th Serie A title in 2023-24 under Simone Inzaghi, earning a second gold star on their jersey?",
+      "secenekler": [
+        "AC Milan",
+        "Inter Milan",
+        "Napoli",
+        "AS Roma"
+      ],
+      "dogru": "Inter Milan",
+      "aciklama": "Inter Milan clinched their 20th Scudetto with a 2-1 derby victory over AC Milan in April 2024."
+    },
+    {
+      "id": "en_128",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 1,
+      "soru": "Which club broke a 33-year wait to win the 2022-23 Serie A title under Luciano Spalletti?",
+      "secenekler": [
+        "AS Roma",
+        "Napoli",
+        "Lazio",
+        "Atalanta"
+      ],
+      "dogru": "Napoli",
+      "aciklama": "Victor Osimhen (26 goals) and Khvicha Kvaratskhelia spearheaded Napoli's first Scudetto since the Diego Maradona era."
+    },
+    {
+      "id": "en_129",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "What is the name of the famous Serie A derby between AC Milan and Inter Milan?",
+      "secenekler": [
+        "Derby d'Italia",
+        "Derby della Madonnina",
+        "Derby della Capitale",
+        "Derby della Mole"
+      ],
+      "dogru": "Derby della Madonnina",
+      "aciklama": "The derby is named after the golden statue of the Virgin Mary atop Milan's iconic Duomo cathedral."
+    },
+    {
+      "id": "en_130",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which French club shocked PSG to win the 2016-17 Ligue 1 title with a thrilling young squad featuring Kylian Mbappé and Bernardo Silva?",
+      "secenekler": [
+        "Lyon",
+        "AS Monaco",
+        "Lille",
+        "Marseille"
+      ],
+      "dogru": "AS Monaco",
+      "aciklama": "Leonardo Jardim's Monaco scored 107 league goals to end PSG's four-year streak."
+    },
+    {
+      "id": "en_131",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which club beat PSG by one point to win the 2020-21 Ligue 1 title under Christophe Galtier?",
+      "secenekler": [
+        "AS Monaco",
+        "Lille",
+        "Lyon",
+        "Lens"
+      ],
+      "dogru": "Lille",
+      "aciklama": "Veterans José Fonte and Burak Yılmaz alongside Jonathan David inspired Lille to their fourth French title."
+    },
+    {
+      "id": "en_132",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "How many LaLiga goals did Lionel Messi score in the 2011-12 season to set the all-time European single-season league scoring record?",
+      "secenekler": [
+        "40",
+        "50",
+        "46",
+        "55"
+      ],
+      "dogru": "50",
+      "aciklama": "Lionel Messi scored 50 goals in 37 LaLiga games in 2011-12 and 73 goals in all competitions that campaign."
+    },
+    {
+      "id": "en_133",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which club broke the Real Madrid–Barcelona duopoly to win LaLiga in both 2013-14 and 2020-21 under Diego Simeone?",
+      "secenekler": [
+        "Sevilla",
+        "Atletico Madrid",
+        "Valencia",
+        "Villarreal"
+      ],
+      "dogru": "Atletico Madrid",
+      "aciklama": "Diego Simeone transformed Atletico Madrid into persistent Spanish and European title contenders."
+    },
+    {
+      "id": "en_134",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which English midfielder was named LaLiga Player of the Season in his debut 2023-24 campaign with Real Madrid?",
+      "secenekler": [
+        "Bukayo Saka",
+        "Jude Bellingham",
+        "Phil Foden",
+        "Conor Gallagher"
+      ],
+      "dogru": "Jude Bellingham",
+      "aciklama": "Jude Bellingham scored 19 LaLiga goals—including two Clásico winners—in his first season in Spain."
+    },
+    {
+      "id": "en_135",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which manager guided Borussia Dortmund to back-to-back Bundesliga titles in 2010-11 and 2011-12?",
+      "secenekler": [
+        "Thomas Tuchel",
+        "Jürgen Klopp",
+        "Edin Terzić",
+        "Lucien Favre"
+      ],
+      "dogru": "Jürgen Klopp",
+      "aciklama": "Jürgen Klopp's high-pressing Dortmund side also won the 2012 DFB-Pokal by beating Bayern Munich 5-2."
+    },
+    {
+      "id": "en_136",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "What is the famous name given to the Serie A clash between Juventus and Inter Milan?",
+      "secenekler": [
+        "Derby della Madonnina",
+        "Derby d'Italia",
+        "Derby del Sole",
+        "Derby della Mole"
+      ],
+      "dogru": "Derby d'Italia",
+      "aciklama": "Juventus vs. Inter is traditionally known across Italy as the 'Derby d'Italia'."
+    },
+    {
+      "id": "en_137",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which club won a record 11 consecutive Bundesliga titles from 2012-13 through 2022-23?",
+      "secenekler": [
+        "Borussia Dortmund",
+        "Bayern Munich",
+        "RB Leipzig",
+        "Schalke 04"
+      ],
+      "dogru": "Bayern Munich",
+      "aciklama": "Bayern Munich clinched the 11th title in dramatic fashion on the final day of 2022-23 via Jamal Musiala's late winner."
+    },
+    {
+      "id": "en_138",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which striker set a Serie A single-season scoring record of 36 goals for Napoli in 2015-16 (later matched by Ciro Immobile in 2019-20)?",
+      "secenekler": [
+        "Edinson Cavani",
+        "Gonzalo Higuaín",
+        "Mauro Icardi",
+        "Dries Mertens"
+      ],
+      "dogru": "Gonzalo Higuaín",
+      "aciklama": "Gonzalo Higuaín broke Gunnar Nordahl's 66-year-old Serie A record with a hat-trick on the final day."
+    },
+    {
+      "id": "en_139",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which Catalan club stunned Spanish football in 2023-24 by finishing third in LaLiga and qualifying for the Champions League for the first time?",
+      "secenekler": [
+        "Espanyol",
+        "Girona",
+        "Real Sociedad",
+        "Osasuna"
+      ],
+      "dogru": "Girona",
+      "aciklama": "Managed by Míchel and led by Pichichi winner Artem Dovbyk (24 goals), Girona finished with 81 points."
+    },
+    {
+      "id": "en_140",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which club ended an 11-year Scudetto drought by winning the 2021-22 Serie A title under Stefano Pioli?",
+      "secenekler": [
+        "Inter Milan",
+        "AC Milan",
+        "Napoli",
+        "AS Roma"
+      ],
+      "dogru": "AC Milan",
+      "aciklama": "Rafael Leão was named Serie A MVP as AC Milan edged rivals Inter by two points."
+    },
+    {
+      "id": "en_141",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which club became the first team to reach 100 points in a LaLiga season in 2011-12 under José Mourinho, scoring a record 121 goals?",
+      "secenekler": [
+        "Barcelona",
+        "Real Madrid",
+        "Atletico Madrid",
+        "Valencia"
+      ],
+      "dogru": "Real Madrid",
+      "aciklama": "Barcelona matched the 100-point mark the following season under Tito Vilanova, but Real Madrid's 121 goals remain the record."
+    },
+    {
+      "id": "en_142",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 2,
+      "soru": "Which French club shocked Ligue 1 in 2011-12 by winning their first-ever French league title, led by top scorer Olivier Giroud?",
+      "secenekler": [
+        "Bordeaux",
+        "Montpellier",
+        "Lille",
+        "Marseille"
+      ],
+      "dogru": "Montpellier",
+      "aciklama": "Montpellier held off newly Qatari-backed Paris Saint-Germain to win by three points."
+    },
+    {
+      "id": "en_143",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which German club won the 2008-09 Bundesliga title under Felix Magath, powered by the prolific strike duo of Grafite and Edin Džeko?",
+      "secenekler": [
+        "VfB Stuttgart",
+        "VfL Wolfsburg",
+        "Werder Bremen",
+        "Hamburger SV"
+      ],
+      "dogru": "VfL Wolfsburg",
+      "aciklama": "Grafite (28 goals) and Edin Džeko (26 goals) combined for 54 Bundesliga goals in a single campaign."
+    },
+    {
+      "id": "en_144",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Argentine striker won the 2023-24 Serie A Golden Boot (Capocannoniere) with 24 goals while captaining Inter Milan to the title?",
+      "secenekler": [
+        "Paulo Dybala",
+        "Lautaro Martínez",
+        "Julián Álvarez",
+        "Mauro Icardi"
+      ],
+      "dogru": "Lautaro Martínez",
+      "aciklama": "Lautaro Martínez also won Serie A MVP before scoring the winning goal in the 2024 Copa América final."
+    },
+    {
+      "id": "en_145",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Georgian winger was named Serie A Most Valuable Player during Napoli's 2022-23 title-winning season?",
+      "secenekler": [
+        "Georges Mikautadze",
+        "Khvicha Kvaratskhelia",
+        "Giorgi Mamardashvili",
+        "Zuriko Davitashvili"
+      ],
+      "dogru": "Khvicha Kvaratskhelia",
+      "aciklama": "Nicknamed 'Kvaradona' by Napoli fans, Kvaratskhelia registered 12 goals and 10 assists in his debut Serie A campaign."
+    },
+    {
+      "id": "en_146",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Barcelona legend returned as manager to guide the club to the 2022-23 LaLiga title?",
+      "secenekler": [
+        "Ronald Koeman",
+        "Xavi Hernández",
+        "Pep Guardiola",
+        "Luis Enrique"
+      ],
+      "dogru": "Xavi Hernández",
+      "aciklama": "Barcelona conceded only 20 league goals all season as Xavi delivered their first LaLiga title since 2019."
+    },
+    {
+      "id": "en_147",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which striker scored five goals in nine minutes off the bench for Bayern Munich against Wolfsburg in September 2015?",
+      "secenekler": [
+        "Thomas Müller",
+        "Robert Lewandowski",
+        "Mario Mandžukić",
+        "Arjen Robben"
+      ],
+      "dogru": "Robert Lewandowski",
+      "aciklama": "Robert Lewandowski entered at halftime and scored in the 51st, 52nd, 55th, 57th, and 60th minutes to set four Guinness World Records."
+    },
+    {
+      "id": "en_148",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Basque club ended a 40-year wait for a major trophy by winning the 2023-24 Copa del Rey on penalties against Mallorca?",
+      "secenekler": [
+        "Real Sociedad",
+        "Athletic Club (Bilbao)",
+        "Osasuna",
+        "Alavés"
+      ],
+      "dogru": "Athletic Club (Bilbao)",
+      "aciklama": "Ernesto Valverde's Athletic Club celebrated in Bilbao with their legendary La Gabarra barge parade along the river."
+    },
+    {
+      "id": "en_149",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which French club holds the all-time record for Ligue 1 titles, surpassing Saint-Étienne's 10 titles in 2023?",
+      "secenekler": [
+        "Olympique de Marseille",
+        "Paris Saint-Germain",
+        "Olympique Lyonnais",
+        "AS Monaco"
+      ],
+      "dogru": "Paris Saint-Germain",
+      "aciklama": "Paris Saint-Germain won their 11th Ligue 1 title in 2023 and 12th in 2024."
+    },
+    {
+      "id": "en_150",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Nigerian striker won the 2022-23 Serie A Capocannoniere award with 26 goals, becoming the first African top scorer in Serie A history?",
+      "secenekler": [
+        "Ademola Lookman",
+        "Victor Osimhen",
+        "Samuel Eto'o",
+        "Sadio Mané"
+      ],
+      "dogru": "Victor Osimhen",
+      "aciklama": "Victor Osimhen's goals powered Napoli to their first Scudetto in 33 years."
+    },
+    {
+      "id": "en_151",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which Real Madrid goalkeeper won the Zamora Trophy for best LaLiga goalkeeper in 2019-20 after previously winning it twice with Atletico Madrid?",
+      "secenekler": [
+        "Keylor Navas",
+        "Thibaut Courtois",
+        "Jan Oblak",
+        "Iker Casillas"
+      ],
+      "dogru": "Thibaut Courtois",
+      "aciklama": "Thibaut Courtois won the Zamora Trophy twice with Atletico Madrid and added a third with city rivals Real Madrid in 2019-20."
+    },
+    {
+      "id": "en_152",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 3,
+      "soru": "Which German attacking midfielder was voted 2023-24 Bundesliga Player of the Season for unbeaten champions Bayer Leverkusen?",
+      "secenekler": [
+        "Jamal Musiala",
+        "Florian Wirtz",
+        "Granit Xhaka",
+        "Alejandro Grimaldo"
+      ],
+      "dogru": "Florian Wirtz",
+      "aciklama": "Florian Wirtz scored a hat-trick in the title-clinching 5-0 victory over Werder Bremen in April 2024."
+    },
+    {
+      "id": "en_153",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 4,
+      "soru": "Which Uruguayan striker broke Messi and Ronaldo's six-year LaLiga scoring stranglehold by winning the 2015-16 Pichichi Trophy with 40 goals for Barcelona?",
+      "secenekler": [
+        "Edinson Cavani",
+        "Luis Suárez",
+        "Diego Forlán",
+        "Antoine Griezmann"
+      ],
+      "dogru": "Luis Suárez",
+      "aciklama": "Luis Suárez recorded 40 goals and 16 assists in 35 LaLiga matches during the 2015-16 season."
+    },
+    {
+      "id": "en_154",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 4,
+      "soru": "Which Slovenian goalkeeper has won a record-tying five Zamora Trophies as LaLiga's best goalkeeper with Atletico Madrid?",
+      "secenekler": [
+        "Samir Handanović",
+        "Jan Oblak",
+        "Marc-André ter Stegen",
+        "Thibaut Courtois"
+      ],
+      "dogru": "Jan Oblak",
+      "aciklama": "Jan Oblak won four consecutive Zamora Trophies from 2015-16 to 2018-19 and added a fifth in 2020-21."
+    },
+    {
+      "id": "en_155",
+      "tip": "coktan_secmeli",
+      "kategori": "Top European Leagues",
+      "zorluk": 4,
+      "soru": "Which striker scored 24 goals for Girona in 2023-24 to become the first Ukrainian player to win LaLiga's Pichichi Trophy?",
+      "secenekler": [
+        "Viktor Tsygankov",
+        "Artem Dovbyk",
+        "Mykhailo Mudryk",
+        "Roman Yaremchuk"
+      ],
+      "dogru": "Artem Dovbyk",
+      "aciklama": "Artem Dovbyk finished one goal ahead of Alexander Sørloth to claim Spain's top scorer award."
+    },
+    {
+      "id": "en_156",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Who became the first manager to win league titles in all five of Europe's top domestic leagues (England, Spain, Italy, Germany, and France)?",
+      "secenekler": [
+        "Pep Guardiola",
+        "Carlo Ancelotti",
+        "José Mourinho",
+        "Jürgen Klopp"
+      ],
+      "dogru": "Carlo Ancelotti",
+      "aciklama": "Carlo Ancelotti lifted league titles with AC Milan, Chelsea, PSG, Bayern Munich, and Real Madrid."
+    },
+    {
+      "id": "en_157",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Who is the only manager to win a European Treble (league, domestic cup, and Champions League) with two different clubs—Barcelona (2009) and Manchester City (2023)?",
+      "secenekler": [
+        "Carlo Ancelotti",
+        "Pep Guardiola",
+        "Jupp Heynckes",
+        "Luis Enrique"
+      ],
+      "dogru": "Pep Guardiola",
+      "aciklama": "Pep Guardiola also won an unprecedented six trophies in a single calendar year (the Sextuple) with Barcelona in 2009."
+    },
+    {
+      "id": "en_158",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Who became the first manager to win all three active UEFA club competitions—the Champions League, Europa League, and Conference League?",
+      "secenekler": [
+        "Unai Emery",
+        "José Mourinho",
+        "Carlo Ancelotti",
+        "Thomas Tuchel"
+      ],
+      "dogru": "José Mourinho",
+      "aciklama": "José Mourinho won the Champions League with Porto and Inter, the UEFA/Europa League with Porto and Man United, and the Conference League with Roma."
+    },
+    {
+      "id": "en_159",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Which stadium in Munich, opened in 2005, is famous for its illuminated exterior that changes color between red, blue, and white?",
+      "secenekler": [
+        "Signal Iduna Park",
+        "Allianz Arena",
+        "Olympiastadion",
+        "Red Bull Arena"
+      ],
+      "dogru": "Allianz Arena",
+      "aciklama": "Bayern Munich's Allianz Arena hosted the 2006 World Cup opening match, the 2012 Champions League final, and Euro 2024 fixtures."
+    },
+    {
+      "id": "en_160",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Which club's stadium features the iconic 25,000-capacity standing south terrace known as the 'Yellow Wall' (Gelbe Wand)?",
+      "secenekler": [
+        "Bayern Munich",
+        "Borussia Dortmund",
+        "Schalke 04",
+        "Eintracht Frankfurt"
+      ],
+      "dogru": "Borussia Dortmund",
+      "aciklama": "Signal Iduna Park's Südtribüne is the largest free-standing spectator terrace in European football."
+    },
+    {
+      "id": "en_161",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "What famous nickname is given to Manchester United's home ground, Old Trafford?",
+      "secenekler": [
+        "The Fortress of the North",
+        "The Theatre of Dreams",
+        "The Red Cathedral",
+        "The Iron Bowl"
+      ],
+      "dogru": "The Theatre of Dreams",
+      "aciklama": "Sir Bobby Charlton popularized the nickname 'The Theatre of Dreams' for Manchester United's legendary stadium."
+    },
+    {
+      "id": "en_162",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Which iconic anthem is sung by Liverpool supporters before every match at Anfield?",
+      "secenekler": [
+        "Blue Moon",
+        "You'll Never Walk Alone",
+        "Forever Blowing Bubbles",
+        "Glory Glory Man United"
+      ],
+      "dogru": "You'll Never Walk Alone",
+      "aciklama": "'You'll Never Walk Alone' has echoed around Anfield's Kop for decades and is also beloved at Celtic and Dortmund."
+    },
+    {
+      "id": "en_163",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Which stadium hosted the unforgettable 2022 FIFA World Cup final between Argentina and France in Qatar?",
+      "secenekler": [
+        "Al Bayt Stadium",
+        "Lusail Stadium",
+        "Khalifa International Stadium",
+        "Stadium 974"
+      ],
+      "dogru": "Lusail Stadium",
+      "aciklama": "The 88,966-seat golden-bowl Lusail Stadium staged one of the greatest World Cup finals ever played."
+    },
+    {
+      "id": "en_164",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 1,
+      "soru": "Which Italian club is famously nicknamed 'La Vecchia Signora' (The Old Lady)?",
+      "secenekler": [
+        "AC Milan",
+        "Inter Milan",
+        "Juventus",
+        "AS Roma"
+      ],
+      "dogru": "Juventus",
+      "aciklama": "Juventus's iconic 'Old Lady' nickname reflects the Turin club's heritage and longstanding status in Italian football."
+    },
+    {
+      "id": "en_165",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which stadium hosted BOTH the 2005 (Liverpool vs. AC Milan) and 2023 (Manchester City vs. Inter) UEFA Champions League finals?",
+      "secenekler": [
+        "Wembley Stadium",
+        "Atatürk Olympic Stadium",
+        "Stade de France",
+        "San Siro"
+      ],
+      "dogru": "Atatürk Olympic Stadium",
+      "aciklama": "Istanbul's Atatürk Olympic Stadium staged two Champions League finals separated by 18 years."
+    },
+    {
+      "id": "en_166",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which Spanish manager holds the record for the most UEFA Europa League titles as a coach with four (three with Sevilla, one with Villarreal)?",
+      "secenekler": [
+        "Diego Simeone",
+        "Unai Emery",
+        "Julen Lopetegui",
+        "Luis Enrique"
+      ],
+      "dogru": "Unai Emery",
+      "aciklama": "Unai Emery won three consecutive Europa Leagues with Sevilla (2014–2016) before lifting it again with Villarreal in 2021."
+    },
+    {
+      "id": "en_167",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which Argentine manager has coached Atletico Madrid continuously since December 2011, winning two LaLiga titles and two Europa Leagues?",
+      "secenekler": [
+        "Mauricio Pochettino",
+        "Diego Simeone",
+        "Marcelo Bielsa",
+        "Lionel Scaloni"
+      ],
+      "dogru": "Diego Simeone",
+      "aciklama": "Diego 'El Cholo' Simeone is the longest-serving active manager at a single club across Europe's top five leagues."
+    },
+    {
+      "id": "en_168",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which manager led Argentina to the 2021 Copa América, 2022 FIFA World Cup, and 2024 Copa América titles?",
+      "secenekler": [
+        "Jorge Sampaoli",
+        "Lionel Scaloni",
+        "Gerardo Martino",
+        "Marcelo Gallardo"
+      ],
+      "dogru": "Lionel Scaloni",
+      "aciklama": "Initially appointed as a caretaker in 2018, Lionel Scaloni forged one of the greatest dynasties in international football."
+    },
+    {
+      "id": "en_169",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which iconic Italian stadium is referred to as 'San Siro' for AC Milan matches and 'Stadio Giuseppe Meazza' for Inter Milan matches?",
+      "secenekler": [
+        "Stadio Olimpico",
+        "San Siro / Giuseppe Meazza",
+        "Allianz Stadium",
+        "Stadio Diego Armando Maradona"
+      ],
+      "dogru": "San Siro / Giuseppe Meazza",
+      "aciklama": "The famous Milan venue has been shared by the city's two fierce rivals for decades."
+    },
+    {
+      "id": "en_170",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which stadium in London reopened in 2007 with its famous 133-meter steel arch and hosted the 2011, 2013, and 2024 Champions League finals?",
+      "secenekler": [
+        "Emirates Stadium",
+        "Wembley Stadium",
+        "Tottenham Hotspur Stadium",
+        "Stamford Bridge"
+      ],
+      "dogru": "Wembley Stadium",
+      "aciklama": "The rebuilt Wembley Stadium is the home of English football and also hosted the Euro 2020 final."
+    },
+    {
+      "id": "en_171",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which stadium in Buenos Aires is nicknamed 'La Bombonera' (The Chocolate Box) due to its steep, box-shaped stands?",
+      "secenekler": [
+        "El Monumental",
+        "La Bombonera (Boca Juniors)",
+        "Maracanã",
+        "Estadio Centenario"
+      ],
+      "dogru": "La Bombonera (Boca Juniors)",
+      "aciklama": "Boca Juniors' Estadio Alberto J. Armando is famous worldwide for its intense, ground-shaking atmosphere."
+    },
+    {
+      "id": "en_172",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Who holds the record as the most successful manager in UEFA Champions League history with five trophies?",
+      "secenekler": [
+        "Pep Guardiola",
+        "Carlo Ancelotti",
+        "Zinedine Zidane",
+        "Jürgen Klopp"
+      ],
+      "dogru": "Carlo Ancelotti",
+      "aciklama": "Carlo Ancelotti won the Champions League twice with AC Milan (2003, 2007) and three times with Real Madrid (2014, 2022, 2024)."
+    },
+    {
+      "id": "en_173",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which Dutch manager succeeded Jürgen Klopp as Liverpool head coach in summer 2024 after winning the Eredivisie with Feyenoord?",
+      "secenekler": [
+        "Erik ten Hag",
+        "Arne Slot",
+        "Ronald Koeman",
+        "Ruud van Nistelrooy"
+      ],
+      "dogru": "Arne Slot",
+      "aciklama": "Arne Slot arrived at Anfield from Feyenoord following Jürgen Klopp's emotional nine-year spell."
+    },
+    {
+      "id": "en_174",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which famous Brazilian stadium in Rio de Janeiro hosted the 2014 FIFA World Cup final between Germany and Argentina?",
+      "secenekler": [
+        "Mineirão",
+        "Maracanã",
+        "Arena Corinthians",
+        "Morumbi"
+      ],
+      "dogru": "Maracanã",
+      "aciklama": "Officially named Estádio Jornalista Mário Filho, the Maracanã is the cathedral of Brazilian football."
+    },
+    {
+      "id": "en_175",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 2,
+      "soru": "Which club's modern stadium in North London, opened in 2019, features a retractable pitch that slides away to host NFL games?",
+      "secenekler": [
+        "Arsenal",
+        "Tottenham Hotspur",
+        "West Ham United",
+        "Chelsea"
+      ],
+      "dogru": "Tottenham Hotspur",
+      "aciklama": "The Tottenham Hotspur Stadium boasts a dividing retractable grass pitch over an artificial NFL turf surface."
+    },
+    {
+      "id": "en_176",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 3,
+      "soru": "Which 2022 World Cup stadium in Qatar was constructed from 974 recycled shipping containers and designed to be completely dismantled after the tournament?",
+      "secenekler": [
+        "Al Janoub Stadium",
+        "Stadium 974",
+        "Education City Stadium",
+        "Al Thumama Stadium"
+      ],
+      "dogru": "Stadium 974",
+      "aciklama": "Named after both the container count and Qatar's international dialing code (+974), it was the first demountable World Cup venue."
+    },
+    {
+      "id": "en_177",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 3,
+      "soru": "Which manager guided Spain to Euro 2024 glory after previously winning European titles with Spain's Under-19 and Under-21 sides?",
+      "secenekler": [
+        "Luis Enrique",
+        "Luis de la Fuente",
+        "Vicente del Bosque",
+        "Julen Lopetegui"
+      ],
+      "dogru": "Luis de la Fuente",
+      "aciklama": "Luis de la Fuente won the 2023 UEFA Nations League and Euro 2024 with a perfect seven-win run in Germany."
+    },
+    {
+      "id": "en_178",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 3,
+      "soru": "Following Diego Maradona's passing in November 2020, Napoli renamed their historic Stadio San Paolo to what?",
+      "secenekler": [
+        "Stadio Partenopeo",
+        "Stadio Diego Armando Maradona",
+        "Stadio San Gennaro",
+        "Arena Napoli"
+      ],
+      "dogru": "Stadio Diego Armando Maradona",
+      "aciklama": "Naples officially honored the Argentine icon who delivered the club's first two Serie A titles."
+    },
+    {
+      "id": "en_179",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 3,
+      "soru": "Which club's stadium is known as 'Estadio Metropolitano' after they moved out of the historic Vicente Calderón in 2017?",
+      "secenekler": [
+        "Real Madrid",
+        "Atletico Madrid",
+        "Valencia",
+        "Sevilla"
+      ],
+      "dogru": "Atletico Madrid",
+      "aciklama": "Atletico Madrid's Metropolitano Stadium also hosted the 2019 UEFA Champions League final between Liverpool and Tottenham."
+    },
+    {
+      "id": "en_180",
+      "tip": "coktan_secmeli",
+      "kategori": "Managers & Stadiums",
+      "zorluk": 4,
+      "soru": "Which manager led Bayern Munich to a 2020 Sextuple (winning all six available trophies) after taking over mid-season in November 2019?",
+      "secenekler": [
+        "Jupp Heynckes",
+        "Hansi Flick",
+        "Julian Nagelsmann",
+        "Niko Kovač"
+      ],
+      "dogru": "Hansi Flick",
+      "aciklama": "Hansi Flick matched Pep Guardiola's 2009 Barcelona feat by sweeping every trophy across the 2019-20 and 2020-21 campaign cycle."
+    },
+    {
+      "id": "en_181",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "What is the standard abbreviation for 'Expected Goals', the modern analytics metric measuring shot quality from 0 to 1?",
+      "secenekler": [
+        "xA",
+        "xG",
+        "PPDA",
+        "VAR"
+      ],
+      "dogru": "xG",
+      "aciklama": "Expected Goals (xG) evaluates how likely a shot is to become a goal based on distance, angle, and assist type."
+    },
+    {
+      "id": "en_182",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "Which FIFA World Cup was the first to officially use VAR (Video Assistant Referee)?",
+      "secenekler": [
+        "2014 Brazil",
+        "2018 Russia",
+        "2022 Qatar",
+        "2010 South Africa"
+      ],
+      "dogru": "2018 Russia",
+      "aciklama": "VAR debuted at the World Cup in Russia in 2018 to review goals, penalties, direct red cards, and mistaken identity."
+    },
+    {
+      "id": "en_183",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "Starting in the 2024-25 season, UEFA replaced the 32-team Champions League group stage with a single League Phase featuring how many clubs?",
+      "secenekler": [
+        "24 teams",
+        "36 teams",
+        "40 teams",
+        "48 teams"
+      ],
+      "dogru": "36 teams",
+      "aciklama": "In the expanded 36-team Swiss-model League Phase, every club plays eight matches against eight different opponents."
+    },
+    {
+      "id": "en_184",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "What is it called when a player scores a goal directly from a corner kick without anyone else touching the ball?",
+      "secenekler": [
+        "A Panenka",
+        "An Olimpico (Olympic goal)",
+        "A Rabona",
+        "A Trivela"
+      ],
+      "dogru": "An Olimpico (Olympic goal)",
+      "aciklama": "Direct corner-kick goals are known globally as 'Olimpico' goals."
+    },
+    {
+      "id": "en_185",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "According to the Laws of the Game, a player CAN be flagged offside when receiving the ball directly from which restart?",
+      "secenekler": [
+        "A throw-in",
+        "A corner kick",
+        "An indirect free kick",
+        "A goal kick"
+      ],
+      "dogru": "An indirect free kick",
+      "aciklama": "There is no offside offense directly from a goal kick, throw-in, or corner kick, whereas offside applies to free kicks."
+    },
+    {
+      "id": "en_186",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 1,
+      "soru": "What term describes a hat-trick consisting of one left-footed goal, one right-footed goal, and one headed goal in the same match?",
+      "secenekler": [
+        "A super hat-trick",
+        "A perfect hat-trick",
+        "A classic hat-trick",
+        "A poker"
+      ],
+      "dogru": "A perfect hat-trick",
+      "aciklama": "Scoring with the left foot, right foot, and head in a single game is celebrated worldwide as a perfect hat-trick."
+    },
+    {
+      "id": "en_187",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "What German tactical term, popularized by Jürgen Klopp, refers to immediately counter-pressing to win the ball back seconds after losing possession?",
+      "secenekler": [
+        "Catenaccio",
+        "Gegenpressing",
+        "Tiki-taka",
+        "Libero"
+      ],
+      "dogru": "Gegenpressing",
+      "aciklama": "Literally meaning 'counter-pressing', gegenpressing turns turnovers high up the pitch into instant scoring chances."
+    },
+    {
+      "id": "en_188",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "In which year did UEFA abolish the away goals rule across all European club knockout competitions?",
+      "secenekler": [
+        "2018",
+        "2021",
+        "2023",
+        "2016"
+      ],
+      "dogru": "2021",
+      "aciklama": "UEFA scrapped the away goals tiebreaker ahead of the 2021-22 season, sending level ties straight to extra time."
+    },
+    {
+      "id": "en_189",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "Which tactical role describes a nominal center-forward who drops deep into midfield to pull defenders out of position and create space for wingers?",
+      "secenekler": [
+        "Target Man",
+        "False 9",
+        "Wing-Back",
+        "Sweeper"
+      ],
+      "dogru": "False 9",
+      "aciklama": "Pep Guardiola's use of Lionel Messi and Jürgen Klopp's deployment of Roberto Firmino popularized the modern False 9."
+    },
+    {
+      "id": "en_190",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "Which FIFA World Cup was the first to introduce Goal-Line Technology?",
+      "secenekler": [
+        "2010 South Africa",
+        "2014 Brazil",
+        "2018 Russia",
+        "2022 Qatar"
+      ],
+      "dogru": "2014 Brazil",
+      "aciklama": "Goal-Line Technology debuted at the 2014 World Cup in Brazil, alerting the referee's watch within one second of a goal."
+    },
+    {
+      "id": "en_191",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "Which FIFA World Cup was the first to use Semi-Automated Offside Technology with limb-tracking cameras and a ball sensor?",
+      "secenekler": [
+        "2014 Brazil",
+        "2018 Russia",
+        "2022 Qatar",
+        "2010 South Africa"
+      ],
+      "dogru": "2022 Qatar",
+      "aciklama": "The 2022 Qatar World Cup introduced 3D offside animations powered by 12 tracking cameras and an inertial ball sensor."
+    },
+    {
+      "id": "en_192",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "What skill involves kicking the ball by wrapping the kicking leg behind the standing leg?",
+      "secenekler": [
+        "Trivela",
+        "Rabona",
+        "Elastico",
+        "Cruyff turn"
+      ],
+      "dogru": "Rabona",
+      "aciklama": "Erik Lamela famously won the 2021 FIFA Puskás Award with a sensational Rabona goal in the North London derby."
+    },
+    {
+      "id": "en_193",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "What Portuguese term describes striking or crossing the ball with the outside of the foot to generate heavy swerve, made iconic by Ricardo Quaresma and Luka Modrić?",
+      "secenekler": [
+        "Rabona",
+        "Trivela",
+        "Panenka",
+        "Sombrero"
+      ],
+      "dogru": "Trivela",
+      "aciklama": "A well-executed trivela bends away from defenders and goalkeepers with unexpected outside-boot spin."
+    },
+    {
+      "id": "en_194",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "Following the permanent IFAB rule change introduced after 2020, how many substitutions is each team allowed during normal 90-minute match time?",
+      "secenekler": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "dogru": "5",
+      "aciklama": "Teams may make up to five substitutions across a maximum of three stoppage opportunities during regular play (plus halftime)."
+    },
+    {
+      "id": "en_195",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "What Italian tactical term refers to a deep-lying playmaker stationed in front of the defense who dictates tempo with passing, such as Andrea Pirlo or Rodri?",
+      "secenekler": [
+        "Trequartista",
+        "Regista",
+        "Mezzala",
+        "Fantasista"
+      ],
+      "dogru": "Regista",
+      "aciklama": "Translating to 'director', a regista orchestrates buildup play from the base of midfield."
+    },
+    {
+      "id": "en_196",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 2,
+      "soru": "Who won the very first FIFA Puskás Award for Goal of the Year in 2009 with a 40-yard thunderbolt for Manchester United against Porto?",
+      "secenekler": [
+        "Lionel Messi",
+        "Cristiano Ronaldo",
+        "Andrés Iniesta",
+        "Fernando Torres"
+      ],
+      "dogru": "Cristiano Ronaldo",
+      "aciklama": "Cristiano Ronaldo's long-range Champions League strike at Estádio do Dragão claimed the inaugural Puskás trophy."
+    },
+    {
+      "id": "en_197",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 3,
+      "soru": "Which Spanish goalkeeper became the most expensive goalkeeper in football history when Chelsea paid €80 million to Athletic Club in 2018?",
+      "secenekler": [
+        "Alisson Becker",
+        "Kepa Arrizabalaga",
+        "Thibaut Courtois",
+        "David Raya"
+      ],
+      "dogru": "Kepa Arrizabalaga",
+      "aciklama": "Kepa Arrizabalaga's €80 million release clause surpassed Liverpool's signing of Alisson Becker just weeks earlier."
+    },
+    {
+      "id": "en_198",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 3,
+      "soru": "In modern football tactics, what is an 'Inverted Full-Back' instructed to do when their team has possession?",
+      "secenekler": [
+        "Stay strictly on the touchline",
+        "Tuck inside into central midfield",
+        "Play as a second goalkeeper",
+        "Mark the opposing center-forward man-to-man"
+      ],
+      "dogru": "Tuck inside into central midfield",
+      "aciklama": "Popularized by Pep Guardiola with players like Philipp Lahm, João Cancelo, and Oleksandr Zinchenko, inverted full-backs create midfield overloads."
+    },
+    {
+      "id": "en_199",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 3,
+      "soru": "How many official senior goals did Lionel Messi score in the calendar year 2012 to set an all-time Guinness World Record?",
+      "secenekler": [
+        "79 goals",
+        "91 goals",
+        "85 goals",
+        "100 goals"
+      ],
+      "dogru": "91 goals",
+      "aciklama": "Lionel Messi netted 79 goals for Barcelona and 12 for Argentina across 69 matches in 2012."
+    },
+    {
+      "id": "en_200",
+      "tip": "coktan_secmeli",
+      "kategori": "Rules, Tactics & Records",
+      "zorluk": 4,
+      "soru": "Which Brazilian goalkeeper retired in 2015 as the highest-scoring goalkeeper in football history with 131 official career goals?",
+      "secenekler": [
+        "José Luis Chilavert",
+        "Rogério Ceni",
+        "Alisson Becker",
+        "Ederson"
+      ],
+      "dogru": "Rogério Ceni",
+      "aciklama": "São Paulo legend Rogério Ceni scored 61 free kicks and 70 penalties over his remarkable career."
+    },
+    {
+      "id": "en_201",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I graduated from Barcelona's La Masia academy and won a record eight Ballon d'Or trophies.",
+        "After leaving Barcelona in 2021, I played for Paris Saint-Germain before joining Inter Miami.",
+        "I captained Argentina to glory at the 2022 FIFA World Cup in Qatar."
+      ],
+      "secenekler": [
+        "Ángel Di María",
+        "Lionel Messi",
+        "Sergio Agüero",
+        "Lautaro Martínez"
+      ],
+      "dogru": "Lionel Messi",
+      "aciklama": "Lionel Messi is the most decorated player in football history with 8 Ballon d'Or awards and a World Cup crown."
+    },
+    {
+      "id": "en_202",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "Born on the island of Madeira, I won league titles in England, Spain, and Italy.",
+        "I am the all-time leading scorer in UEFA Champions League history with 140 goals.",
+        "I have won five Ballon d'Or awards and lifted Euro 2016 with Portugal."
+      ],
+      "secenekler": [
+        "Bruno Fernandes",
+        "Cristiano Ronaldo",
+        "Bernardo Silva",
+        "Rafael Leão"
+      ],
+      "dogru": "Cristiano Ronaldo",
+      "aciklama": "Cristiano Ronaldo holds the all-time records for men's international goals and Champions League goals."
+    },
+    {
+      "id": "en_203",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I scored in the 2018 World Cup final as a 19-year-old to help France lift the trophy.",
+        "After becoming Paris Saint-Germain's all-time top scorer, I joined Real Madrid in summer 2024.",
+        "I scored a hat-trick in the 2022 World Cup final against Argentina."
+      ],
+      "secenekler": [
+        "Ousmane Dembélé",
+        "Kylian Mbappé",
+        "Antoine Griezmann",
+        "Karim Benzema"
+      ],
+      "dogru": "Kylian Mbappé",
+      "aciklama": "Kylian Mbappé won the 2022 World Cup Golden Boot and claimed six straight Ligue 1 top-scorer crowns."
+    },
+    {
+      "id": "en_204",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "After starring at Red Bull Salzburg and Borussia Dortmund, I joined Manchester City in 2022.",
+        "I shattered the single-season Premier League record with 36 goals during a Treble-winning debut campaign.",
+        "I was born in Leeds, England, but represent Norway at international level."
+      ],
+      "secenekler": [
+        "Martin Ødegaard",
+        "Erling Haaland",
+        "Alexander Sørloth",
+        "Viktor Gyökeres"
+      ],
+      "dogru": "Erling Haaland",
+      "aciklama": "Erling Haaland won back-to-back Premier League Golden Boots in his first two seasons in England."
+    },
+    {
+      "id": "en_205",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I rose through Birmingham City's academy and starred at Borussia Dortmund before joining Real Madrid in 2023.",
+        "Wearing the iconic number 5 shirt, I won LaLiga Player of the Season and the Champions League in my debut Madrid year.",
+        "I am famous for my arms-outstretched goal celebration and a 95th-minute bicycle kick for England at Euro 2024."
+      ],
+      "secenekler": [
+        "Phil Foden",
+        "Jude Bellingham",
+        "Bukayo Saka",
+        "Declan Rice"
+      ],
+      "dogru": "Jude Bellingham",
+      "aciklama": "Jude Bellingham became an instant superstar at the Santiago Bernabéu at just 20 years old."
+    },
+    {
+      "id": "en_206",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I arrived at Real Madrid from Flamengo as an 18-year-old and inherited the famous number 7 shirt.",
+        "I scored in both the 2022 (Liverpool) and 2024 (Borussia Dortmund) UEFA Champions League finals.",
+        "I was named UEFA Champions League Player of the Season for 2023-24."
+      ],
+      "secenekler": [
+        "Rodrygo",
+        "Vinícius Júnior",
+        "Raphinha",
+        "Neymar"
+      ],
+      "dogru": "Vinícius Júnior",
+      "aciklama": "Vinícius Júnior's blistering pace and big-match goals have powered Real Madrid's recent European dominance."
+    },
+    {
+      "id": "en_207",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "Born in 2007, I came through Barcelona's La Masia and made my senior debut at age 15.",
+        "At Euro 2024, I curled a stunning goal past France at 16 years and 362 days to become the Euros' youngest-ever scorer.",
+        "I won the Euro 2024 trophy with Spain one day after my 17th birthday."
+      ],
+      "secenekler": [
+        "Pedri",
+        "Lamine Yamal",
+        "Gavi",
+        "Nico Williams"
+      ],
+      "dogru": "Lamine Yamal",
+      "aciklama": "Lamine Yamal won Euro 2024 Young Player of the Tournament and the 2024 Kopa Trophy."
+    },
+    {
+      "id": "en_208",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I scored the winning goal in the 2023 UEFA Champions League final against Inter Milan.",
+        "I was named Player of the Tournament as Spain won Euro 2024.",
+        "I won the 2024 Ballon d'Or, becoming Manchester City's first-ever recipient of the award."
+      ],
+      "secenekler": [
+        "Sergio Busquets",
+        "Rodri",
+        "Pedri",
+        "Dani Olmo"
+      ],
+      "dogru": "Rodri",
+      "aciklama": "Rodri anchored both Manchester City and Spain through a remarkable 74-match unbeaten run across club and country."
+    },
+    {
+      "id": "en_209",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "After spells at Basel, Chelsea, Fiorentina, and AS Roma, I signed for Liverpool in 2017.",
+        "I scored 32 league goals in my debut Liverpool season and have won three Premier League Golden Boots.",
+        "Anfield supporters sing my name as the 'Egyptian King'."
+      ],
+      "secenekler": [
+        "Sadio Mané",
+        "Mohamed Salah",
+        "Riyad Mahrez",
+        "Hakim Ziyech"
+      ],
+      "dogru": "Mohamed Salah",
+      "aciklama": "Mohamed Salah is Liverpool's all-time top scorer in the Premier League era."
+    },
+    {
+      "id": "en_210",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I joined Manchester City from VfL Wolfsburg in 2015 and wear the number 17 shirt.",
+        "I share the Premier League single-season record of 20 assists and won six Premier League titles.",
+        "I am the Belgian midfield playmaker renowned for pinpoint crosses and long-range strikes."
+      ],
+      "secenekler": [
+        "Eden Hazard",
+        "Kevin De Bruyne",
+        "Bernardo Silva",
+        "Bruno Fernandes"
+      ],
+      "dogru": "Kevin De Bruyne",
+      "aciklama": "Kevin De Bruyne won consecutive PFA Players' Player of the Year awards in 2020 and 2021."
+    },
+    {
+      "id": "en_211",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I joined Real Madrid from Tottenham Hotspur in 2012 and went on to wear the number 10 shirt.",
+        "In 2018, I broke Messi and Ronaldo's 10-year streak to win the Ballon d'Or.",
+        "I captained Croatia to the 2018 World Cup final and won six Champions League titles with Real Madrid."
+      ],
+      "secenekler": [
+        "Toni Kroos",
+        "Luka Modrić",
+        "Ivan Rakitić",
+        "Mateo Kovačić"
+      ],
+      "dogru": "Luka Modrić",
+      "aciklama": "Luka Modrić is widely celebrated as one of the greatest midfielders of the modern era."
+    },
+    {
+      "id": "en_212",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I burst onto the scene at Santos before forming the iconic 'MSN' front three at Barcelona.",
+        "In 2017, I became the most expensive footballer in history with a €222 million transfer to PSG.",
+        "I surpassed Pelé to become Brazil's all-time leading men's goalscorer."
+      ],
+      "secenekler": [
+        "Vinícius Júnior",
+        "Neymar",
+        "Philippe Coutinho",
+        "Gabriel Jesus"
+      ],
+      "dogru": "Neymar",
+      "aciklama": "Neymar won the 2015 Treble with Barcelona and captained Brazil to their first Olympic gold medal in 2016."
+    },
+    {
+      "id": "en_213",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I became Tottenham Hotspur's all-time record scorer and England's all-time leading goalscorer.",
+        "I won the 2018 FIFA World Cup Golden Boot with six goals in Russia.",
+        "In 2023, I moved to Bayern Munich and scored 36 goals in my first Bundesliga season."
+      ],
+      "secenekler": [
+        "Wayne Rooney",
+        "Harry Kane",
+        "Jamie Vardy",
+        "Marcus Rashford"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Harry Kane won three Premier League Golden Boots before claiming the 2023-24 European Golden Shoe in Germany."
+    },
+    {
+      "id": "en_214",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I starred for Borussia Dortmund and Bayern Munich before signing for Barcelona in 2022.",
+        "I broke the Bundesliga single-season record with 41 goals in 2020-21 and won FIFA The Best twice.",
+        "I am Poland's all-time leading goalscorer."
+      ],
+      "secenekler": [
+        "Arkadiusz Milik",
+        "Robert Lewandowski",
+        "Thomas Müller",
+        "Erling Haaland"
+      ],
+      "dogru": "Robert Lewandowski",
+      "aciklama": "Robert Lewandowski is the third-highest scorer in UEFA Champions League history."
+    },
+    {
+      "id": "en_215",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 1,
+      "ipuclari": [
+        "I joined Real Madrid from Olympique Lyonnais in 2009 and scored 354 goals across 14 seasons.",
+        "After leading Real Madrid to the 2022 Champions League title, I won the 2022 Ballon d'Or.",
+        "I left Madrid in 2023 to join Saudi club Al-Ittihad."
+      ],
+      "secenekler": [
+        "Olivier Giroud",
+        "Karim Benzema",
+        "Antoine Griezmann",
+        "Kylian Mbappé"
+      ],
+      "dogru": "Karim Benzema",
+      "aciklama": "Karim Benzema lifted five UEFA Champions League trophies and is Real Madrid's second all-time top scorer."
+    },
+    {
+      "id": "en_216",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won the UEFA Champions League with both Bayern Munich (2013) and Real Madrid (five times) for six total titles.",
+        "Renowned for completing over 94% of my passes, I won the 2014 World Cup with Germany.",
+        "I retired at the top in 2024 right after lifting the Champions League at Wembley and playing Euro 2024."
+      ],
+      "secenekler": [
+        "İlkay Gündoğan",
+        "Toni Kroos",
+        "Joshua Kimmich",
+        "Bastian Schweinsteiger"
+      ],
+      "dogru": "Toni Kroos",
+      "aciklama": "Toni Kroos retired as one of the most accurate and composed midfield passers football has ever seen."
+    },
+    {
+      "id": "en_217",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I joined Liverpool from Southampton in January 2018 for a then-world-record fee for a defender.",
+        "I was named 2019 UEFA Men's Player of the Year and finished runner-up in the 2019 Ballon d'Or.",
+        "I am the towering Dutch center-back who captains both Liverpool and the Netherlands."
+      ],
+      "secenekler": [
+        "Matthijs de Ligt",
+        "Virgil van Dijk",
+        "Rúben Dias",
+        "William Saliba"
+      ],
+      "dogru": "Virgil van Dijk",
+      "aciklama": "Virgil van Dijk spearheaded Liverpool's 2019 Champions League and 2020 Premier League triumphs."
+    },
+    {
+      "id": "en_218",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won the 2005 Ballon d'Or while lighting up Camp Nou in Barcelona's number 10 shirt.",
+        "In November 2005, Real Madrid fans at the Santiago Bernabéu gave me a standing ovation after my two-goal Clásico display.",
+        "I won the 2006 UEFA Champions League with Barcelona and am remembered for my trademark smile and elastico skill."
+      ],
+      "secenekler": [
+        "Kaká",
+        "Ronaldinho",
+        "Robinho",
+        "Neymar"
+      ],
+      "dogru": "Ronaldinho",
+      "aciklama": "Ronaldinho brought pure joy and artistry to world football during his iconic peak at Barcelona."
+    },
+    {
+      "id": "en_219",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won both the UEFA Champions League and the Ballon d'Or with AC Milan in 2007.",
+        "I was the final player to win the Ballon d'Or before Messi and Ronaldo's 10-year reign began.",
+        "I transferred from AC Milan to Real Madrid in the summer of 2009."
+      ],
+      "secenekler": [
+        "Ronaldinho",
+        "Kaká",
+        "Neymar",
+        "Casemiro"
+      ],
+      "dogru": "Kaká",
+      "aciklama": "Kaká finished as the top scorer of the 2006-07 Champions League with 10 goals for AC Milan."
+    },
+    {
+      "id": "en_220",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored a 30-yard bicycle kick for Sweden against England in 2012 to win the FIFA Puskás Award.",
+        "I won league titles in the Netherlands, Italy, Spain, and France across spells at Ajax, Inter, Barcelona, AC Milan, and PSG.",
+        "I am Sweden's all-time leading men's goalscorer."
+      ],
+      "secenekler": [
+        "Alexander Isak",
+        "Zlatan Ibrahimović",
+        "Dejan Kulusevski",
+        "Viktor Gyökeres"
+      ],
+      "dogru": "Zlatan Ibrahimović",
+      "aciklama": "Zlatan Ibrahimović scored over 500 career goals and helped AC Milan win the 2021-22 Scudetto at age 40."
+    },
+    {
+      "id": "en_221",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored the winning goal in the 2010 World Cup final against the Netherlands.",
+        "Alongside Xavi and Sergio Busquets, I formed Barcelona's legendary tiki-taka midfield and won four Champions Leagues.",
+        "After leaving Barcelona in 2018, I spent five years playing for Vissel Kobe in Japan."
+      ],
+      "secenekler": [
+        "Xavi Hernández",
+        "Andrés Iniesta",
+        "Cesc Fàbregas",
+        "David Silva"
+      ],
+      "dogru": "Andrés Iniesta",
+      "aciklama": "Andrés Iniesta was named Man of the Match in the 2010 World Cup, Euro 2012, and 2015 Champions League finals."
+    },
+    {
+      "id": "en_222",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I joined Real Madrid from Sevilla in 2005 and went on to score over 100 career goals as a center-back.",
+        "My 93rd-minute header in the 2014 Champions League final saved Real Madrid against Atletico Madrid.",
+        "I captained Real Madrid to three straight Champions League trophies and later played for PSG."
+      ],
+      "secenekler": [
+        "Gerard Piqué",
+        "Sergio Ramos",
+        "Pepe",
+        "Carles Puyol"
+      ],
+      "dogru": "Sergio Ramos",
+      "aciklama": "Sergio Ramos won the 2010 World Cup, two European Championships, and four Champions League titles."
+    },
+    {
+      "id": "en_223",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I revolutionized modern goalkeeping as a 'sweeper-keeper' after joining Bayern Munich from Schalke 04 in 2011.",
+        "I won the Golden Glove as Germany lifted the 2014 FIFA World Cup in Brazil.",
+        "I finished third in the 2014 Ballon d'Or and have won two UEFA Champions League titles with Bayern."
+      ],
+      "secenekler": [
+        "Marc-André ter Stegen",
+        "Manuel Neuer",
+        "Thibaut Courtois",
+        "Gianluigi Buffon"
+      ],
+      "dogru": "Manuel Neuer",
+      "aciklama": "Manuel Neuer redefined how goalkeepers participate in defensive coverage and buildup play."
+    },
+    {
+      "id": "en_224",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I am the all-time appearance record holder in Serie A history with 657 matches.",
+        "I won the 2006 World Cup with Italy and 10 Serie A titles with Juventus, yet never lifted the Champions League.",
+        "I briefly played for Paris Saint-Germain before finishing my career back at Parma at age 45."
+      ],
+      "secenekler": [
+        "Gianluigi Donnarumma",
+        "Gianluigi Buffon",
+        "Samir Handanović",
+        "Wojciech Szczęsny"
+      ],
+      "dogru": "Gianluigi Buffon",
+      "aciklama": "Gianluigi Buffon earned 176 caps for Italy and is widely regarded as one of history's greatest goalkeepers."
+    },
+    {
+      "id": "en_225",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I captained Spain to Euro 2008, the 2010 FIFA World Cup, and Euro 2012.",
+        "My outstretched toe-save against Arjen Robben in the 2010 World Cup final is legendary.",
+        "Real Madrid fans nicknamed me 'San Iker' before I moved to FC Porto in 2015."
+      ],
+      "secenekler": [
+        "Víctor Valdés",
+        "Iker Casillas",
+        "David de Gea",
+        "Pepe Reina"
+      ],
+      "dogru": "Iker Casillas",
+      "aciklama": "Iker Casillas won three UEFA Champions League titles and five LaLiga crowns with Real Madrid."
+    },
+    {
+      "id": "en_226",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I captained Liverpool's 3-0 comeback in the 2005 Champions League final in Istanbul, scoring the first goal.",
+        "Despite playing 17 seasons at Anfield and wearing the iconic number 8 shirt, I never won the Premier League.",
+        "After retiring, I managed Rangers to an unbeaten Scottish Premiership title in 2020-21."
+      ],
+      "secenekler": [
+        "Frank Lampard",
+        "Steven Gerrard",
+        "Paul Scholes",
+        "Jordan Henderson"
+      ],
+      "dogru": "Steven Gerrard",
+      "aciklama": "Steven Gerrard is the only player to score in an FA Cup, League Cup, UEFA Cup, and Champions League final."
+    },
+    {
+      "id": "en_227",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored 177 Premier League goals—more than any other midfielder in the competition's history.",
+        "I became Chelsea's all-time leading goalscorer with 211 goals and captained them in the 2012 Champions League final.",
+        "I later returned to Stamford Bridge as Chelsea's head coach."
+      ],
+      "secenekler": [
+        "Steven Gerrard",
+        "Frank Lampard",
+        "Paul Scholes",
+        "Yaya Touré"
+      ],
+      "dogru": "Frank Lampard",
+      "aciklama": "Frank Lampard won three Premier League titles, four FA Cups, and the Champions League with Chelsea."
+    },
+    {
+      "id": "en_228",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I became Manchester United's all-time top scorer with 253 goals and won five Premier League titles.",
+        "I scored a famous bicycle kick in the 2011 Manchester derby and lifted the 2008 Champions League.",
+        "I also captained England and was the nation's record scorer until Harry Kane surpassed me in 2023."
+      ],
+      "secenekler": [
+        "Harry Kane",
+        "Wayne Rooney",
+        "Michael Owen",
+        "Marcus Rashford"
+      ],
+      "dogru": "Wayne Rooney",
+      "aciklama": "Wayne Rooney won every major club trophy available during his 13 seasons at Old Trafford."
+    },
+    {
+      "id": "en_229",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored an 88th-minute header and the winning penalty as Chelsea beat Bayern Munich in the 2012 Champions League final.",
+        "I won four Premier League titles and two Golden Boots at Chelsea before later playing for Galatasaray.",
+        "I am the Ivory Coast's all-time leading goalscorer."
+      ],
+      "secenekler": [
+        "Samuel Eto'o",
+        "Didier Drogba",
+        "Yaya Touré",
+        "Wilfried Bony"
+      ],
+      "dogru": "Didier Drogba",
+      "aciklama": "Didier Drogba scored an extraordinary 9 goals in 10 major cup finals for Chelsea."
+    },
+    {
+      "id": "en_230",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I am the only player in history to win consecutive European Trebles with two different clubs—Barcelona (2009) and Inter Milan (2010).",
+        "I won the African Footballer of the Year award a record four times.",
+        "I scored in both the 2006 and 2009 UEFA Champions League finals for Barcelona."
+      ],
+      "secenekler": [
+        "Didier Drogba",
+        "Samuel Eto'o",
+        "Sadio Mané",
+        "Mohamed Salah"
+      ],
+      "dogru": "Samuel Eto'o",
+      "aciklama": "Samuel Eto'o later became president of the Cameroonian Football Federation after retiring."
+    },
+    {
+      "id": "en_231",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I spent my entire 25-season senior career at AS Roma until retiring in 2017.",
+        "I won the 2006 FIFA World Cup with Italy and claimed the 2006-07 European Golden Shoe.",
+        "Roma supporters revered me as 'Il Capitano' and 'The Eighth King of Rome'."
+      ],
+      "secenekler": [
+        "Daniele De Rossi",
+        "Francesco Totti",
+        "Alessandro Del Piero",
+        "Lorenzo Pellegrini"
+      ],
+      "dogru": "Francesco Totti",
+      "aciklama": "Francesco Totti scored 307 goals for AS Roma and turned down offers from Europe's richest clubs to stay loyal."
+    },
+    {
+      "id": "en_232",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I played for Inter, AC Milan, and Juventus, defining the deep-lying 'Regista' role with effortless passing.",
+        "I won the 2006 World Cup with Italy and two Champions League titles with AC Milan.",
+        "Known globally as 'Il Maestro', I later coached Juventus and Sampdoria."
+      ],
+      "secenekler": [
+        "Gennaro Gattuso",
+        "Andrea Pirlo",
+        "Claudio Marchisio",
+        "Marco Verratti"
+      ],
+      "dogru": "Andrea Pirlo",
+      "aciklama": "Andrea Pirlo's cool Panenka penalty against England at Euro 2012 remains an all-time classic moment."
+    },
+    {
+      "id": "en_233",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I broke the Premier League hat-trick record with 12 hat-tricks and became Manchester City's all-time top scorer with 260 goals.",
+        "My 93:20 stoppage-time goal against QPR in May 2012 won City's first Premier League title.",
+        "I joined Barcelona in 2021 before a heart condition forced my early retirement."
+      ],
+      "secenekler": [
+        "Carlos Tevez",
+        "Sergio Agüero",
+        "Gabriel Jesus",
+        "Julián Álvarez"
+      ],
+      "dogru": "Sergio Agüero",
+      "aciklama": "Manchester City unveiled a statue of Sergio Agüero celebrating his iconic 93:20 goal outside the Etihad Stadium."
+    },
+    {
+      "id": "en_234",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won consecutive Premier League titles with Leicester City (2016) and Chelsea (2017).",
+        "I lifted the 2018 World Cup with France and was named Man of the Match in the 2021 Champions League final.",
+        "My boundless stamina and humble personality made me one of the most beloved defensive midfielders in the world."
+      ],
+      "secenekler": [
+        "Paul Pogba",
+        "N'Golo Kanté",
+        "Aurélien Tchouaméni",
+        "Eduardo Camavinga"
+      ],
+      "dogru": "N'Golo Kanté",
+      "aciklama": "N'Golo Kanté returned to the France squad at Euro 2024 and won two Man of the Match awards."
+    },
+    {
+      "id": "en_235",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won two Premier League titles with Chelsea and was named PFA Players' Player of the Year in 2014-15.",
+        "I captained Belgium to third place at the 2018 FIFA World Cup, winning the Silver Ball.",
+        "In 2019, I completed a €100 million dream move to Real Madrid before retiring in 2023."
+      ],
+      "secenekler": [
+        "Kevin De Bruyne",
+        "Eden Hazard",
+        "Romelu Lukaku",
+        "Dries Mertens"
+      ],
+      "dogru": "Eden Hazard",
+      "aciklama": "At his Chelsea peak, Eden Hazard was widely considered the Premier League's most dazzling dribbler."
+    },
+    {
+      "id": "en_236",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I moved from Tottenham Hotspur to Real Madrid in 2013 for a then-world-record fee.",
+        "I won five UEFA Champions League titles with Real Madrid and scored an iconic bicycle kick in the 2018 final.",
+        "I captained Wales to the Euro 2016 semifinals and their first World Cup in 64 years in 2022."
+      ],
+      "secenekler": [
+        "Aaron Ramsey",
+        "Gareth Bale",
+        "Ryan Giggs",
+        "Brennan Johnson"
+      ],
+      "dogru": "Gareth Bale",
+      "aciklama": "Gareth Bale retired in January 2023 as Wales's all-time leading scorer and most-capped men's player."
+    },
+    {
+      "id": "en_237",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won the Premier League Golden Boot with Liverpool (2014) and LaLiga's Pichichi Trophy with Barcelona (2016).",
+        "I formed the devastating 'MSN' attack at Barcelona and later fired Atletico Madrid to the 2020-21 LaLiga title.",
+        "I am Uruguay's all-time leading goalscorer."
+      ],
+      "secenekler": [
+        "Edinson Cavani",
+        "Luis Suárez",
+        "Diego Forlán",
+        "Darwin Núñez"
+      ],
+      "dogru": "Luis Suárez",
+      "aciklama": "Luis Suárez won two European Golden Shoes during a career packed with stunning volleys and fierce competitiveness."
+    },
+    {
+      "id": "en_238",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I joined Tottenham Hotspur from Bayer Leverkusen in 2015 and became club captain in 2023.",
+        "I won the 2020 FIFA Puskás Award for a solo run from my own penalty area against Burnley.",
+        "I became the first Asian player to win the Premier League Golden Boot in 2021-22."
+      ],
+      "secenekler": [
+        "Kaoru Mitoma",
+        "Son Heung-min",
+        "Hwang Hee-chan",
+        "Takefusa Kubo"
+      ],
+      "dogru": "Son Heung-min",
+      "aciklama": "Son Heung-min is the highest-scoring Asian player in Premier League history with over 120 goals."
+    },
+    {
+      "id": "en_239",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored the winning goal in the 2021 Copa América final, the 2022 Finalissima, and also scored in the 2022 World Cup final.",
+        "I was named Man of the Match in the 2014 UEFA Champions League final for Real Madrid.",
+        "I also played for Manchester United, Paris Saint-Germain, Juventus, and Benfica."
+      ],
+      "secenekler": [
+        "Paulo Dybala",
+        "Ángel Di María",
+        "Julián Álvarez",
+        "Lautaro Martínez"
+      ],
+      "dogru": "Ángel Di María",
+      "aciklama": "Ángel Di María earned a reputation as Argentina's ultimate big-final clutch performer."
+    },
+    {
+      "id": "en_240",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won the 2010 World Cup Golden Boot with five goals at age 20 and lifted the trophy in 2014.",
+        "A one-club Bayern Munich icon, I coined my own tactical role—'Raumdeuter' (space interpreter).",
+        "I have won more Bundesliga titles than any other player in history."
+      ],
+      "secenekler": [
+        "Marco Reus",
+        "Thomas Müller",
+        "Joshua Kimmich",
+        "Miroslav Klose"
+      ],
+      "dogru": "Thomas Müller",
+      "aciklama": "Thomas Müller won 12 Bundesliga titles and two Champions Leagues with Bayern Munich."
+    },
+    {
+      "id": "en_241",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I became Atletico Madrid's all-time top goalscorer in 2024, surpassing Luis Aragonés.",
+        "I won the Euro 2016 Golden Boot and helped France lift the 2018 FIFA World Cup.",
+        "Between two spells at Atletico Madrid, I also played for Barcelona."
+      ],
+      "secenekler": [
+        "Olivier Giroud",
+        "Antoine Griezmann",
+        "Kylian Mbappé",
+        "Ousmane Dembélé"
+      ],
+      "dogru": "Antoine Griezmann",
+      "aciklama": "Antoine Griezmann finished third in the Ballon d'Or voting twice (2016 and 2018)."
+    },
+    {
+      "id": "en_242",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won the 2018 World Cup with France without scoring a single shot on target, yet later became France's all-time leading scorer.",
+        "I won the 2017 FIFA Puskás Award for my scorpion-kick goal for Arsenal against Crystal Palace.",
+        "I also lifted the Champions League with Chelsea and the Serie A title with AC Milan."
+      ],
+      "secenekler": [
+        "Karim Benzema",
+        "Olivier Giroud",
+        "Antoine Griezmann",
+        "Randal Kolo Muani"
+      ],
+      "dogru": "Olivier Giroud",
+      "aciklama": "Olivier Giroud retired from international duty after Euro 2024 with 57 goals for France."
+    },
+    {
+      "id": "en_243",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I scored the fastest hat-trick in Premier League history (2 minutes 56 seconds) for Southampton before starring at Liverpool.",
+        "I scored the winning penalty as Senegal lifted their first-ever Africa Cup of Nations in 2022.",
+        "I finished runner-up in the 2022 Ballon d'Or before spells at Bayern Munich and Al-Nassr."
+      ],
+      "secenekler": [
+        "Mohamed Salah",
+        "Sadio Mané",
+        "Riyad Mahrez",
+        "Victor Osimhen"
+      ],
+      "dogru": "Sadio Mané",
+      "aciklama": "Sadio Mané won two African Footballer of the Year awards and lifted both the Champions League and Premier League with Liverpool."
+    },
+    {
+      "id": "en_244",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I joined Leicester City from non-league Fleetwood Town in 2012 and led their 5000-to-1 Premier League title miracle.",
+        "I set a Premier League record by scoring in 11 consecutive matches in 2015.",
+        "I won the 2019-20 Premier League Golden Boot at age 33—the oldest winner in the competition's history."
+      ],
+      "secenekler": [
+        "Harry Kane",
+        "Jamie Vardy",
+        "Ollie Watkins",
+        "Callum Wilson"
+      ],
+      "dogru": "Jamie Vardy",
+      "aciklama": "Jamie Vardy's rise from eighth-tier non-league football to Premier League champion is one of sport's greatest stories."
+    },
+    {
+      "id": "en_245",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 2,
+      "ipuclari": [
+        "I won PFA Players' Player of the Year during Leicester City's 2015-16 title miracle.",
+        "After joining Manchester City in 2018, I won four more Premier League titles and the 2023 Treble.",
+        "I captained Algeria to the 2019 Africa Cup of Nations title with a dramatic semifinal free kick."
+      ],
+      "secenekler": [
+        "Mohamed Salah",
+        "Riyad Mahrez",
+        "Sadio Mané",
+        "Hakim Ziyech"
+      ],
+      "dogru": "Riyad Mahrez",
+      "aciklama": "Riyad Mahrez became the first African player to win the PFA Players' Player of the Year award."
+    },
+    {
+      "id": "en_246",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 3,
+      "ipuclari": [
+        "I scored the 89th-minute winning goal in the 2013 UEFA Champions League final for Bayern Munich.",
+        "Famous for cutting inside onto my lethal left foot, I won league titles in the Netherlands, England, Spain, and Germany.",
+        "I reached the 2010 World Cup final with the Netherlands and scored twice in the 5-1 win over Spain in 2014."
+      ],
+      "secenekler": [
+        "Robin van Persie",
+        "Arjen Robben",
+        "Wesley Sneijder",
+        "Memphis Depay"
+      ],
+      "dogru": "Arjen Robben",
+      "aciklama": "Arjen Robben and Franck Ribéry formed Bayern Munich's iconic 'Robbery' wing partnership for a decade."
+    },
+    {
+      "id": "en_247",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 3,
+      "ipuclari": [
+        "I won a historic Treble with Inter Milan in 2010 and reached the FIFA World Cup final with the Netherlands that same summer.",
+        "I wore the number 10 shirt for Ajax, Real Madrid, Inter Milan, and Galatasaray.",
+        "I scored the decisive snow-match goal for Galatasaray that knocked Juventus out of the 2013-14 Champions League."
+      ],
+      "secenekler": [
+        "Arjen Robben",
+        "Wesley Sneijder",
+        "Rafael van der Vaart",
+        "Frenkie de Jong"
+      ],
+      "dogru": "Wesley Sneijder",
+      "aciklama": "Wesley Sneijder won the 2010 World Cup Silver Ball and is the Netherlands' most-capped men's player (134 caps)."
+    },
+    {
+      "id": "en_248",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 3,
+      "ipuclari": [
+        "I won the 2014 World Cup with Germany and topped the assist charts in the Bundesliga, LaLiga, and Premier League.",
+        "I starred for Real Madrid and Arsenal, winning four FA Cups in North London.",
+        "Renowned for my vision and signature 'bounce finish', I finished my club career in Istanbul with Fenerbahçe and Başakşehir."
+      ],
+      "secenekler": [
+        "Toni Kroos",
+        "Mesut Özil",
+        "İlkay Gündoğan",
+        "Mario Götze"
+      ],
+      "dogru": "Mesut Özil",
+      "aciklama": "Mesut Özil recorded 19 assists in a single Premier League season for Arsenal in 2015-16."
+    },
+    {
+      "id": "en_249",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 3,
+      "ipuclari": [
+        "I scored 26 goals for Napoli in 2022-23 to become the first African player to win Serie A's Capocannoniere award.",
+        "Named 2023 African Footballer of the Year, I am instantly recognizable for wearing a protective face mask on the pitch.",
+        "In September 2024, I made a blockbuster loan move to Turkish champions Galatasaray."
+      ],
+      "secenekler": [
+        "Ademola Lookman",
+        "Victor Osimhen",
+        "Samuel Eto'o",
+        "Sadio Mané"
+      ],
+      "dogru": "Victor Osimhen",
+      "aciklama": "Victor Osimhen's aerial power and relentless pressing made him one of Europe's most sought-after strikers."
+    },
+    {
+      "id": "en_250",
+      "tip": "ben_kimim",
+      "kategori": "Football Icons",
+      "zorluk": 3,
+      "ipuclari": [
+        "I rose through Arsenal's Hale End academy and wear the famous number 7 shirt on the right wing.",
+        "I was named England Men's Player of the Year in both 2022 and 2023.",
+        "At Euro 2024, I scored a curling equalizer against Switzerland and converted my shootout penalty in the quarterfinals."
+      ],
+      "secenekler": [
+        "Cole Palmer",
+        "Bukayo Saka",
+        "Phil Foden",
+        "Jude Bellingham"
+      ],
+      "dogru": "Bukayo Saka",
+      "aciklama": "Bukayo Saka won PFA Young Player of the Year in 2023 and is the centerpiece of Arsenal's attack."
+    }
+  ]
+}
