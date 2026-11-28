@@ -1,5 +1,5 @@
 {
-  "versiyon": "1.0.0",
+  "versiyon": "2.0.0",
   "guncelleme_tarihi": "2026-11-28",
   "toplam_soru": 250,
   "kategoriler": [
@@ -12,51 +12,6 @@
     "Teknik Direktörler & Stadyumlar"
   ],
   "sorular": [
-    {
-      "id": "tr_001",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 1,
-      "soru": "Süper Lig tarihinde bir sezonu hiç mağlubiyet almadan (namağlup) tamamlayan tek takım hangisidir?",
-      "secenekler": [
-        "Galatasaray",
-        "Beşiktaş",
-        "Fenerbahçe",
-        "Trabzonspor"
-      ],
-      "dogru": "Beşiktaş",
-      "aciklama": "Beşiktaş, 1991-92 sezonunda Gordon Milne yönetiminde 30 maçta 23 galibiyet ve 7 beraberlikle namağlup şampiyon oldu."
-    },
-    {
-      "id": "tr_002",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 1,
-      "soru": "1959 yılında düzenlenen ilk ulusal profesyonel lig (Milli Lig) sezonunun şampiyonu hangi kulüptür?",
-      "secenekler": [
-        "Galatasaray",
-        "Beşiktaş",
-        "Fenerbahçe",
-        "Vefa"
-      ],
-      "dogru": "Fenerbahçe",
-      "aciklama": "Fenerbahçe, 1959 finalinde Galatasaray'ı ilk maçta 1-0 yenilmesine rağmen rövanşta 4-0 mağlup ederek ilk şampiyon oldu."
-    },
-    {
-      "id": "tr_003",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 1,
-      "soru": "Süper Lig tarihinde İstanbul dışından şampiyonluk çıkaran ilk Anadolu kulübü hangisidir?",
-      "secenekler": [
-        "Bursaspor",
-        "Trabzonspor",
-        "Eskişehirspor",
-        "Sivasspor"
-      ],
-      "dogru": "Trabzonspor",
-      "aciklama": "Trabzonspor, 1975-76 sezonunda Ahmet Suat Özyazıcı yönetiminde şampiyon olarak İstanbul hegemonyasını kırdı."
-    },
     {
       "id": "tr_004",
       "tip": "coktan_secmeli",
@@ -73,21 +28,6 @@
       "aciklama": "Ertuğrul Sağlam yönetimindeki Bursaspor, 2009-10 sezonunu 75 puanla zirvede tamamlayarak tarihi bir şampiyonluk yaşadı."
     },
     {
-      "id": "tr_005",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 1,
-      "soru": "Süper Lig tarihinde tüm zamanların en fazla gol atan (249 gol) futbolcusu kimdir?",
-      "secenekler": [
-        "Tanju Çolak",
-        "Metin Oktay",
-        "Hakan Şükür",
-        "Burak Yılmaz"
-      ],
-      "dogru": "Hakan Şükür",
-      "aciklama": "Hakan Şükür, 249 golle Tanju Çolak'ın (240) önünde Süper Lig tarihinin en golcü oyuncusudur."
-    },
-    {
       "id": "tr_006",
       "tip": "coktan_secmeli",
       "kategori": "Süper Lig & Türk Futbolu",
@@ -100,7 +40,7 @@
         "Trabzonspor"
       ],
       "dogru": "Galatasaray",
-      "aciklama": "Galatasaray, 1962-63'teki ilk turnuvadan bu yana Türkiye Kupası'nda en fazla şampiyonluk kazanan kulüptür."
+      "aciklama": "Galatasaray, Türkiye Kupası tarihinde en fazla şampiyonluk kazanan kulüptür."
     },
     {
       "id": "tr_007",
@@ -116,81 +56,6 @@
       ],
       "dogru": "Kıtalararası Derbi",
       "aciklama": "İstanbul'un Avrupa ve Asya yakalarındaki iki ezeli rakibi karşı karşıya getirdiği için 'Kıtalararası Derbi' olarak anılır."
-    },
-    {
-      "id": "tr_008",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 1,
-      "soru": "Beşiktaş tarihinin unutulmaz hücum üçlüsü 'Metin-Ali-Feyyaz' hangi futbolculardan oluşur?",
-      "secenekler": [
-        "Metin Oktay - Ali Sami Yen - Feyyaz Uçar",
-        "Metin Tekin - Ali Gültiken - Feyyaz Uçar",
-        "Metin Yıldız - Ali Tandoğan - Feyyaz Uçar",
-        "Metin Diyadin - Ali Güneş - Feyyaz Uçar"
-      ],
-      "dogru": "Metin Tekin - Ali Gültiken - Feyyaz Uçar",
-      "aciklama": "Gordon Milne dönemine damga vuran bu üçlü, 1989-90'daki 10-0'lık Adana Demirspor maçında tüm golleri atmıştı."
-    },
-    {
-      "id": "tr_009",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "Süper Lig tarihinin en farklı galibiyeti olan 10-0'lık skoru Beşiktaş 1989-90 sezonunda hangi takıma karşı elde etti?",
-      "secenekler": [
-        "Adana Demirspor",
-        "Altay",
-        "Karşıyaka",
-        "Zeytinburnuspor"
-      ],
-      "dogru": "Adana Demirspor",
-      "aciklama": "15 Ekim 1989'daki maçta Ali Gültiken 4, Metin Tekin 3 ve Feyyaz Uçar 3 gol atarak 10-0'lık lig rekorunu kırdı."
-    },
-    {
-      "id": "tr_010",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "1987-88 sezonunda Süper Lig'de 39 gol atarak Avrupa Altın Ayakkabı ödülünü kazanan tek Türk futbolcu kimdir?",
-      "secenekler": [
-        "Metin Oktay",
-        "Hakan Şükür",
-        "Tanju Çolak",
-        "Aykut Kocaman"
-      ],
-      "dogru": "Tanju Çolak",
-      "aciklama": "Tanju Çolak, Galatasaray formasıyla attığı 39 golle hem tek sezon rekorunu kırdı hem de Avrupa Altın Ayakkabı'yı kazandı."
-    },
-    {
-      "id": "tr_011",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "Süper Lig tarihinde bir maçta 6 gol atarak tek maç gol rekorunu kıran futbolcu kimdir?",
-      "secenekler": [
-        "Hakan Şükür",
-        "Tanju Çolak",
-        "Alex de Souza",
-        "Mario Jardel"
-      ],
-      "dogru": "Tanju Çolak",
-      "aciklama": "Tanju Çolak, 1992-93 sezonunda Fenerbahçe'nin Karşıyaka'yı 7-1 yendiği karşılaşmada tam 6 gol kaydetti."
-    },
-    {
-      "id": "tr_012",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "1996-97'den 1999-00'a kadar üst üste 4 kez Süper Lig şampiyonu olan kulüp hangisidir?",
-      "secenekler": [
-        "Beşiktaş",
-        "Fenerbahçe",
-        "Galatasaray",
-        "Trabzonspor"
-      ],
-      "dogru": "Galatasaray",
-      "aciklama": "Fatih Terim yönetimindeki Galatasaray, üst üste 4 lig şampiyonluğu kazanıp seriyi 2000 UEFA Kupası ile taçlandırdı."
     },
     {
       "id": "tr_013",
@@ -220,7 +85,7 @@
         "Ersun Yanal"
       ],
       "dogru": "Abdullah Avcı",
-      "aciklama": "Abdullah Avcı, 1983-84 sezonunun ardından Trabzonspor'a 2021-22'de bitime 3 hafta kala şampiyonluğu kazandırdı."
+      "aciklama": "Abdullah Avcı, uzun şampiyonluk hasretinin ardından Trabzonspor'a 2021-22'de bitime 3 hafta kala şampiyonluğu kazandırdı."
     },
     {
       "id": "tr_015",
@@ -238,36 +103,6 @@
       "aciklama": "Brezilyalı efsane Zico, 100. yıl şampiyonluğunun ardından bir sonraki sezon Fenerbahçe'yi Şampiyonlar Ligi çeyrek finaline taşıdı."
     },
     {
-      "id": "tr_016",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "Beşiktaş'ın 100. kuruluş yılı olan 2002-03 sezonunda Süper Lig şampiyonu olmasını sağlayan teknik direktör kimdir?",
-      "secenekler": [
-        "Gordon Milne",
-        "Mircea Lucescu",
-        "Christoph Daum",
-        "Jean Tigana"
-      ],
-      "dogru": "Mircea Lucescu",
-      "aciklama": "Mircea Lucescu, 2001-02'de Galatasaray ile şampiyon olduktan hemen sonra 100. yılda Beşiktaş'ı da zirveye taşıdı."
-    },
-    {
-      "id": "tr_017",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "20 Ocak 1989'daki elim trafik kazasının ardından kırmızı-beyaz renklerine siyahı ekleyen kulüp hangisidir?",
-      "secenekler": [
-        "Samsunspor",
-        "Malatyaspor",
-        "Sakaryaspor",
-        "Kocaelispor"
-      ],
-      "dogru": "Samsunspor",
-      "aciklama": "Samsunspor, kazada hayatını kaybeden teknik direktör ve futbolcularının anısına kulüp renklerine siyahı kalıcı olarak ekledi."
-    },
-    {
       "id": "tr_018",
       "tip": "coktan_secmeli",
       "kategori": "Süper Lig & Türk Futbolu",
@@ -283,66 +118,6 @@
       "aciklama": "Fernando Muslera, 2011'den itibaren Galatasaray formasıyla sayısız lig ve kupa şampiyonluğu yaşayarak kulüp efsanesi oldu."
     },
     {
-      "id": "tr_019",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "10 Haziran 1959'da Fenerbahçe'ye attığı sert şutun kale ağlarını delmesiyle Türk futbol tarihine geçen efsane golcü kimdir?",
-      "secenekler": [
-        "Lefter Küçükandonyadis",
-        "Metin Oktay",
-        "Can Bartu",
-        "Turgay Şeren"
-      ],
-      "dogru": "Metin Oktay",
-      "aciklama": "'Taçsız Kral' Metin Oktay'ın bu ikonik golü, Türk futbol tarihinde 'ağları delen gol' olarak ölümsüzleşti."
-    },
-    {
-      "id": "tr_020",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "Süper Lig tarihinde üç büyük İstanbul kulübünün tamamında (GS, FB, BJK) şampiyonluk yaşayan teknik direktör kimdir?",
-      "secenekler": [
-        "Fatih Terim",
-        "Mustafa Denizli",
-        "Şenol Güneş",
-        "Christoph Daum"
-      ],
-      "dogru": "Mustafa Denizli",
-      "aciklama": "Mustafa Denizli; 1987-88'de Galatasaray, 2000-01'de Fenerbahçe ve 2008-09'da Beşiktaş ile lig şampiyonu oldu."
-    },
-    {
-      "id": "tr_021",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "1959 yılında başlayan Milli Lig (Süper Lig) tarihinin ilk resmi golünü hangi futbolcu atmıştır?",
-      "secenekler": [
-        "Metin Oktay",
-        "Lefter Küçükandonyadis",
-        "Özcan Altuğ",
-        "Can Bartu"
-      ],
-      "dogru": "Özcan Altuğ",
-      "aciklama": "İzmirsporlu Özcan Altuğ, 21 Şubat 1959'da Beykoz'a attığı golle Süper Lig tarihinin ilk golcüsü olarak kayıtlara geçti."
-    },
-    {
-      "id": "tr_022",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "1980-81 sezonunda 2. Lig'de mücadele ederken Türkiye Kupası'nı kazanan tek kulüp hangisidir?",
-      "secenekler": [
-        "Sakaryaspor",
-        "MKE Ankaragücü",
-        "Kocaelispor",
-        "Göztepe"
-      ],
-      "dogru": "MKE Ankaragücü",
-      "aciklama": "MKE Ankaragücü, 1981 finalinde Boluspor'u geçerek 2. Lig'deyken Türkiye Kupası'nı kaldıran tek kulüp oldu."
-    },
-    {
       "id": "tr_023",
       "tip": "coktan_secmeli",
       "kategori": "Süper Lig & Türk Futbolu",
@@ -356,36 +131,6 @@
       ],
       "dogru": "Akhisarspor",
       "aciklama": "Okan Buruk yönetimindeki Akhisarspor, Diyarbakır'daki finalde Fenerbahçe'yi mağlup ederek kupayı müzesine götürdü."
-    },
-    {
-      "id": "tr_024",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "Trabzonspor kalecisi olarak 1978-79 sezonunda 1112 dakika boyunca gol yemeyip Süper Lig rekorunu kıran isim kimdir?",
-      "secenekler": [
-        "Rüştü Reçber",
-        "Şenol Güneş",
-        "Turgay Şeren",
-        "Hayrettin Demirbaş"
-      ],
-      "dogru": "Şenol Güneş",
-      "aciklama": "Şenol Güneş, 1112 dakikalık gol yememe serisiyle Türkiye profesyonel liglerinin en uzun süre gol yemeyen kalecisidir."
-    },
-    {
-      "id": "tr_025",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "Fenerbahçe ile Galatasaray'ın 6 Kasım 2002'de Kadıköy'de oynadığı ve 6-0 biten derbide sarı-lacivertlilerin ilk golünü kim attı?",
-      "secenekler": [
-        "Serhat Akın",
-        "Tuncay Şanlı",
-        "Ariel Ortega",
-        "Ümit Özat"
-      ],
-      "dogru": "Tuncay Şanlı",
-      "aciklama": "Maçın 9. dakikasında Tuncay Şanlı perdeyi açtı; ardından Ortega, Serhat (2), Ceyhun ve Ümit Özat skoru belirledi."
     },
     {
       "id": "tr_026",
@@ -493,146 +238,11 @@
       "aciklama": "Okan Buruk yönetimindeki Galatasaray 102 puanla rekor kırarken, Fenerbahçe 99 puanla ikinci sırada yer aldı."
     },
     {
-      "id": "tr_033",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "1988-89 sezonunda 36 maçta 103 gol atarak tek sezon gol rekorunu kıran Fenerbahçe'nin teknik direktörü kimdi?",
-      "secenekler": [
-        "Todor Veselinovic",
-        "Jupp Derwall",
-        "Didi",
-        "Guus Hiddink"
-      ],
-      "dogru": "Todor Veselinovic",
-      "aciklama": "Todor Veselinovic yönetimindeki Fenerbahçe, 103 gol ve 93 puanla Türk futbolunun en gollü şampiyonluğunu kazandı."
-    },
-    {
-      "id": "tr_034",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "1983-84 sezonunda Galatasaray formasıyla 16 gol atarak Süper Lig tarihinin ilk yabancı gol kralı olan futbolcu kimdir?",
-      "secenekler": [
-        "Mirsad Kovacevic",
-        "Tarik Hodzic",
-        "Cevad Prekazi",
-        "Zoran Simovic"
-      ],
-      "dogru": "Tarik Hodzic",
-      "aciklama": "Bosnalı golcü Tarik Hodzic, 1983-84 sezonunda lig tarihinde gol krallığı yaşayan ilk yabancı futbolcu oldu."
-    },
-    {
-      "id": "tr_035",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "1995-96 sezonunda Trabzonspor formasıyla 25 gol atarak Süper Lig gol kralı olan Gürcü futbolcu kimdir?",
-      "secenekler": [
-        "Archil Arveladze",
-        "Shota Arveladze",
-        "Kakha Kaladze",
-        "Temuri Ketsbaia"
-      ],
-      "dogru": "Shota Arveladze",
-      "aciklama": "Shota Arveladze, Trabzonspor'daki performansıyla gol kralı olduktan sonra Ajax ve Rangers gibi devlere transfer oldu."
-    },
-    {
-      "id": "tr_036",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "Beşiktaş'ta 1984 ile 2000 yılları arasında kesintisiz 16 yıl başkanlık yapan 'Onursal Başkan' kimdir?",
-      "secenekler": [
-        "Hakkı Yeten",
-        "Süleyman Seba",
-        "Mehmet Üstünkaya",
-        "Şeref Bey"
-      ],
-      "dogru": "Süleyman Seba",
-      "aciklama": "Süleyman Seba döneminde Beşiktaş 5 lig şampiyonluğu ve 4 Türkiye Kupası kazanarak kulübün altın çağını yaşadı."
-    },
-    {
-      "id": "tr_037",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "Hem futbol hem de basketbol A Milli Takımı formalarını giyen, İtalya'da Fiorentina ve Lazio'da oynayan 'Sinyor' lakaplı efsane kimdir?",
-      "secenekler": [
-        "Lefter Küçükandonyadis",
-        "Can Bartu",
-        "Metin Oktay",
-        "Cemil Turan"
-      ],
-      "dogru": "Can Bartu",
-      "aciklama": "Can Bartu, Türk spor tarihinde hem futbol hem basketbol milli takımlarında forma giyen eşsiz bir efsanedir."
-    },
-    {
-      "id": "tr_038",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "Beşiktaş'a 1989-90, 1990-91 ve 1991-92 sezonlarında üst üste üç şampiyonluk kazandıran İngiliz teknik direktör kimdir?",
-      "secenekler": [
-        "Bobby Robson",
-        "Gordon Milne",
-        "John Toshack",
-        "Brian Birch"
-      ],
-      "dogru": "Gordon Milne",
-      "aciklama": "Gordon Milne, Beşiktaş'ta görev yaptığı 6,5 yılda üçü üst üste lig şampiyonluğu olmak üzere kulüp tarihine damga vurdu."
-    },
-    {
-      "id": "tr_039",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 3,
-      "soru": "1984 yılında Galatasaray'a gelerek Türk futbolunda antrenman ve çim saha devrimini başlatan Alman teknik direktör kimdir?",
-      "secenekler": [
-        "Karl-Heinz Feldkamp",
-        "Jupp Derwall",
-        "Sepp Piontek",
-        "Christoph Daum"
-      ],
-      "dogru": "Jupp Derwall",
-      "aciklama": "Jupp Derwall, Galatasaray'ın 14 yıllık şampiyonluk hasretini 1986-87'de bitirerek modern Türk futbolunun öncüsü oldu."
-    },
-    {
-      "id": "tr_040",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "Galatasaray'a 1971, 1972 ve 1973 yıllarında üst üste üç lig şampiyonluğu kazandıran İngiliz teknik direktör kimdir?",
-      "secenekler": [
-        "Gordon Milne",
-        "Brian Birch",
-        "Graeme Souness",
-        "Gündüz Kılıç"
-      ],
-      "dogru": "Brian Birch",
-      "aciklama": "Brian Birch, 1970'lerin başında üst üste üç şampiyonluk yaşayarak Süper Lig tarihine geçen ilk yabancı hocalardan oldu."
-    },
-    {
-      "id": "tr_041",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 2,
-      "soru": "Türkiye'de hem Beşiktaş (1994-95) hem de Fenerbahçe (2003-04, 2004-05) ile Süper Lig şampiyonluğu yaşayan Alman teknik adam kimdir?",
-      "secenekler": [
-        "Jupp Derwall",
-        "Christoph Daum",
-        "Bernd Schuster",
-        "Werner Lorant"
-      ],
-      "dogru": "Christoph Daum",
-      "aciklama": "Christoph Daum, Türkiye'de iki farklı büyük kulüple toplam 3 Süper Lig şampiyonluğu kazanma başarısı gösterdi."
-    },
-    {
       "id": "tr_042",
       "tip": "coktan_secmeli",
       "kategori": "Süper Lig & Türk Futbolu",
       "zorluk": 2,
-      "soru": "Dört büyüklerin tamamında (Beşiktaş, Fenerbahçe, Trabzonspor ve Galatasaray) forma giymiş olan milli golcü kimdir?",
+      "soru": "Dört büyüklerin tamamında (Beşiktaş, Fenerbahçe, Trabzonspor ve Galatasaray) forma giymiş olan milli santrfor kimdir?",
       "secenekler": [
         "Hakan Şükür",
         "Burak Yılmaz",
@@ -643,41 +253,11 @@
       "aciklama": "Burak Yılmaz, Sergen Yalçın'ın ardından dört büyük kulübün tamamının formasını terleten ikinci futbolcudur."
     },
     {
-      "id": "tr_043",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "Süper Lig'de 1969-70 sezonunda ligi ikinci bitirerek İstanbul dışından ilk kez şampiyonluk yarışına ortak olan Anadolu takımı hangisidir?",
-      "secenekler": [
-        "Trabzonspor",
-        "Eskişehirspor",
-        "Bursaspor",
-        "Göztepe"
-      ],
-      "dogru": "Eskişehirspor",
-      "aciklama": "Eskişehirspor, 1968-69, 1969-70 ve 1971-72 sezonlarında ligi ikinci tamamlayarak Anadolu futbolunun önünü açtı."
-    },
-    {
-      "id": "tr_044",
-      "tip": "coktan_secmeli",
-      "kategori": "Süper Lig & Türk Futbolu",
-      "zorluk": 4,
-      "soru": "1996 Türkiye Kupası finalinin ardından Kadıköy'de sahanın ortasına Galatasaray bayrağı dikmesiyle hafızalara kazınan teknik direktör kimdir?",
-      "secenekler": [
-        "Fatih Terim",
-        "Graeme Souness",
-        "Mircea Lucescu",
-        "Reinhard Saftig"
-      ],
-      "dogru": "Graeme Souness",
-      "aciklama": "İskoç teknik adam Graeme Souness'in bu hareketi, 'Ulubatlı Souness' başlıklarıyla dünya spor basınına yansıdı."
-    },
-    {
       "id": "tr_045",
       "tip": "coktan_secmeli",
       "kategori": "Süper Lig & Türk Futbolu",
       "zorluk": 3,
-      "soru": "2018-19 sezonunda Galatasaray formasıyla 30 gol atarak Süper Lig'de bir sezonda en çok gol atan yabancı futbolcu rekorunu kıran isim kimdir?",
+      "soru": "2018-19 sezonunda 30 gol atarak Süper Lig'de bir sezonda en çok gol atan yabancı futbolcu rekorunu kıran isim kimdir?",
       "secenekler": [
         "Bafetimbi Gomis",
         "Mbaye Diagne",
@@ -685,52 +265,7 @@
         "Enner Valencia"
       ],
       "dogru": "Mbaye Diagne",
-      "aciklama": "Sezonun ilk yarısında Kasımpaşa'da 20, ikinci yarısında Galatasaray'da 10 gol atan Diagne, Bafetimbi Gomis'in 29 gollük rekorunu geçti."
-    },
-    {
-      "id": "tr_046",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 1,
-      "soru": "Türkiye A Milli Futbol Takımı'nı 2002 FIFA Dünya Kupası'nda dünya üçüncülüğüne taşıyan teknik direktör kimdir?",
-      "secenekler": [
-        "Fatih Terim",
-        "Mustafa Denizli",
-        "Şenol Güneş",
-        "Ersun Yanal"
-      ],
-      "dogru": "Şenol Güneş",
-      "aciklama": "Şenol Güneş yönetimindeki Ay-Yıldızlılar, Japonya ve Güney Kore'de düzenlenen 2002 Dünya Kupası'nda tarihi üçüncülük kazandı."
-    },
-    {
-      "id": "tr_047",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 1,
-      "soru": "2002 Dünya Kupası'nda Türkiye'nin 3-2 kazandığı üçüncülük maçındaki rakibi hangi ülkeydi?",
-      "secenekler": [
-        "Japonya",
-        "Senegal",
-        "Güney Kore",
-        "Meksika"
-      ],
-      "dogru": "Güney Kore",
-      "aciklama": "Daegu'da oynanan maçta Hakan Şükür (1) ve İlhan Mansız'ın (2) golleriyle ev sahibi Güney Kore'yi 3-2 mağlup ettik."
-    },
-    {
-      "id": "tr_048",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 1,
-      "soru": "2002 Dünya Kupası çeyrek finalinde Senegal'e altın golü atarak Türkiye'yi yarı finale çıkaran futbolcu kimdir?",
-      "secenekler": [
-        "Hakan Şükür",
-        "İlhan Mansız",
-        "Hasan Şaş",
-        "Ümit Davala"
-      ],
-      "dogru": "İlhan Mansız",
-      "aciklama": "Ümit Davala'nın ortasına 94. dakikada mükemmel vuran İlhan Mansız, FIFA Dünya Kupası tarihinin son altın golünü kaydetti."
+      "aciklama": "Sezonun ilk yarısında Kasımpaşa'da 20, ikinci yarısında Galatasaray'da 10 gol atan Diagne, 30 golle yabancı rekorunu kırdı."
     },
     {
       "id": "tr_049",
@@ -775,37 +310,7 @@
         "Emre Belözoğlu"
       ],
       "dogru": "Rüştü Reçber",
-      "aciklama": "Efsane kaleci Rüştü Reçber, 1994-2012 arasında 120 A Milli maça çıkarak Hakan Şükür (112) ve Bülent Korkmaz'ı (102) geride bıraktı."
-    },
-    {
-      "id": "tr_052",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 2,
-      "soru": "2002 Dünya Kupası son 16 turunda ev sahibi Japonya'yı 1-0 mağlup ettiğimiz maçın tek golünü hangi futbolcu attı?",
-      "secenekler": [
-        "Hasan Şaş",
-        "Ümit Davala",
-        "Yıldıray Baştürk",
-        "Alpay Özalan"
-      ],
-      "dogru": "Ümit Davala",
-      "aciklama": "Ergün Penbe'nin kornerinde 12. dakikada kafa golünü atan Ümit Davala, Türkiye'yi çeyrek finale taşıdı."
-    },
-    {
-      "id": "tr_053",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 2,
-      "soru": "Türkiye A Milli Takımı tarihindeki ilk Avrupa Futbol Şampiyonası katılımını hangi yıl ve teknik direktörle gerçekleştirdi?",
-      "secenekler": [
-        "Euro 1992 - Sepp Piontek",
-        "Euro 1996 - Fatih Terim",
-        "Euro 2000 - Mustafa Denizli",
-        "Euro 1988 - Tınaz Tırpan"
-      ],
-      "dogru": "Euro 1996 - Fatih Terim",
-      "aciklama": "Fatih Terim yönetimindeki Türkiye, İngiltere'de düzenlenen Euro 1996 ile tarihinde ilk kez Avrupa Şampiyonası'na katıldı."
+      "aciklama": "Efsane kaleci Rüştü Reçber, 120 A Milli maça çıkarak Türkiye tarihinde bu alanda zirvede yer alır."
     },
     {
       "id": "tr_054",
@@ -868,81 +373,6 @@
       "aciklama": "Arda Güler, Cristiano Ronaldo'ya ait olan 'ilk Euro maçında gol atan en genç oyuncu' rekorunu Gürcistan karşısında kırdı."
     },
     {
-      "id": "tr_058",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 2,
-      "soru": "Türkiye A Milli Takımı tarihinde ilk kez hangi yıl FIFA Dünya Kupası finallerine katıldı?",
-      "secenekler": [
-        "1950",
-        "1954",
-        "1958",
-        "1962"
-      ],
-      "dogru": "1954",
-      "aciklama": "Türkiye, 1950'ye katılma hakkı kazansa da maddi imkansızlıklar nedeniyle gidemedi; ilk Dünya Kupası deneyimini 1954 İsviçre'de yaşadı."
-    },
-    {
-      "id": "tr_059",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 3,
-      "soru": "Türkiye, 1954 Dünya Kupası elemelerinde İspanya ile oynanan play-off maçları berabere bitince finallere hangi sıradışı yöntemle katıldı?",
-      "secenekler": [
-        "Penaltı atışlarıyla",
-        "Kura çekimiyle (bir çocuğun çektiği kağıtla)",
-        "Fair-play puanıyla",
-        "FIFA yönetim oylamasıyla"
-      ],
-      "dogru": "Kura çekimiyle (bir çocuğun çektiği kağıtla)",
-      "aciklama": "Roma'daki 2-2'lik üçüncü maçın ardından gözleri bağlı İtalyan çocuk Luigi Franco Gemma'nın çektiği kurada Türkiye çıktı."
-    },
-    {
-      "id": "tr_060",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 3,
-      "soru": "Türkiye'nin 2002 Dünya Kupası'nda FIFA tarafından 'Turnuvanın En İyi 11'ine seçilen üç oyuncusu hangileridir?",
-      "secenekler": [
-        "Rüştü Reçber, Alpay Özalan, Hasan Şaş",
-        "Rüştü Reçber, Hakan Şükür, İlhan Mansız",
-        "Bülent Korkmaz, Emre Belözoğlu, Hasan Şaş",
-        "Rüştü Reçber, Tugay Kerimoğlu, Yıldıray Baştürk"
-      ],
-      "dogru": "Rüştü Reçber, Alpay Özalan, Hasan Şaş",
-      "aciklama": "FIFA'nın 2002 Dünya Kupası All-Star kadrosuna Türkiye'den Rüştü Reçber, Alpay Özalan ve Hasan Şaş seçildi."
-    },
-    {
-      "id": "tr_061",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 3,
-      "soru": "Euro 2000'de ev sahibi Belçika'yı 2-0 mağlup edip çeyrek finale çıkan A Milli Takımımız, çeyrek finalde hangi ülkeye elendi?",
-      "secenekler": [
-        "Fransa",
-        "İtalya",
-        "Portekiz",
-        "Hollanda"
-      ],
-      "dogru": "Portekiz",
-      "aciklama": "Mustafa Denizli yönetimindeki Türkiye, Alpay Özalan'ın kırmızı kart gördüğü çeyrek finalde Nuno Gomes'in golleriyle Portekiz'e 2-0 yenildi."
-    },
-    {
-      "id": "tr_062",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 3,
-      "soru": "2003 FIFA Konfederasyonlar Kupası'nda Türkiye'yi üçüncülüğe taşıyan turnuvada hem Gol Kralı hem de Altın Top ödüllerinde öne çıkan, turnuvada 3 gol atan milli forvetimiz kimdi?",
-      "secenekler": [
-        "Okan Yılmaz",
-        "Tuncay Şanlı",
-        "Gökdeniz Karadeniz",
-        "Necati Ateş"
-      ],
-      "dogru": "Tuncay Şanlı",
-      "aciklama": "Tuncay Şanlı 3 gol ve 1 asistle 2003 Konfederasyonlar Kupası'nda Gümüş Top ve Gümüş Ayakkabı ödüllerini kazandı."
-    },
-    {
       "id": "tr_063",
       "tip": "coktan_secmeli",
       "kategori": "Milli Takım",
@@ -988,51 +418,6 @@
       "aciklama": "Hamit Altıntop, 3 Eylül 2010'da Kazakistan karşısında kornerden gelen topa ceza sahası dışından gelişine vurarak Puskás Ödülü'nü kazandı."
     },
     {
-      "id": "tr_066",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 4,
-      "soru": "Türkiye A Milli Futbol Takımı'nın 26 Ekim 1923'te oynadığı tarihindeki ilk resmi maç hangi ülkeye karşıydı?",
-      "secenekler": [
-        "Bulgaristan",
-        "Romanya",
-        "Yunanistan",
-        "Macaristan"
-      ],
-      "dogru": "Romanya",
-      "aciklama": "Taksim Stadyumu'nda Romanya ile oynanan ilk milli maç 2-2 berabere bitti ve iki golümüzü de Zeki Rıza Sporel attı."
-    },
-    {
-      "id": "tr_067",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 4,
-      "soru": "1956 yılında dönemin yenilmez kabul edilen Macaristan 'Altın Takımı'nı İstanbul'da 3-1 yendiğimiz tarihi maçta iki gol atan efsane kimdir?",
-      "secenekler": [
-        "Metin Oktay",
-        "Lefter Küçükandonyadis",
-        "Can Bartu",
-        "Suat Mamat"
-      ],
-      "dogru": "Lefter Küçükandonyadis",
-      "aciklama": "19 Şubat 1956'da Mithatpaşa Stadı'nda Puskás'lı Macaristan'ı Lefter (2) ve Metin Oktay'ın golleriyle 3-1 mağlup ettik."
-    },
-    {
-      "id": "tr_068",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 4,
-      "soru": "1954 Dünya Kupası'nda Türkiye'nin Güney Kore'yi 7-0 mağlup ettiği maçta hat-trick (3 gol) yapan milli futbolcumuz kimdir?",
-      "secenekler": [
-        "Lefter Küçükandonyadis",
-        "Burhan Sargun",
-        "Suat Mamat",
-        "Erol Keskin"
-      ],
-      "dogru": "Burhan Sargun",
-      "aciklama": "Burhan Sargun attığı 3 golle Dünya Kupası tarihinde hat-trick yapan tek Türk futbolcu olarak tarihe geçti."
-    },
-    {
       "id": "tr_069",
       "tip": "coktan_secmeli",
       "kategori": "Milli Takım",
@@ -1046,66 +431,6 @@
       ],
       "dogru": "Hollanda",
       "aciklama": "Berlin'de Samet Akaydin'in golüyle 1-0 öne geçen Türkiye, ikinci yarıda yediği iki golle Hollanda'ya 2-1 elendi."
-    },
-    {
-      "id": "tr_070",
-      "tip": "coktan_secmeli",
-      "kategori": "Milli Takım",
-      "zorluk": 3,
-      "soru": "2002 Dünya Kupası açılış maçımızda Brezilya karşısında Türkiye'yi 1-0 öne geçiren golü kim attı?",
-      "secenekler": [
-        "Hakan Şükür",
-        "Hasan Şaş",
-        "Yıldıray Baştürk",
-        "Tugay Kerimoğlu"
-      ],
-      "dogru": "Hasan Şaş",
-      "aciklama": "Yıldıray Baştürk'ün nefis pasında ilk yarının uzatmalarında ağları sarsan Hasan Şaş, Brezilya karşısında unutulmaz bir gol attı."
-    },
-    {
-      "id": "tr_071",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 1,
-      "soru": "Galatasaray, 17 Mayıs 2000'de Kopenhag'da oynanan UEFA Kupası finalinde hangi İngiliz kulübünü penaltılarla yendi?",
-      "secenekler": [
-        "Liverpool",
-        "Arsenal",
-        "Leeds United",
-        "Chelsea"
-      ],
-      "dogru": "Arsenal",
-      "aciklama": "Normal ve uzatma süresi 0-0 biten finalde Galatasaray, Arsenal'i penaltılarda 4-1 yenerek kupayı Türkiye'ye getirdi."
-    },
-    {
-      "id": "tr_072",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 1,
-      "soru": "Galatasaray'ın 2000 UEFA Kupası finalinde kupayı getiren son penaltıyı hangi Rumen futbolcu gole çevirdi?",
-      "secenekler": [
-        "Gheorghe Hagi",
-        "Gheorghe Popescu",
-        "Adrian Ilie",
-        "Iulian Filipescu"
-      ],
-      "dogru": "Gheorghe Popescu",
-      "aciklama": "Taffarel'in devleştiği gecede Popescu'nun dördüncü penaltıyı ağlara göndermesiyle Galatasaray namağlup UEFA Kupası şampiyonu oldu."
-    },
-    {
-      "id": "tr_073",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 1,
-      "soru": "Galatasaray, 2000 UEFA Süper Kupası finalinde Real Madrid'i 2-1 mağlup ederken iki golü de hangi Brezilyalı golcü attı?",
-      "secenekler": [
-        "Claudio Taffarel",
-        "Mario Jardel",
-        "Capone",
-        "Marcio"
-      ],
-      "dogru": "Mario Jardel",
-      "aciklama": "Monaco'daki finalde Mario Jardel biri penaltıdan diğeri 102. dakikada altın gol olmak üzere iki gol atarak kupayı getirdi."
     },
     {
       "id": "tr_074",
@@ -1171,7 +496,7 @@
       "id": "tr_078",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
-      "zorluk": 2,
+      "zorluk": 1,
       "soru": "Arda Güler, 2023 yazında Fenerbahçe'den hangi İspanyol devine transfer oldu?",
       "secenekler": [
         "Barcelona",
@@ -1181,21 +506,6 @@
       ],
       "dogru": "Real Madrid",
       "aciklama": "Arda Güler, Real Madrid ile 2023-24 sezonunda hem LaLiga hem de UEFA Şampiyonlar Ligi şampiyonluğu sevinci yaşadı."
-    },
-    {
-      "id": "tr_079",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 2,
-      "soru": "UEFA Şampiyonlar Ligi finalinde sahaya çıkan ilk Türk futbolcu kimdir?",
-      "secenekler": [
-        "Hamit Altıntop",
-        "Yıldıray Baştürk",
-        "Nuri Şahin",
-        "Arda Turan"
-      ],
-      "dogru": "Yıldıray Baştürk",
-      "aciklama": "Yıldıray Baştürk, 2002 Şampiyonlar Ligi finalinde Bayer Leverkusen formasıyla Real Madrid'e karşı ilk 11'de oynadı."
     },
     {
       "id": "tr_080",
@@ -1211,81 +521,6 @@
       ],
       "dogru": "Juventus",
       "aciklama": "11 Aralık 2013'te tamamlanan maçta Drogba'nın indirdiği topu 85. dakikada ağlara gönderen Sneijder, Juventus'u 1-0'la saf dışı bıraktı."
-    },
-    {
-      "id": "tr_081",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 2,
-      "soru": "Fenerbahçe'nin Aralık 2004'te Kadıköy'de Manchester United'ı 3-0 yendiği Şampiyonlar Ligi maçında hat-trick yapan futbolcu kimdir?",
-      "secenekler": [
-        "Pierre van Hooijdonk",
-        "Alex de Souza",
-        "Tuncay Şanlı",
-        "Mert Nobre"
-      ],
-      "dogru": "Tuncay Şanlı",
-      "aciklama": "Tuncay Şanlı, Manchester United ağlarına üç gol birden göndererek unutulmaz bir Avrupa gecesine imza attı."
-    },
-    {
-      "id": "tr_082",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "Galatasaray'ın 2000 UEFA Kupası finali öncesinde yarı finalde elediği İngiliz kulübü hangisidir?",
-      "secenekler": [
-        "Newcastle United",
-        "Leeds United",
-        "Aston Villa",
-        "Tottenham"
-      ],
-      "dogru": "Leeds United",
-      "aciklama": "İstanbul'da 2-0 kazanan Galatasaray, Elland Road'da 2-2 berabere kalarak adını Kopenhag'daki finale yazdırdı."
-    },
-    {
-      "id": "tr_083",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "Avrupa kupaları tarihinde yarı finale yükselen ilk Türk kulübü (1968-69 Fuar Şehirleri Kupası) hangisidir?",
-      "secenekler": [
-        "Galatasaray",
-        "Fenerbahçe",
-        "Göztepe",
-        "Beşiktaş"
-      ],
-      "dogru": "Göztepe",
-      "aciklama": "Efsane kadrosuyla Göztepe, 1968-69 sezonunda yarı finale çıkarak Türk futbol tarihindeki ilk Avrupa yarı finalini oynadı."
-    },
-    {
-      "id": "tr_084",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "Galatasaray, 1988-89 Şampiyon Kulüpler Kupası'nda ilk maçı 3-0 kaybetmesine rağmen rövanşta 5-0 yenerek mucizevi biçimde hangi İsviçre ekibini eledi?",
-      "secenekler": [
-        "Basel",
-        "Neuchatel Xamax",
-        "Grasshopper",
-        "Young Boys"
-      ],
-      "dogru": "Neuchatel Xamax",
-      "aciklama": "Mustafa Denizli yönetimindeki Galatasaray, Tanju Çolak'ın 3 ve Uğur Tütüneker'in 2 golüyle 5-0 kazanıp çeyrek finale çıktı."
-    },
-    {
-      "id": "tr_085",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "1996 yılında Manchester United'ın Old Trafford'daki 40 yıllık Avrupa kupaları yenilmezlik serisini 1-0'lık galibiyetle bitiren Türk takımı hangisidir?",
-      "secenekler": [
-        "Galatasaray",
-        "Fenerbahçe",
-        "Beşiktaş",
-        "Trabzonspor"
-      ],
-      "dogru": "Fenerbahçe",
-      "aciklama": "30 Ekim 1996'da Elvir Bolic'in golüyle 1-0 kazanan Fenerbahçe, Manchester United'a evinde 40 yıl sonra ilk Avrupa yenilgisini tattırdı."
     },
     {
       "id": "tr_086",
@@ -1348,25 +583,10 @@
       "aciklama": "Arda Turan, Atletico Madrid ile ayrıca 2012 UEFA Avrupa Ligi ve UEFA Süper Kupası zaferleri de kazandı."
     },
     {
-      "id": "tr_090",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "2002-03 sezonunda Real Sociedad formasıyla 23 gol atıp LaLiga gol krallığında Ronaldo ile birlikte ikinci sırayı paylaşan milli yıldızımız kimdir?",
-      "secenekler": [
-        "Oktay Derelioğlu",
-        "Nihat Kahveci",
-        "İlhan Mansız",
-        "Tayfun Korkut"
-      ],
-      "dogru": "Nihat Kahveci",
-      "aciklama": "Nihat Kahveci ve Darko Kovacevic ikilisi, o sezon Real Sociedad'ı son haftaya kadar şampiyonluk yarışında tuttu."
-    },
-    {
       "id": "tr_091",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
+      "zorluk": 2,
       "soru": "2023 Şampiyonlar Ligi finalinde Inter formasıyla sahaya çıkarak bu dev finalde oynayan Türk futbolcular arasına katılan yıldız orta saha kimdir?",
       "secenekler": [
         "Orkun Kökçü",
@@ -1376,36 +596,6 @@
       ],
       "dogru": "Hakan Çalhanoğlu",
       "aciklama": "Hakan Çalhanoğlu, İstanbul'daki 2023 finalinde Manchester City'ye karşı Inter'in ilk 11'inde forma giydi."
-    },
-    {
-      "id": "tr_092",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
-      "soru": "2003-04 UEFA Kupası'nda Blackburn Rovers, Sporting Lizbon ve Parma'yı eleyerek büyük ses getiren ve 4. turda şampiyon Valencia'ya elenen Ankara ekibi hangisidir?",
-      "secenekler": [
-        "MKE Ankaragücü",
-        "Gençlerbirliği",
-        "Ankaraspor",
-        "Keçiörengücü"
-      ],
-      "dogru": "Gençlerbirliği",
-      "aciklama": "Ersun Yanal yönetimindeki Gençlerbirliği, Avrupa'nın köklü ekiplerini eleyerek unutulmaz bir Avrupa macerası yaşadı."
-    },
-    {
-      "id": "tr_093",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
-      "soru": "1976-77 sezonunda dönemin Avrupa devlerinden Liverpool'u Trabzon'da 1-0 yenerek büyük sürpriz yapan Trabzonspor'un galibiyet golünü kim attı?",
-      "secenekler": [
-        "Ali Kemal Denizci",
-        "Cemil Usta",
-        "Hüseyin Tok",
-        "Necmi Perekli"
-      ],
-      "dogru": "Cemil Usta",
-      "aciklama": "'Dozer Cemil' lakaplı kaptan Cemil Usta'nın penaltı golüyle Trabzonspor, o sezon Şampiyon Kulüpler Kupası'nı kazanacak Liverpool'u devirdi."
     },
     {
       "id": "tr_094",
@@ -1438,51 +628,13 @@
       "aciklama": "14 Eylül 2011'deki tarihi maçta Ondrej Celustka'nın 76. dakikadaki golü Trabzonspor'a Milano'da zaferi getirdi."
     },
     {
-      "id": "tr_096",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "1972 yılında Sakarya'da doğdum, santrfor olarak oynadım.",
-        "2002 Dünya Kupası'nda Güney Kore'ye 11. saniyede turnuva tarihinin en hızlı golünü attım.",
-        "A Milli Takım formasıyla 51 gol atarak tüm zamanların gol rekorunu kırdım."
-      ],
-      "secenekler": [
-        "Hakan Şükür",
-        "Burak Yılmaz",
-        "Tanju Çolak",
-        "Nihat Kahveci"
-      ],
-      "dogru": "Hakan Şükür",
-      "aciklama": "Hakan Şükür, Süper Lig (249) ve A Milli Takım (51) tarihinin en çok gol atan oyuncusudur."
-    },
-    {
-      "id": "tr_097",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "Kariyerimde hem Real Madrid hem de Barcelona formalarını giydim.",
-        "Sol ayağım ve uzaktan şutlarımla 'Karpatların Maradonası' lakabını aldım.",
-        "Galatasaray'ın 2000 UEFA Kupası zaferinin saha içi lideri ve 10 numarasıydım."
-      ],
-      "secenekler": [
-        "Gheorghe Hagi",
-        "Gheorghe Popescu",
-        "Alex de Souza",
-        "Wesley Sneijder"
-      ],
-      "dogru": "Gheorghe Hagi",
-      "aciklama": "Rumen efsane Gheorghe Hagi, 1996-2001 yılları arasında Galatasaray ile 4 lig şampiyonluğu ve 2 Avrupa kupası kazandı."
-    },
-    {
       "id": "tr_098",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 1,
       "ipuclari": [
         "Brezilya'da Coritiba, Palmeiras ve Cruzeiro takımlarında yıldızlaştım.",
-        "2004-2012 arasında Fenerbahçe formasıyla iki kez Süper Lig gol kralı oldum.",
+        "2005-2012 yılları arasında Fenerbahçe kaptanı olarak iki kez Süper Lig gol kralı oldum.",
         "Kadıköy Yoğurtçu Parkı'na taraftarların girişimiyle heykelim dikildi."
       ],
       "secenekler": [
@@ -1495,202 +647,12 @@
       "aciklama": "Alex de Souza, Fenerbahçe tarihinde 136 Süper Lig golü ve sayısız asistle kulübün en ikonik yabancı oyuncusudur."
     },
     {
-      "id": "tr_099",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "Büyükada'da doğdum ve Türk futbolunda 'Ordinaryüs' lakabıyla anıldım.",
-        "Fenerbahçe taraftarı benim için 'Ver ..., yaz deftere' tezahüratını besteledi.",
-        "A Milli Takım'da 50 maç barajını aşarak Altın Şeref Madalyası alan ilk futbolcu oldum."
-      ],
-      "secenekler": [
-        "Can Bartu",
-        "Lefter Küçükandonyadis",
-        "Metin Oktay",
-        "Cemil Turan"
-      ],
-      "dogru": "Lefter Küçükandonyadis",
-      "aciklama": "Lefter Küçükandonyadis, Türk futbolunun yetiştirdiği en büyük ustalardan biri olarak tarihe geçti."
-    },
-    {
-      "id": "tr_100",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "Futbol hayatım boyunca 'Taçsız Kral' lakabıyla anıldım.",
-        "İtalya'da Palermo forması giydikten sonra yuvam Galatasaray'a döndüm.",
-        "Süper Lig'de 6 kez gol kralı oldum ve 1959'da Fenerbahçe ağlarını delen golü attım."
-      ],
-      "secenekler": [
-        "Tanju Çolak",
-        "Metin Oktay",
-        "Turgay Şeren",
-        "Lefter Küçükandonyadis"
-      ],
-      "dogru": "Metin Oktay",
-      "aciklama": "Metin Oktay, 6 gol krallığıyla Süper Lig tarihinde bu unvanı en çok kazanan futbolcudur."
-    },
-    {
-      "id": "tr_101",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "Kariyerimde Beşiktaş, Galatasaray, Fenerbahçe ve Trabzonspor'un tamamında oynadım.",
-        "Sol ayağımla attığım frikikler ve oyun zekamla '10 numara' pozisyonunun sembolü oldum.",
-        "2020-21 sezonunda teknik direktör olarak Beşiktaş'ı Süper Lig ve Türkiye Kupası şampiyonu yaptım."
-      ],
-      "secenekler": [
-        "Sergen Yalçın",
-        "Tümer Metin",
-        "Yusuf Şimşek",
-        "Okan Buruk"
-      ],
-      "dogru": "Sergen Yalçın",
-      "aciklama": "Sergen Yalçın hem futbolcu hem teknik direktör olarak Beşiktaş ile şampiyonluk sevinci yaşadı."
-    },
-    {
-      "id": "tr_102",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "1953'te Adana'da doğdum, uzun yıllar Galatasaray'da kaptanlık yaptım.",
-        "Teknik direktör olarak 2000 UEFA Kupası'nı ve 8 Süper Lig şampiyonluğunu kazandım.",
-        "Türk futbolunda 'İmparator' lakabıyla tanınırım."
-      ],
-      "secenekler": [
-        "Mustafa Denizli",
-        "Şenol Güneş",
-        "Fatih Terim",
-        "Okan Buruk"
-      ],
-      "dogru": "Fatih Terim",
-      "aciklama": "Fatih Terim, 8 Süper Lig şampiyonluğu ve 2000 UEFA Kupası ile Türk futbol tarihinin en çok kupa kazanan teknik direktörüdür."
-    },
-    {
-      "id": "tr_103",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Samsunspor, Galatasaray ve Fenerbahçe formalarıyla gol krallıkları yaşadım.",
-        "1987-88 sezonunda tek sezonda 39 gol atarak kırılmayan bir Süper Lig rekoru kırdım.",
-        "Avrupa Altın Ayakkabı ödülünü kazanan tek Türk futbolcuyum."
-      ],
-      "secenekler": [
-        "Tanju Çolak",
-        "Aykut Kocaman",
-        "Hakan Şükür",
-        "Feyyaz Uçar"
-      ],
-      "dogru": "Tanju Çolak",
-      "aciklama": "Tanju Çolak, Süper Lig tarihinde 5 kez gol krallığı yaşayan efsanevi golcüdür."
-    },
-    {
-      "id": "tr_104",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Profesyonel kariyerimin tamamını sadece Galatasaray formasıyla geçirdim.",
-        "2000 UEFA Kupası finalinde omzum çıkmasına rağmen bandajla oyuna devam ettim.",
-        "Sarı-kırmızılı camiada 'Büyük Kaptan' lakabıyla anılırım."
-      ],
-      "secenekler": [
-        "Cüneyt Tanman",
-        "Bülent Korkmaz",
-        "Suat Kaya",
-        "Tugay Kerimoğlu"
-      ],
-      "dogru": "Bülent Korkmaz",
-      "aciklama": "Bülent Korkmaz, 102 A Milli maçla 100'ler kulübüne giren ve Galatasaray'da 8 lig şampiyonluğu kazanan efsane stoperdir."
-    },
-    {
-      "id": "tr_105",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "1994'ten 2012'ye kadar A Milli Takım kalesini 120 maçta korudum.",
-        "2002 Dünya Kupası'nın ardından İspanyol devi Barcelona'ya transfer oldum.",
-        "Türkiye'de hem Fenerbahçe hem de Beşiktaş formalarıyla şampiyonluk yaşadım."
-      ],
-      "secenekler": [
-        "Volkan Demirel",
-        "Rüştü Reçber",
-        "Engin İpekoğlu",
-        "Ömer Çatkıç"
-      ],
-      "dogru": "Rüştü Reçber",
-      "aciklama": "Rüştü Reçber, 2002 Dünya Kupası ve Euro 2008'deki kurtarışlarıyla Türk futbol tarihinin en büyük kalecilerindendir."
-    },
-    {
-      "id": "tr_106",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "İngiltere Premier Lig'de uzun yıllar Blackburn Rovers forması giydim.",
-        "İskoçya'da Rangers ile lig şampiyonluğu yaşadım.",
-        "Galatasaray altyapısından yetişen, pas kalitesi ve uzaktan şutlarıyla efsaneleşen orta saha oyuncusuyum."
-      ],
-      "secenekler": [
-        "Emre Belözoğlu",
-        "Tugay Kerimoğlu",
-        "Okan Buruk",
-        "Alpay Özalan"
-      ],
-      "dogru": "Tugay Kerimoğlu",
-      "aciklama": "Tugay Kerimoğlu, Blackburn Rovers taraftarları tarafından kulüp efsanesi seçilen unutulmaz orta saha oyuncusudur."
-    },
-    {
-      "id": "tr_107",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Galatasaray ile 2000 UEFA Kupası'nı kazandıktan sonra Inter'e transfer oldum.",
-        "İngiltere'de Newcastle United, İspanya'da Atletico Madrid formaları giydim.",
-        "Türkiye'ye döndükten sonra uzun yıllar Fenerbahçe'nin kaptanlığını yaptım."
-      ],
-      "secenekler": [
-        "Emre Belözoğlu",
-        "Okan Buruk",
-        "Arda Turan",
-        "Mehmet Topal"
-      ],
-      "dogru": "Emre Belözoğlu",
-      "aciklama": "Emre Belözoğlu, 2004'te Pelé'nin seçtiği FIFA 100 listesine giren iki Türk futbolcudan biridir (diğeri Rüştü Reçber)."
-    },
-    {
-      "id": "tr_108",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "2001-02 sezonunda Beşiktaş formasıyla Süper Lig gol kralı oldum.",
-        "2002 Dünya Kupası'nda Roberto Carlos'a attığım gökkuşağı çalımıyla dünyaya damga vurdum.",
-        "Senegal'e attığım altın golle Türkiye'yi Dünya Kupası yarı finaline taşıdım."
-      ],
-      "secenekler": [
-        "Hasan Şaş",
-        "İlhan Mansız",
-        "Ahmet Dursun",
-        "Nihat Kahveci"
-      ],
-      "dogru": "İlhan Mansız",
-      "aciklama": "İlhan Mansız, 2002 Dünya Kupası'nda attığı 3 kritik golle Türk futbol tarihinin en sevilen figürlerinden biri oldu."
-    },
-    {
       "id": "tr_109",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "Galatasaray'dan 2011'de Atletico Madrid'e transfer oldum.",
+        "Galatasaray'dan 2011 yılında Atletico Madrid'e transfer oldum.",
         "Atletico Madrid ile UEFA Avrupa Ligi ve LaLiga şampiyonluğu yaşadıktan sonra Barcelona'ya geçtim.",
         "Euro 2008'de İsviçre ve Çek Cumhuriyeti maçlarında kritik goller attım."
       ],
@@ -1709,8 +671,8 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
+        "Ayak dışıyla yaptığım 'Trivela' vuruşları ve rabona ortalarımla tanınan Portekizli kanat oyuncusuyum.",
         "Portekiz Milli Takımı ile Euro 2016 şampiyonluğu yaşadım.",
-        "Ayak dışıyla yaptığım 'Trivela' vuruşları ve rabona ortalarımla tanınırım.",
         "Beşiktaş'ta iki farklı dönemde forma giyip taraftarın sevgilisi oldum."
       ],
       "secenekler": [
@@ -1728,8 +690,8 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "Ajax, Real Madrid ve Inter gibi Avrupa devlerinde 10 numara oynadım.",
-        "2010'da Inter ile üçleme (Treble) yapıp Hollanda ile Dünya Kupası finali oynadım.",
+        "2010'da Inter ile üçleme (Treble) yapıp aynı yaz Hollanda ile Dünya Kupası finali oynadım.",
+        "Ajax, Real Madrid ve Inter gibi Avrupa devlerinde 10 numara olarak görev yaptım.",
         "2013-2017 arasında Galatasaray formasıyla Juventus'a karlı maçta unutulmaz bir gol attım."
       ],
       "secenekler": [
@@ -1761,127 +723,13 @@
       "aciklama": "Atiba Hutchinson, profesyonelliği ve istikrarıyla Beşiktaş'ta 3 Süper Lig şampiyonluğu yaşadı."
     },
     {
-      "id": "tr_113",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "1994 ve 2002 yıllarında Brezilya ile iki kez Dünya Kupası'nda yer aldım, 1994'te şampiyon oldum.",
-        "Galatasaray'ın 2000 UEFA Kupası finalinde Thierry Henry'nin kafa vuruşunu mucizevi biçimde çıkardım.",
-        "Sarı-kırmızılılarda yıllarca kaleci antrenörlüğü de yaptım."
-      ],
-      "secenekler": [
-        "Claudio Taffarel",
-        "Faryd Mondragon",
-        "Fernando Muslera",
-        "Zoran Simovic"
-      ],
-      "dogru": "Claudio Taffarel",
-      "aciklama": "Brezilyalı efsane Taffarel, 2000 UEFA Kupası finalinin maçın adamı seçilmişti."
-    },
-    {
-      "id": "tr_114",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Feyenoord ile 2002 UEFA Kupası'nı kazandıktan sonra Fenerbahçe'ye transfer oldum.",
-        "Özellikle ceza sahası dışından attığım kusursuz frikik golleriyle hafızalara kazındım.",
-        "2003-04 ve 2004-05 sezonlarında Fenerbahçe ile iki kez Süper Lig şampiyonu oldum."
-      ],
-      "secenekler": [
-        "Dirk Kuyt",
-        "Pierre van Hooijdonk",
-        "Robin van Persie",
-        "Nicolas Anelka"
-      ],
-      "dogru": "Pierre van Hooijdonk",
-      "aciklama": "Hollandalı golcü Pierre van Hooijdonk, Fenerbahçe'deki iki sezonunda attığı kritik frikiklerle unutulmazlar arasına girdi."
-    },
-    {
-      "id": "tr_115",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Real Madrid ile 3 Şampiyonlar Ligi ve Brezilya ile 2002 Dünya Kupası kazandım.",
-        "Sol ayağımla vurduğum inanılmaz sertlikteki frikiklerle tüm dünyada efsaneleştim.",
-        "2007 yılında 34 yaşındayken Fenerbahçe'ye transfer olup Türkiye'de forma giydim."
-      ],
-      "secenekler": [
-        "Cafu",
-        "Roberto Carlos",
-        "Marcelo",
-        "Rivaldo"
-      ],
-      "dogru": "Roberto Carlos",
-      "aciklama": "Roberto Carlos, Fenerbahçe'de oynadıktan sonra Sivasspor ve Akhisarspor'da teknik direktörlük de yaptı."
-    },
-    {
-      "id": "tr_116",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Kariyerimin tamamında Beşiktaş formasını giydim ve kulübün lig tarihinde en çok maça çıkan oyuncusu oldum.",
-        "Bitmek bilmeyen enerjim nedeniyle bana 'Atom Karınca' lakabı takıldı.",
-        "Teknik direktör olarak Sivasspor'a 2022 yılında tarihinin ilk Türkiye Kupası'nı kazandırdım."
-      ],
-      "secenekler": [
-        "Samet Aybaba",
-        "Rıza Çalımbay",
-        "Mehmet Özdilek",
-        "Recep Çetin"
-      ],
-      "dogru": "Rıza Çalımbay",
-      "aciklama": "Rıza Çalımbay, Beşiktaş'ta 494 lig maçına çıkarak kulüp tarihinin en istikrarlı kaptanlarından biri oldu."
-    },
-    {
-      "id": "tr_117",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "1932 yılında Ankara'da doğdum, 1947-1967 arasında 20 yıl boyunca sadece Galatasaray kalesini korudum.",
-        "1951'de Batı Almanya'yı Berlin'de 2-1 yendiğimiz maçtaki kurtarışlarımla 'Berlin Panteri' lakabını aldım.",
-        "Kariyerimin tamamını Galatasaray'da geçiren efsane kaleciyim."
-      ],
-      "secenekler": [
-        "Turgay Şeren",
-        "Şenol Güneş",
-        "Yasin Özdenak",
-        "Sabri Dino"
-      ],
-      "dogru": "Turgay Şeren",
-      "aciklama": "Turgay Şeren, 17 Haziran 1951'de Berlin'deki tarihi galibiyet sonrası 'Berlin Panteri' unvanıyla ölümsüzleşti."
-    },
-    {
-      "id": "tr_118",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "Beşiktaş'ta 1988-2001 arasında 13 sezon oynadım ve 130 lig golüyle kulüp tarihine geçtim.",
-        "Orta saha oynamama rağmen golcü kimliğimle 'Şifo' lakabıyla anıldım.",
-        "Feyyaz Uçar'ın ardından Beşiktaş'ın lig tarihindeki en golcü ikinci futbolcusuyum."
-      ],
-      "secenekler": [
-        "Mehmet Özdilek",
-        "Sergen Yalçın",
-        "Metin Tekin",
-        "Oktay Derelioğlu"
-      ],
-      "dogru": "Mehmet Özdilek",
-      "aciklama": "'Şifo Mehmet' lakaplı Mehmet Özdilek, Belçikalı yıldız Enzo Scifo'ya benzetildiği için bu lakabı almıştır."
-    },
-    {
       "id": "tr_119",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 3,
       "ipuclari": [
-        "Sakaryaspor'da parladıktan sonra Fenerbahçe'ye transfer olup 3 kez lig şampiyonu oldum.",
-        "İngiltere'de Middlesbrough ve Stoke City formaları giydim.",
+        "Fenerbahçe'den sonra İngiltere'de Middlesbrough ve Stoke City formaları giydim.",
+        "Sakaryaspor'da parlayıp sarı-lacivertli formayla üç Süper Lig şampiyonluğu yaşadım.",
         "Euro 2008'de Çek Cumhuriyeti maçının son dakikalarında zorunlu olarak kaleye geçtim."
       ],
       "secenekler": [
@@ -1897,9 +745,9 @@
       "id": "tr_120",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
+      "zorluk": 2,
       "ipuclari": [
-        "Fenerbahçe'de genellikle sonradan oyuna girip kritik goller attığım için 'Nöbetçi Golcü' lakabını aldım.",
+        "Fenerbahçe'de sık sık sonradan oyuna girip kritik goller attığım için 'Nöbetçi Golcü' lakabını aldım.",
         "2007-08 sezonunda 17 golle Süper Lig gol kralı oldum.",
         "Euro 2008'de Hırvatistan'a 120+2. dakikada attığım golle tüm Türkiye'yi sokağa döktüm."
       ],
@@ -1916,11 +764,11 @@
       "id": "tr_121",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
+      "zorluk": 2,
       "ipuclari": [
-        "Kariyerimde hem Milan hem de Inter formaları giydim.",
-        "Duran toplardaki ustalığım ve frikiklerimle Avrupa'nın en iyi orta sahalarından biri oldum.",
-        "2023-24 sezonunda Inter ile İtalya Serie A şampiyonluğu yaşayıp A Milli Takım kaptanlığını üstlendim."
+        "İtalya Serie A'da hem Milan hem de Inter formaları giyen Türk milli orta sahayım.",
+        "Duran toplardaki ustalığım ve frikiklerimle Avrupa'nın en iyi oyun kurucularından biri oldum.",
+        "2023-24 sezonunda Inter ile Serie A şampiyonluğu yaşayıp A Milli Takım kaptanlığını üstlendim."
       ],
       "secenekler": [
         "Hakan Çalhanoğlu",
@@ -1935,11 +783,11 @@
       "id": "tr_122",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
+      "zorluk": 2,
       "ipuclari": [
         "11 sezon boyunca İtalya'da Napoli forması giyip kulübün efsane kaptanı oldum.",
-        "İkonik mohawk (horoz ibiği) saç stilim ve Slovakya Milli Takımı'ndaki liderliğimle tanındım.",
-        "2021-22 sezonunda Trabzonspor ile 38 yıl sonra gelen Süper Lig şampiyonluğunun saha içi beyni oldum."
+        "İkonik mohawk saç stilim ve Slovakya Milli Takımı'ndaki liderliğimle tanındım.",
+        "2021-22 sezonunda Trabzonspor ile gelen Süper Lig şampiyonluğunun saha içi beyni oldum."
       ],
       "secenekler": [
         "Marek Hamsik",
@@ -1949,173 +797,6 @@
       ],
       "dogru": "Marek Hamsik",
       "aciklama": "Slovak maestro Marek Hamsik, aktif futbol kariyerini Trabzonspor formasıyla şampiyonluk yaşayarak noktaladı."
-    },
-    {
-      "id": "tr_123",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "Fenerbahçe'de 1988-1996 arasında forma giyip 3 kez Süper Lig gol kralı oldum.",
-        "Teknik direktör olarak Fenerbahçe'yi 2010-11'de Süper Lig şampiyonu yaptım ve 2013'te Avrupa Ligi yarı finaline çıkardım.",
-        "2017 yılında Konyaspor'a tarihinin ilk Türkiye Kupası'nı kazandırdım."
-      ],
-      "secenekler": [
-        "Aykut Kocaman",
-        "Rıdvan Dilmen",
-        "Oğuz Çetin",
-        "İsmail Kartal"
-      ],
-      "dogru": "Aykut Kocaman",
-      "aciklama": "Aykut Kocaman, Süper Lig tarihinde 200 golle 200'ler kulübüne giren seçkin golcülerdendir."
-    },
-    {
-      "id": "tr_124",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "Süratim ve çalımlarım nedeniyle Türk futbolunda 'Şeytan' lakabıyla anıldım.",
-        "1988-89 sezonunda 103 golle şampiyon olan Fenerbahçe kadrosunun en büyük yıldızıydım.",
-        "Yaşadığım ağır sakatlıklar nedeniyle futbolu erken bırakmak zorunda kaldım."
-      ],
-      "secenekler": [
-        "Rıdvan Dilmen",
-        "Oğuz Çetin",
-        "Hasan Vezir",
-        "Aykut Kocaman"
-      ],
-      "dogru": "Rıdvan Dilmen",
-      "aciklama": "Rıdvan Dilmen, 1988-89 sezonundaki 18 gol ve onlarca asistle Fenerbahçe tarihine adını altın harflerle yazdırdı."
-    },
-    {
-      "id": "tr_125",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "1985-1991 arasında Galatasaray formasıyla attığım akıl dolu frikiklerle 'Sol Ayak' efsanesi oldum.",
-        "1988-89 Şampiyon Kulüpler Kupası çeyrek finalinde Monaco'ya 35 metreden attığım frikik golü unutulmazdır.",
-        "Köln'deki o maçta yarı final kapısını aralayan Yugoslav (Kosova doğumlu) sol açığım."
-      ],
-      "secenekler": [
-        "Cevad Prekazi",
-        "Mirsad Kovacevic",
-        "Zoran Simovic",
-        "Elvir Baljic"
-      ],
-      "dogru": "Cevad Prekazi",
-      "aciklama": "Cevad Prekazi'nin Monaco'ya Köln'de attığı 35 metrelik frikik golü Türk futbol tarihinin en ikonik gollerindendir."
-    },
-    {
-      "id": "tr_126",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "2000 yılında Galatasaray ile UEFA Kupası'nı kazanan orta saha kadrosunun dinamosuydum.",
-        "İtalya'da Inter forması giydikten sonra Beşiktaş'ta da oynadım.",
-        "Teknik direktör olarak Akhisarspor ile Türkiye Kupası, Başakşehir ve Galatasaray ile Süper Lig şampiyonlukları yaşadım."
-      ],
-      "secenekler": [
-        "Okan Buruk",
-        "Suat Kaya",
-        "Ümit Davala",
-        "Emre Belözoğlu"
-      ],
-      "dogru": "Okan Buruk",
-      "aciklama": "Okan Buruk, Süper Lig tarihinde iki farklı kulüple üst üste şampiyonluklar kazanan elit Türk teknik adamlardan biridir."
-    },
-    {
-      "id": "tr_127",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 4,
-      "ipuclari": [
-        "1975-1984 arasında Trabzonspor'un kazandığı 6 Süper Lig şampiyonluğunun 4'ünde takımın başındaydım.",
-        "İstanbul dışına şampiyonluk kupasını götüren ilk teknik direktör olarak tarihe geçtim.",
-        "Bordo-mavili camiada 'Kasketli Hoca' olarak da anılan efsane teknik adamım."
-      ],
-      "secenekler": [
-        "Özkan Sümer",
-        "Ahmet Suat Özyazıcı",
-        "Şenol Güneş",
-        "İlyas Akçay"
-      ],
-      "dogru": "Ahmet Suat Özyazıcı",
-      "aciklama": "Ahmet Suat Özyazıcı, Trabzonspor'un efsanevi Anadolu ihtilalinin baş mimarıdır."
-    },
-    {
-      "id": "tr_128",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 4,
-      "ipuclari": [
-        "1970'lerde Trabzonspor'un efsane kaptanlarından biri olarak 'Dozer' lakabıyla anıldım.",
-        "1976'da Avrupa şampiyonu olacak Liverpool'u Trabzon'da 1-0 yendiğimiz maçın galibiyet golünü attım.",
-        "Süper Lig'de 2019-20 sezonuna Türkiye Futbol Federasyonu tarafından adım verildi."
-      ],
-      "secenekler": [
-        "Cemil Usta",
-        "Ali Kemal Denizci",
-        "Turgay Semercioğlu",
-        "Necati Özçağlayan"
-      ],
-      "dogru": "Cemil Usta",
-      "aciklama": "Trabzonspor efsanesi 'Dozer' Cemil Usta'nın adı 2019-20 Süper Lig sezonuna verilerek onurlandırıldı."
-    },
-    {
-      "id": "tr_129",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 4,
-      "ipuclari": [
-        "Beşiktaş formasını 1931-1948 arasında giydim ve kulübün hem kaptanı hem de daha sonra başkanı oldum.",
-        "Siyah-beyazlı camiada disiplin ve otoritemle 'Baba' unvanıyla anılırım.",
-        "Beşiktaş tarihinin en çok gol atan (382 gol) efsane futbolcusuyum."
-      ],
-      "secenekler": [
-        "Hakkı Yeten",
-        "Şeref Bey",
-        "Süleyman Seba",
-        "Feyyaz Uçar"
-      ],
-      "dogru": "Hakkı Yeten",
-      "aciklama": "'Baba Hakkı' lakaplı Hakkı Yeten, Beşiktaş kültürünün ve tarihinin temel taşlarından biridir."
-    },
-    {
-      "id": "tr_130",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "2002 Dünya Kupası'nda Brezilya'ya karşı Türkiye'yi öne geçiren golü attım ve Turnuvanın En İyi 11'ine seçildim.",
-        "Adana Demirspor ve Ankaragücü sonrası 1998'de Galatasaray'a transfer olup UEFA Kupası'nı kazandım.",
-        "Hırslı oyunum, çalımlarım ve 11 numaralı formamla hafızalara kazındım."
-      ],
-      "secenekler": [
-        "Hasan Şaş",
-        "Ümit Davala",
-        "Arif Erdem",
-        "Ergün Penbe"
-      ],
-      "dogru": "Hasan Şaş",
-      "aciklama": "Hasan Şaş, 2002 Dünya Kupası'nda gösterdiği performansla Avrupa'da Yılın Futbolcusu (Ballon d'Or) oylamasında 11. sıraya kadar yükseldi."
-    },
-    {
-      "id": "wd_001",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 1,
-      "soru": "1930 yılında tarihteki ilk FIFA Dünya Kupası'na ev sahipliği yapan ve kupayı kazanan ülke hangisidir?",
-      "secenekler": [
-        "Brezilya",
-        "Arjantin",
-        "Uruguay",
-        "İtalya"
-      ],
-      "dogru": "Uruguay",
-      "aciklama": "Uruguay, Montevideo'daki finalde Arjantin'i 4-2 mağlup ederek ilk Dünya Kupası şampiyonu oldu."
     },
     {
       "id": "wd_002",
@@ -2130,22 +811,7 @@
         "Arjantin"
       ],
       "dogru": "Brezilya",
-      "aciklama": "Brezilya; 1958, 1962, 1970, 1994 ve 2002 yıllarında olmak üzere toplam 5 Dünya Kupası şampiyonluğu kazandı."
-    },
-    {
-      "id": "wd_003",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 1,
-      "soru": "Futbolcu olarak 3 kez FIFA Dünya Kupası şampiyonluğu yaşayan tek isim kimdir?",
-      "secenekler": [
-        "Diego Maradona",
-        "Pelé",
-        "Franz Beckenbauer",
-        "Ronaldo Nazário"
-      ],
-      "dogru": "Pelé",
-      "aciklama": "Brezilyalı efsane Pelé, 1958, 1962 ve 1970 Dünya Kupalarını kazanarak eşsiz bir rekora imza attı."
+      "aciklama": "Brezilya, toplam 5 Dünya Kupası şampiyonluğuyla turnuva tarihinin en başarılı ülkesidir."
     },
     {
       "id": "wd_004",
@@ -2178,21 +844,6 @@
       "aciklama": "İspanya'nın iki dev kulübü arasındaki rekabet, tüm dünyada 'El Clásico' adıyla bilinir."
     },
     {
-      "id": "wd_006",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 1,
-      "soru": "2004 Avrupa Futbol Şampiyonası'nda (Euro 2004) ev sahibi Portekiz'i finalde 1-0 yenerek büyük bir sürprize imza atan ülke hangisidir?",
-      "secenekler": [
-        "Danimarka",
-        "Yunanistan",
-        "Çek Cumhuriyeti",
-        "İsveç"
-      ],
-      "dogru": "Yunanistan",
-      "aciklama": "Otto Rehhagel yönetimindeki Yunanistan, Angelos Charisteas'ın kafa golüyle Avrupa şampiyonu oldu."
-    },
-    {
       "id": "wd_007",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
@@ -2220,7 +871,7 @@
         "İtalya"
       ],
       "dogru": "İspanya",
-      "aciklama": "İspanya; 1964, 2008, 2012 ve 2024 zaferleriyle Avrupa Şampiyonası tarihinin en çok şampiyon olan ülkesi unvanını aldı."
+      "aciklama": "İspanya, Euro 2024 zaferiyle Avrupa Şampiyonası tarihinin en çok şampiyon olan ülkesi unvanını aldı."
     },
     {
       "id": "wd_009",
@@ -2238,21 +889,6 @@
       "aciklama": "Jamie Vardy, Riyad Mahrez ve N'Golo Kanté'li Leicester City, modern futbolun en büyük peri masalını yazdı."
     },
     {
-      "id": "wd_010",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 2,
-      "soru": "2003-04 sezonunda Arsène Wenger yönetiminde 38 maçta hiç yenilmeden Premier Lig şampiyonu olan 'Yenilmezler' (Invincibles) takımı hangisidir?",
-      "secenekler": [
-        "Manchester United",
-        "Chelsea",
-        "Arsenal",
-        "Liverpool"
-      ],
-      "dogru": "Arsenal",
-      "aciklama": "Arsenal, 26 galibiyet ve 12 beraberlikle Premier Lig tarihinin tek namağlup şampiyonu olarak altın kupayı aldı."
-    },
-    {
       "id": "wd_011",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
@@ -2266,36 +902,6 @@
       ],
       "dogru": "Bayer Leverkusen",
       "aciklama": "Bayer Leverkusen, 28 galibiyet ve 6 beraberlikle Bayern Münih'in 11 yıllık hegemonyasına namağlup son verdi."
-    },
-    {
-      "id": "wd_012",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 2,
-      "soru": "1992 Avrupa Şampiyonası'na son anda Yugoslavya'nın yerine davet edilip finalde Almanya'yı 2-0 yenerek şampiyon olan ülke hangisidir?",
-      "secenekler": [
-        "İsveç",
-        "Danimarka",
-        "Norveç",
-        "İskoçya"
-      ],
-      "dogru": "Danimarka",
-      "aciklama": "Tatilden çağrılan Danimarka milli takımı, Peter Schmeichel ve Brian Laudrup önderliğinde unutulmaz bir şampiyonluk kazandı."
-    },
-    {
-      "id": "wd_013",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 2,
-      "soru": "1986 Dünya Kupası çeyrek finalinde Diego Maradona'nın hem 'Tanrı'nın Eli' hem de 'Yüzyılın Golü'nü attığı rakip hangi ülkeydi?",
-      "secenekler": [
-        "Batı Almanya",
-        "İngiltere",
-        "Belçika",
-        "Brezilya"
-      ],
-      "dogru": "İngiltere",
-      "aciklama": "Azteca Stadyumu'ndaki 2-1'lik maçta Maradona'nın iki golü de futbol tarihinin en çok konuşulan anları oldu."
     },
     {
       "id": "wd_014",
@@ -2317,7 +923,7 @@
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
       "zorluk": 2,
-      "soru": "2022 Dünya Kupası finalinde Arjantin'e karşı hat-trick yaparak 1966'daki Geoff Hurst'ten sonra bunu başaran ikinci futbolcu kimdir?",
+      "soru": "2022 Dünya Kupası finalinde Arjantin'e karşı hat-trick yaparak kupayı 8 golle Gol Kralı tamamlayan Fransız yıldız kimdir?",
       "secenekler": [
         "Lionel Messi",
         "Kylian Mbappé",
@@ -2325,7 +931,7 @@
         "Julián Álvarez"
       ],
       "dogru": "Kylian Mbappé",
-      "aciklama": "Kylian Mbappé, finalde 3 gol birden atıp turnuvayı 8 golle Gol Kralı (Altın Ayakkabı) tamamladı."
+      "aciklama": "Kylian Mbappé, finalde 3 gol birden atıp turnuvayı Altın Ayakkabı ödülüyle tamamladı."
     },
     {
       "id": "wd_016",
@@ -2355,7 +961,7 @@
         "Alan Shearer"
       ],
       "dogru": "Erling Haaland",
-      "aciklama": "Erling Haaland, Alan Shearer ve Andy Cole'un 34 gollük (42 maçlık) rekorunu ilk Premier Lig sezonunda geride bıraktı."
+      "aciklama": "Erling Haaland, Alan Shearer ve Andy Cole'un 34 gollük rekorunu ilk Premier Lig sezonunda geride bıraktı."
     },
     {
       "id": "wd_018",
@@ -2403,26 +1009,11 @@
       "aciklama": "Tiki-taka futboluyla döneme damga vuran İspanya, üst üste üç büyük turnuva kazanan tek milli takım unvanına sahiptir."
     },
     {
-      "id": "wd_021",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 3,
-      "soru": "1958 Dünya Kupası'nda tek bir turnuvada 13 gol atarak hala kırılmayan rekoru elinde tutan Fransız golcü kimdir?",
-      "secenekler": [
-        "Michel Platini",
-        "Just Fontaine",
-        "Raymond Kopa",
-        "Thierry Henry"
-      ],
-      "dogru": "Just Fontaine",
-      "aciklama": "Just Fontaine, 1958 İsveç Dünya Kupası'nda sadece 6 maçta 13 gol atarak ulaşılmaz bir rekora imza attı."
-    },
-    {
       "id": "wd_022",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
       "zorluk": 3,
-      "soru": "2020-21 sezonunda 41 gol atarak Gerd Müller'in 49 yıllık Bundesliga tek sezon gol rekorunu (40 gol) kıran futbolcu kimdir?",
+      "soru": "2020-21 sezonunda 41 gol atarak Bundesliga tek sezon gol rekorunu kıran Bayern Münih santrforu kimdir?",
       "secenekler": [
         "Erling Haaland",
         "Robert Lewandowski",
@@ -2433,40 +1024,10 @@
       "aciklama": "Robert Lewandowski, sezonun son maçının 90. dakikasında Augsburg'a attığı golle 41. golüne ulaşıp tarihi rekoru kırdı."
     },
     {
-      "id": "wd_023",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 3,
-      "soru": "1950 Dünya Kupası'nın belirleyici son maçında 200 bine yakın taraftarın önünde Brezilya'yı 2-1 yenip 'Maracanazo' şokunu yaşatan ülke hangisidir?",
-      "secenekler": [
-        "Arjantin",
-        "Uruguay",
-        "İtalya",
-        "İspanya"
-      ],
-      "dogru": "Uruguay",
-      "aciklama": "Alcides Ghiggia'nın galibiyet golüyle Maracanã Stadyumu sessizliğe gömüldü ve Uruguay ikinci kez Dünya Kupası'nı kazandı."
-    },
-    {
-      "id": "wd_024",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 3,
-      "soru": "İngiltere Premier Lig tarihinin tüm zamanlardaki en fazla gol atan (260 gol) futbolcusu kimdir?",
-      "secenekler": [
-        "Wayne Rooney",
-        "Harry Kane",
-        "Alan Shearer",
-        "Thierry Henry"
-      ],
-      "dogru": "Alan Shearer",
-      "aciklama": "Blackburn Rovers ve Newcastle United efsanesi Alan Shearer, 260 golle Premier Lig tarihinin zirvesindedir."
-    },
-    {
       "id": "wd_025",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
-      "zorluk": 3,
+      "zorluk": 2,
       "soru": "2017 yazında Barcelona'dan Paris Saint-Germain'e 222 milyon Euro serbest kalma bedeliyle geçerek dünya transfer rekorunu kıran futbolcu kimdir?",
       "secenekler": [
         "Kylian Mbappé",
@@ -2475,22 +1036,7 @@
         "Ousmane Dembélé"
       ],
       "dogru": "Neymar",
-      "aciklama": "Neymar'ın 222 milyon Euro'luk transferi, futbol piyasasındaki bonservis dengelerini kalıcı olarak değiştirdi."
-    },
-    {
-      "id": "wd_026",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 3,
-      "soru": "1995-2004 yılları arasında hem Barcelona hem Real Madrid, hem de Inter ve Milan formalarının dördünü birden giyen Brezilyalı efsane kimdir?",
-      "secenekler": [
-        "Ronaldinho",
-        "Ronaldo Nazário",
-        "Rivaldo",
-        "Kaká"
-      ],
-      "dogru": "Ronaldo Nazário",
-      "aciklama": "'O Fenômeno' lakaplı Ronaldo, hem İspanya'nın hem de İtalya'nın iki büyük ezeli rakibinde forma giyen nadir yıldızlardandır."
+      "aciklama": "Neymar'ın 222 milyon Euro'luk transferi, futbol tarihinin en yüksek bonservis bedeli olarak kayıtlara geçti."
     },
     {
       "id": "wd_027",
@@ -2505,28 +1051,13 @@
         "Antonio Conte"
       ],
       "dogru": "Luciano Spalletti",
-      "aciklama": "Luciano Spalletti yönetimindeki Napoli, Victor Osimhen ve Khvicha Kvaratskhelia önderliğinde Maradona döneminden sonra ilk kez şampiyon oldu."
-    },
-    {
-      "id": "wd_028",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 3,
-      "soru": "2000 yılında Barcelona'dan ezeli rakibi Real Madrid'e transfer olup Camp Nou'ya döndüğünde tarihin en büyük tepkilerinden birini gören Portekizli yıldız kimdir?",
-      "secenekler": [
-        "Deco",
-        "Luís Figo",
-        "Rui Costa",
-        "Simão"
-      ],
-      "dogru": "Luís Figo",
-      "aciklama": "Luís Figo'nun rekor bedelle Real Madrid'e geçişi, Florentino Pérez'in 'Galácticos' dönemini başlattı."
+      "aciklama": "Luciano Spalletti yönetimindeki Napoli, Victor Osimhen ve Khvicha Kvaratskhelia önderliğinde unutulmaz bir şampiyonluk yaşadı."
     },
     {
       "id": "wd_029",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
-      "zorluk": 3,
+      "zorluk": 2,
       "soru": "Euro 2024 yarı finalinde Fransa'ya 16 yaş 362 günlükken gol atarak Avrupa Şampiyonası tarihinin en genç golcüsü olan İspanyol yetenek kimdir?",
       "secenekler": [
         "Pedri",
@@ -2538,86 +1069,11 @@
       "aciklama": "Lamine Yamal, turnuvanın en genç oyuncusu ve en genç golcüsü rekorlarını kırarak İspanya'nın şampiyonluğunda başrol oynadı."
     },
     {
-      "id": "wd_030",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "Hem futbolcu hem de teknik direktör olarak FIFA Dünya Kupası'nı kazanan üç isimden biri olmayan teknik adam hangisidir?",
-      "secenekler": [
-        "Mário Zagallo",
-        "Franz Beckenbauer",
-        "Didier Deschamps",
-        "Vicente del Bosque"
-      ],
-      "dogru": "Vicente del Bosque",
-      "aciklama": "Zagallo (Brezilya), Beckenbauer (Almanya) ve Deschamps (Fransa) kupayı hem oyuncu hem teknik direktör olarak kazanan tek üçlüdür."
-    },
-    {
-      "id": "wd_031",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "1956 yılında ilk kez verilen Ballon d'Or (Altın Top) ödülünün tarihteki ilk sahibi olan İngiliz efsane kimdir?",
-      "secenekler": [
-        "Bobby Charlton",
-        "Stanley Matthews",
-        "Alfredo Di Stéfano",
-        "Ferenc Puskás"
-      ],
-      "dogru": "Stanley Matthews",
-      "aciklama": "41 yaşındaki Blackpool efsanesi Sir Stanley Matthews, Alfredo Di Stéfano'nun önünde ilk Ballon d'Or ödülünü kazandı."
-    },
-    {
-      "id": "wd_032",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "Ballon d'Or (Altın Top) ödülünü kazanan tarihteki tek kaleci kimdir?",
-      "secenekler": [
-        "Dino Zoff",
-        "Lev Yaşin",
-        "Gianluigi Buffon",
-        "Manuel Neuer"
-      ],
-      "dogru": "Lev Yaşin",
-      "aciklama": "'Kara Örümcek' lakaplı Sovyet kaleci Lev Yaşin, 1963 yılında bu ödülü kazanarak kırılmayan bir rekora imza attı."
-    },
-    {
-      "id": "wd_033",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "1995 yılında Ballon d'Or ödülünü kazanarak bu ödülü alan ilk ve tek Afrikalı futbolcu olan Liberyalı yıldız kimdir?",
-      "secenekler": [
-        "Didier Drogba",
-        "Samuel Eto'o",
-        "George Weah",
-        "Roger Milla"
-      ],
-      "dogru": "George Weah",
-      "aciklama": "PSG ve Milan formalarıyla parlayan George Weah, futbolu bıraktıktan sonra 2018-2024 arasında Liberya Devlet Başkanı oldu."
-    },
-    {
-      "id": "wd_034",
-      "tip": "coktan_secmeli",
-      "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "Kendi ülke liginde sadece 1 şampiyonluğu (1978) olmasına rağmen 2 kez Avrupa Şampiyon Kulüpler Kupası (1979, 1980) kazanan tek İngiliz kulübü hangisidir?",
-      "secenekler": [
-        "Aston Villa",
-        "Nottingham Forest",
-        "Leeds United",
-        "Derby County"
-      ],
-      "dogru": "Nottingham Forest",
-      "aciklama": "Brian Clough yönetimindeki Nottingham Forest, 2. Lig'den çıkıp önce İngiltere'yi sonra iki yıl üst üste Avrupa'yı fethetti."
-    },
-    {
       "id": "wd_035",
       "tip": "coktan_secmeli",
       "kategori": "Dünya Futbolu",
-      "zorluk": 4,
-      "soru": "İtalya Serie A tarihinde Juventus ile Inter arasında oynanan ve İtalya'nın en eski büyük rekabeti sayılan derbinin adı nedir?",
+      "zorluk": 3,
+      "soru": "İtalya Serie A tarihinde Juventus ile Inter arasında oynanan ve İtalya'nın en büyük rekabetlerinden sayılan derbinin adı nedir?",
       "secenekler": [
         "Derby della Madonnina",
         "Derby d'Italia",
@@ -2625,14 +1081,14 @@
         "Derby del Sole"
       ],
       "dogru": "Derby d'Italia",
-      "aciklama": "'Derby d'Italia' terimi 1967'de İtalyan gazeteci Gianni Brera tarafından iki kulüp arasındaki büyük rekabet için üretildi."
+      "aciklama": "Juventus ile Inter arasındaki dev karşılaşmalar İtalya'da 'Derby d'Italia' (İtalya Derbisi) adıyla anılır."
     },
     {
       "id": "wd_036",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
       "zorluk": 1,
-      "soru": "UEFA Şampiyonlar Ligi (ve öncülü Şampiyon Kulüpler Kupası) tarihinde kupayı en çok kazanan kulüp hangisidir?",
+      "soru": "UEFA Şampiyonlar Ligi tarihinde kupayı en çok kazanan kulüp hangisidir?",
       "secenekler": [
         "Milan",
         "Bayern Münih",
@@ -2640,7 +1096,7 @@
         "Liverpool"
       ],
       "dogru": "Real Madrid",
-      "aciklama": "Real Madrid, 1956'daki ilk turnuvadan bu yana kupayı en yakın rakibinin iki katından fazla kez müzesine götürdü."
+      "aciklama": "Real Madrid, 15 şampiyonlukla UEFA Şampiyonlar Ligi tarihinde açık ara zirvede yer almaktadır."
     },
     {
       "id": "wd_037",
@@ -2662,7 +1118,7 @@
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
       "zorluk": 1,
-      "soru": "UEFA Avrupa Ligi (ve öncülü UEFA Kupası) tarihinde bu kupayı en fazla kez (7 kez) kazanan İspanyol kulübü hangisidir?",
+      "soru": "UEFA Avrupa Ligi tarihinde bu kupayı en fazla kez (7 kez) kazanan İspanyol kulübü hangisidir?",
       "secenekler": [
         "Atletico Madrid",
         "Valencia",
@@ -2686,21 +1142,6 @@
       ],
       "dogru": "Cristiano Ronaldo",
       "aciklama": "Cristiano Ronaldo, 140 golle Şampiyonlar Ligi tarihinin hem en golcü hem de en çok asist yapan oyuncusudur."
-    },
-    {
-      "id": "wd_040",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 2,
-      "soru": "1999 Şampiyonlar Ligi finalinde 90+1 ve 90+3. dakikalarda attığı gollerle Bayern Münih'i 2-1 mağlup eden kulüp hangisidir?",
-      "secenekler": [
-        "Juventus",
-        "Manchester United",
-        "Real Madrid",
-        "Barcelona"
-      ],
-      "dogru": "Manchester United",
-      "aciklama": "Camp Nou'daki finalde Teddy Sheringham ve Ole Gunnar Solskjaer'in uzatma golleri United'a tarihi üçlemeyi getirdi."
     },
     {
       "id": "wd_041",
@@ -2793,51 +1234,6 @@
       "aciklama": "Sergio Ramos'un 92:48'deki kafa golü sonrası uzatmaları 4-1 kazanan Real Madrid, 10. kupasına ('La Décima') ulaştı."
     },
     {
-      "id": "wd_047",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "UEFA Şampiyonlar Ligi'ni üç farklı kulüple (Ajax, Real Madrid ve Milan) kazanan tek futbolcu kimdir?",
-      "secenekler": [
-        "Cristiano Ronaldo",
-        "Clarence Seedorf",
-        "Toni Kroos",
-        "Samuel Eto'o"
-      ],
-      "dogru": "Clarence Seedorf",
-      "aciklama": "Hollandalı yıldız Seedorf; 1995'te Ajax, 1998'de Real Madrid, 2003 ve 2007'de Milan ile toplam 4 kez bu kupayı kaldırdı."
-    },
-    {
-      "id": "wd_048",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "2002 Şampiyonlar Ligi finalinde Bayer Leverkusen'e karşı sol ayağıyla attığı efsanevi vole golüyle tarihe geçen Real Madrid yıldızı kimdir?",
-      "secenekler": [
-        "Raúl",
-        "Zinedine Zidane",
-        "Luís Figo",
-        "Roberto Carlos"
-      ],
-      "dogru": "Zinedine Zidane",
-      "aciklama": "Glasgow Hampden Park'ta Roberto Carlos'un yüksek ortasına sol ayağıyla mükemmel vuran Zidane, ŞL tarihinin en güzel gollerinden birini attı."
-    },
-    {
-      "id": "wd_049",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "2004 Şampiyonlar Ligi finalinde Monaco'yu 3-0 mağlup ederek kupayı kazanan Porto'nun teknik direktörü kimdi?",
-      "secenekler": [
-        "André Villas-Boas",
-        "José Mourinho",
-        "Fernando Santos",
-        "Sérgio Conceição"
-      ],
-      "dogru": "José Mourinho",
-      "aciklama": "José Mourinho, 2003'te UEFA Kupası'nın ardından 2004'te Porto ile Şampiyonlar Ligi'ni kazanarak dünya futboluna damga vurdu."
-    },
-    {
       "id": "wd_050",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
@@ -2913,66 +1309,6 @@
       "aciklama": "Mourinho; Porto ve Inter ile ŞL, Porto ve Man Utd ile UEFA/Avrupa Ligi, Roma ile de Konferans Ligi'ni kazandı."
     },
     {
-      "id": "wd_055",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 3,
-      "soru": "1993 yılında Milan'ı 1-0 yenerek modern Şampiyonlar Ligi formatının ilk şampiyonu olan tek Fransız kulübü (o dönem) hangisidir?",
-      "secenekler": [
-        "Paris Saint-Germain",
-        "Olimpik Marsilya",
-        "Olimpik Lyon",
-        "Monaco"
-      ],
-      "dogru": "Olimpik Marsilya",
-      "aciklama": "Basile Boli'nin kafa golüyle Milan'ı deviren Marsilya, 1992-93 sezonunda Şampiyonlar Ligi adını alan ilk kupayı kazandı."
-    },
-    {
-      "id": "wd_056",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
-      "soru": "1986 Şampiyon Kulüpler Kupası finalinde Barcelona'nın dört penaltısını birden kurtararak Steaua Bükreş'e kupayı getiren kaleci kimdir?",
-      "secenekler": [
-        "Silviu Lung",
-        "Helmuth Duckadam",
-        "Bogdan Stelea",
-        "Gheorghe Popescu"
-      ],
-      "dogru": "Helmuth Duckadam",
-      "aciklama": "Sevilla'daki finalde Barcelona'nın 4 penaltısına da geçit vermeyen Duckadam, 'Sevilla Kahramanı' unvanını aldı."
-    },
-    {
-      "id": "wd_057",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
-      "soru": "1991 Şampiyon Kulüpler Kupası finalinde Marsilya'yı penaltılarla yenerek kupayı kazanan Yugoslavya (Sırbistan) temsilcisi hangisidir?",
-      "secenekler": [
-        "Partizan",
-        "Kızılyıldız (Crvena Zvezda)",
-        "Dinamo Zagreb",
-        "Hajduk Split"
-      ],
-      "dogru": "Kızılyıldız (Crvena Zvezda)",
-      "aciklama": "Siniša Mihajlović, Robert Prosinečki ve Dejan Savićević'li Kızılyıldız, Bari'de tarihi bir zafer kazandı."
-    },
-    {
-      "id": "wd_058",
-      "tip": "coktan_secmeli",
-      "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
-      "soru": "1967 yılında Lizbon'da Inter'i 2-1 yenerek Şampiyon Kulüpler Kupası'nı kazanan ilk Britanya kulübü ('Lizbon Aslanları') hangisidir?",
-      "secenekler": [
-        "Manchester United",
-        "Celtic",
-        "Liverpool",
-        "Rangers"
-      ],
-      "dogru": "Celtic",
-      "aciklama": "Jock Stein yönetimindeki İskoç devi Celtic, tamamı Glasgow çevresinde doğmuş oyunculardan oluşan kadrosuyla tarih yazdı."
-    },
-    {
       "id": "wd_059",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
@@ -2985,13 +1321,13 @@
         "Miroslav Klose"
       ],
       "dogru": "Roy Makaay",
-      "aciklama": "Roberto Carlos'un santra sonrası top kaybını değerlendiren Hasan Salihamidžić'in pasında Roy Makaay 10.12 saniyede ağları sarstı."
+      "aciklama": "Santra sonrası top kaybını değerlendiren Hasan Salihamidžić'in pasında Roy Makaay 10.12 saniyede ağları sarstı."
     },
     {
       "id": "wd_060",
       "tip": "coktan_secmeli",
       "kategori": "Avrupa Geceleri",
-      "zorluk": 4,
+      "zorluk": 3,
       "soru": "2023-24 UEFA Avrupa Ligi finalinde Bayer Leverkusen'in 51 maçlık yenilmezlik serisini 3-0'lık skorla bitirip hat-trick yapan Atalanta yıldızı kimdir?",
       "secenekler": [
         "Gianluca Scamacca",
@@ -3030,7 +1366,7 @@
         "Roma"
       ],
       "dogru": "Juventus",
-      "aciklama": "Juventus'un 'Yaşlı Hanım' lakabı, kulübün 1897'deki kuruluşundan gelen köklü geçmişine ve zarafetine gönderme yapar."
+      "aciklama": "Juventus'un 'Yaşlı Hanım' lakabı, kulübün köklü geçmişine ve siyah-beyaz zarafetine gönderme yapar."
     },
     {
       "id": "wd_063",
@@ -3045,14 +1381,14 @@
         "Arsenal"
       ],
       "dogru": "Liverpool",
-      "aciklama": "1963'ten beri Anfield tribünlerinde söylenen marş, Liverpool'un yanı sıra Celtic ve Borussia Dortmund tribünlerinde de yankılanır."
+      "aciklama": "Anfield tribünlerinde yankılanan bu efsanevi marş, Liverpool taraftar kültürünün en büyük simgesidir."
     },
     {
       "id": "wd_064",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
       "zorluk": 1,
-      "soru": "Manchester United'ın efsanevi stadyumu Old Trafford'a Sir Bobby Charlton tarafından takılan meşhur lakap nedir?",
+      "soru": "Manchester United'ın efsanevi stadyumu Old Trafford'un dünya çapında bilinen meşhur lakabı nedir?",
       "secenekler": [
         "Kuzeyin Kalesi",
         "Düşler Tiyatrosu",
@@ -3060,7 +1396,7 @@
         "Demir Arena"
       ],
       "dogru": "Düşler Tiyatrosu",
-      "aciklama": "1910 yılında açılan Old Trafford, tüm dünyada 'Theatre of Dreams' (Düşler Tiyatrosu) olarak bilinir."
+      "aciklama": "Old Trafford, tüm dünyada 'Theatre of Dreams' (Düşler Tiyatrosu) olarak bilinir."
     },
     {
       "id": "wd_065",
@@ -3090,29 +1426,14 @@
         "Eintracht Frankfurt"
       ],
       "dogru": "Borussia Dortmund",
-      "aciklama": "Signal Iduna Park'ın (Westfalenstadion) güney tribünü, Avrupa'nın en büyük ayakta taraftar tribünüdür."
-    },
-    {
-      "id": "wd_067",
-      "tip": "coktan_secmeli",
-      "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 2,
-      "soru": "1986 ile 2013 yılları arasında 26 yılı aşkın süre Manchester United'ı çalıştırıp 13 Premier Lig şampiyonluğu kazanan efsane menajer kimdir?",
-      "secenekler": [
-        "Matt Busby",
-        "Sir Alex Ferguson",
-        "Arsène Wenger",
-        "Bob Paisley"
-      ],
-      "dogru": "Sir Alex Ferguson",
-      "aciklama": "İskoç teknik adam Sir Alex Ferguson, Manchester United ile toplam 38 büyük kupa kazanarak tarihe geçti."
+      "aciklama": "Signal Iduna Park'ın güney tribünü, Avrupa'nın en büyük ayakta taraftar tribünüdür."
     },
     {
       "id": "wd_068",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
       "zorluk": 2,
-      "soru": "Milan maçlarında 'San Siro', Inter maçlarında ise kulüp efsanesi nedeniyle 'Giuseppe Meazza' adıyla anılan ikonik stadyum hangi şehirdedir?",
+      "soru": "Milan maçlarında 'San Siro', Inter maçlarında ise 'Giuseppe Meazza' adıyla anılan ikonik stadyum hangi şehirdedir?",
       "secenekler": [
         "Torino",
         "Roma",
@@ -3120,14 +1441,14 @@
         "Napoli"
       ],
       "dogru": "Milano",
-      "aciklama": "1926'da açılan stadyum, iki ezeli rakibin 1947'den bu yana ortaklaşa kullandığı futbol mabedidir."
+      "aciklama": "İki ezeli rakibin ortaklaşa kullandığı stadyum, İtalyan futbolunun en ünlü mabedidir."
     },
     {
       "id": "wd_069",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
       "zorluk": 2,
-      "soru": "Arjantin'de tribünlerinin dikliği nedeniyle maçlarda zeminin sarsılmasıyla ünlü 'La Bombonera' (Şeker Kutusu) hangi kulübün stadıdır?",
+      "soru": "Arjantin'de tribünlerinin dikliği nedeniyle maçlarda zeminin sarsılmasıyla ünlü 'La Bombonera' hangi kulübün stadıdır?",
       "secenekler": [
         "River Plate",
         "Boca Juniors",
@@ -3183,21 +1504,6 @@
       "aciklama": "Pep Guardiola ayrıca 2009'da Barcelona ile bir takvim yılında kazanılabilecek 6 kupanın tamamını (Sextuple) almıştı."
     },
     {
-      "id": "wd_073",
-      "tip": "coktan_secmeli",
-      "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 2,
-      "soru": "Trabzonspor'un 1967'den 2016'ya kadar neredeyse 50 yıl boyunca Anadolu efsanesini yazdığı tarihi stadyumun adı nedir?",
-      "secenekler": [
-        "Papara Park",
-        "Hüseyin Avni Aker Stadyumu",
-        "19 Mayıs Stadyumu",
-        "Atatürk Stadyumu"
-      ],
-      "dogru": "Hüseyin Avni Aker Stadyumu",
-      "aciklama": "Trabzonspor, 1970'ler ve 80'lerdeki 6 Süper Lig şampiyonluğunun tamamını Hüseyin Avni Aker Stadyumu'nda yaşadı."
-    },
-    {
       "id": "wd_074",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
@@ -3216,7 +1522,7 @@
       "id": "wd_075",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 3,
+      "zorluk": 2,
       "soru": "İngiltere Premier Lig'de 'Topçular' (The Gunners) lakabıyla anılan Londra kulübü hangisidir?",
       "secenekler": [
         "Chelsea",
@@ -3225,14 +1531,14 @@
         "Tottenham"
       ],
       "dogru": "Arsenal",
-      "aciklama": "Arsenal, 1886'da Londra'daki Woolwich Kraliyet Cephaneliği (Royal Arsenal) işçileri tarafından kurulduğu için bu lakabı taşır."
+      "aciklama": "Arsenal, Londra'daki Woolwich Kraliyet Cephaneliği işçileri tarafından kurulduğu için 'Topçular' lakabını taşır."
     },
     {
       "id": "wd_076",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 3,
-      "soru": "1950 ve 2014 Dünya Kupası finallerine ev sahipliği yapan efsanevi Maracanã Stadyumu hangi şehirdedir?",
+      "zorluk": 2,
+      "soru": "2014 Dünya Kupası finaline de ev sahipliği yapan efsanevi Maracanã Stadyumu Brezilya'nın hangi şehrindedir?",
       "secenekler": [
         "São Paulo",
         "Rio de Janeiro",
@@ -3240,28 +1546,13 @@
         "Brasília"
       ],
       "dogru": "Rio de Janeiro",
-      "aciklama": "Resmi adı Estádio Jornalista Mário Filho olan Maracanã, Brezilya futbolunun simge mabedidir."
-    },
-    {
-      "id": "wd_077",
-      "tip": "coktan_secmeli",
-      "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 3,
-      "soru": "1990'larda saha dışı magazin ve soyunma odası tartışmaları nedeniyle Alman basınında 'FC Hollywood' lakabıyla anılan kulüp hangisidir?",
-      "secenekler": [
-        "Borussia Dortmund",
-        "Bayern Münih",
-        "Hamburger SV",
-        "Schalke 04"
-      ],
-      "dogru": "Bayern Münih",
-      "aciklama": "Lothar Matthäus, Jürgen Klinsmann ve Stefan Effenberg dönemlerindeki gerginlikler kulübe bu esprili lakabı kazandırdı."
+      "aciklama": "Resmi adı Estádio Jornalista Mário Filho olan Maracanã, Rio de Janeiro'daki Brezilya futbol mabedidir."
     },
     {
       "id": "wd_078",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 3,
+      "zorluk": 2,
       "soru": "2019 yılında Liverpool ile Chelsea arasında oynanan UEFA Süper Kupası finaline İstanbul'da hangi stadyum ev sahipliği yaptı?",
       "secenekler": [
         "Atatürk Olimpiyat Stadyumu",
@@ -3273,26 +1564,11 @@
       "aciklama": "Beşiktaş'ın stadında oynanan finalde 2-2 biten maçın ardından Liverpool, Chelsea'yi penaltılarla yenerek kupayı kaldırdı."
     },
     {
-      "id": "wd_079",
-      "tip": "coktan_secmeli",
-      "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 4,
-      "soru": "Liverpool ile 1977, 1978 ve 1981 yıllarında üç kez Avrupa Şampiyon Kulüpler Kupası kazanan ve bu alanda ilk rekoru kıran efsane menajer kimdir?",
-      "secenekler": [
-        "Bill Shankly",
-        "Bob Paisley",
-        "Kenny Dalglish",
-        "Joe Fagan"
-      ],
-      "dogru": "Bob Paisley",
-      "aciklama": "Bob Paisley, sadece 9 sezonda 3 Avrupa Kupası ve 6 İngiltere ligi şampiyonluğu kazanarak tarihe geçti."
-    },
-    {
       "id": "wd_080",
       "tip": "coktan_secmeli",
       "kategori": "Teknik Direktörler & Stadyumlar",
-      "zorluk": 4,
-      "soru": "İspanya'da 2000'lerin başında 'Los Colchoneros' (Yatakçılar / Döşekçiler) lakabıyla bilinen Madrid kulübü hangisidir?",
+      "zorluk": 3,
+      "soru": "İspanya'da kırmızı-beyaz çubuklu forması nedeniyle 'Los Colchoneros' (Yatakçılar) lakabıyla bilinen Madrid kulübü hangisidir?",
       "secenekler": [
         "Real Madrid",
         "Atletico Madrid",
@@ -3300,7 +1576,7 @@
         "Getafe"
       ],
       "dogru": "Atletico Madrid",
-      "aciklama": "Atletico Madrid'in kırmızı-beyaz çubuklu forması, 20. yüzyıl başında İspanya'da satılan yatak kılıflarına benzediği için bu lakabı almıştır."
+      "aciklama": "Atletico Madrid'in kırmızı-beyaz çubuklu forması geleneksel İspanyol yatak kılıflarına benzetildiği için bu lakabı almıştır."
     },
     {
       "id": "wd_081",
@@ -3315,7 +1591,7 @@
         "Rabona"
       ],
       "dogru": "Poker",
-      "aciklama": "Aynı maçta 4 gol atmak Avrupa ve dünya futbol basınında 'Poker' (veya süper hat-trick) olarak adlandırılır."
+      "aciklama": "Aynı maçta 4 gol atmak Avrupa ve dünya futbol basınında 'Poker' olarak adlandırılır."
     },
     {
       "id": "wd_082",
@@ -3330,7 +1606,7 @@
         "Röveşata"
       ],
       "dogru": "Olimpik gol (Olimpico)",
-      "aciklama": "Terim, 1924'te Arjantinli Cesáreo Onzari'nin Olimpiyat şampiyonu Uruguay'a kornerden attığı golden doğmuştur."
+      "aciklama": "Kornerden doğrudan kaleye gönderilen goller tüm dünyada 'Olimpik gol' (Gol Olímpico) olarak adlandırılır."
     },
     {
       "id": "wd_083",
@@ -3346,51 +1622,6 @@
       ],
       "dogru": "Endirekt serbest vuruş",
       "aciklama": "Futbol kurallarına göre taç atışı, korner ve kale vuruşundan doğrudan alınan toplarda ofsayt olmaz; serbest vuruşlarda ise ofsayt geçerlidir."
-    },
-    {
-      "id": "wd_084",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 2,
-      "soru": "Penaltı atışında topu kalenin ortasına doğru hafifçe aşırtarak vurma stili olan 'Panenka', adını hangi turnuvada atılan penaltıdan alır?",
-      "secenekler": [
-        "1974 Dünya Kupası",
-        "Euro 1976 Finali",
-        "1982 Dünya Kupası",
-        "Euro 1984 Finali"
-      ],
-      "dogru": "Euro 1976 Finali",
-      "aciklama": "Çekoslovakyalı Antonín Panenka, Euro 1976 finalinde Batı Almanya kalecisi Sepp Maier'i bu efsane vuruşla avlayıp kupayı getirdi."
-    },
-    {
-      "id": "wd_085",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 2,
-      "soru": "1995 yılında yürürlüğe girerek sözleşmesi biten futbolcuların bonservis bedelsiz transfer olmasının önünü açan tarihi kararın adı nedir?",
-      "secenekler": [
-        "FIFA 100 Kuralı",
-        "Bosman Kuralı",
-        "Finansal Fair Play",
-        "Altın Gol Kuralı"
-      ],
-      "dogru": "Bosman Kuralı",
-      "aciklama": "Belçikalı futbolcu Jean-Marc Bosman'ın açtığı dava, Avrupa futbolundaki transfer ve yabancı oyuncu sistemini kökten değiştirdi."
-    },
-    {
-      "id": "wd_086",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 2,
-      "soru": "Futbol maçlarında sarı ve kırmızı kartlar tarihte ilk kez hangi Dünya Kupası'nda kullanıldı?",
-      "secenekler": [
-        "1966 İngiltere",
-        "1970 Meksika",
-        "1974 Batı Almanya",
-        "1978 Arjantin"
-      ],
-      "dogru": "1970 Meksika",
-      "aciklama": "İngiliz hakem Ken Aston'ın trafik ışıklarından esinlenerek önerdiği sarı ve kırmızı kartlar ilk kez 1970'te sahaya indi."
     },
     {
       "id": "wd_087",
@@ -3438,36 +1669,6 @@
       "aciklama": "Almanca 'karşı baskı' anlamına gelen Gegenpressing, modern futbolun en etkili geçiş oyunlarından biridir."
     },
     {
-      "id": "wd_090",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 2,
-      "soru": "İtalyan futboluyla özdeşleşen, katı savunma disiplini ve hızlı kontra ataklara dayalı tarihi taktik sistemin adı nedir?",
-      "secenekler": [
-        "Total Futbol",
-        "Catenaccio",
-        "Tiki-taka",
-        "Gegenpressing"
-      ],
-      "dogru": "Catenaccio",
-      "aciklama": "İtalyanca 'kapı sürgüsü' anlamına gelen Catenaccio, 1960'larda Helenio Herrera'nın Inter'i ile zirveye ulaştı."
-    },
-    {
-      "id": "wd_091",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 3,
-      "soru": "Kalecilerin takım arkadaşlarının ayakla bilinçli olarak attığı geri pası elle tutmasını yasaklayan 'geri pas kuralı' hangi yıl getirildi?",
-      "secenekler": [
-        "1986",
-        "1992",
-        "1998",
-        "2002"
-      ],
-      "dogru": "1992",
-      "aciklama": "1990 Dünya Kupası'ndaki aşırı zaman geçirmeler sonrası IFAB, 1992'de geri pas kuralını getirerek futbolu hızlandırdı."
-    },
-    {
       "id": "wd_092",
       "tip": "coktan_secmeli",
       "kategori": "Kurallar, Rekorlar & Terimler",
@@ -3487,7 +1688,7 @@
       "tip": "coktan_secmeli",
       "kategori": "Kurallar, Rekorlar & Terimler",
       "zorluk": 3,
-      "soru": "İtalyan futbol literatüründe savunmanın önünde derinde konumlanıp oyunu geriden paslarla yöneten (Andrea Pirlo gibi) orta saha rolüne ne ad verilir?",
+      "soru": "İtalyan futbol literatüründe savunmanın önünde derinde konumlanıp oyunu geriden paslarla yöneten (Andrea Pirlo, Hakan Çalhanoğlu gibi) orta saha rolüne ne ad verilir?",
       "secenekler": [
         "Trequartista",
         "Regista",
@@ -3496,21 +1697,6 @@
       ],
       "dogru": "Regista",
       "aciklama": "İtalyanca 'yönetmen' anlamına gelen Regista, takımın oyun temposunu belirleyen derindeki oyun kurucudur."
-    },
-    {
-      "id": "wd_094",
-      "tip": "coktan_secmeli",
-      "kategori": "Kurallar, Rekorlar & Terimler",
-      "zorluk": 4,
-      "soru": "Futbol tarihinin en hızlı kırmızı kartlarından birinde, oyuna girdikten sadece 2 saniye sonra hakeme 'çok yüksek düdük çaldın' anlamında küfrettiği için atılan İngiliz oyuncu kimdir?",
-      "secenekler": [
-        "Vinnie Jones",
-        "Lee Todd",
-        "Roy Keane",
-        "Joey Barton"
-      ],
-      "dogru": "Lee Todd",
-      "aciklama": "2000 yılında amatör ligde Cross Farm Park Celtic forması giyen Lee Todd, santra düdüğünün hemen ardından 2. saniyede kırmızı kart gördü."
     },
     {
       "id": "wd_095",
@@ -3525,7 +1711,7 @@
         "Jorge Campos"
       ],
       "dogru": "Rogério Ceni",
-      "aciklama": "São Paulo efsanesi Rogério Ceni, frikik ve penaltılardan attığı 131 golle Paraguaylı Chilavert'i (67) açık ara geride bıraktı."
+      "aciklama": "2015'e kadar São Paulo kalesini koruyan Rogério Ceni, frikik ve penaltılardan attığı 131 golle kırılması zor bir rekora imza attı."
     },
     {
       "id": "wd_096",
@@ -3533,7 +1719,7 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 1,
       "ipuclari": [
-        "1987 yılında Arjantin'in Rosario şehrinde doğdum ve La Masia altyapısında yetiştim.",
+        "Arjantin'in Rosario şehrinde doğdum ve Barcelona'nın La Masia altyapısından yetiştim.",
         "8 kez Ballon d'Or (Altın Top) kazanarak kırılması imkansıza yakın bir rekor kırdım.",
         "2022 Katar Dünya Kupası'nda Arjantin'in kaptanı olarak kupayı kaldırdım."
       ],
@@ -3544,7 +1730,7 @@
         "Sergio Agüero"
       ],
       "dogru": "Lionel Messi",
-      "aciklama": "Lionel Messi, kulüp ve milli takım düzeyinde kazanılabilecek tüm büyük kupaları müzesine götüren efsanedir."
+      "aciklama": "Lionel Messi, 8 Ballon d'Or ve 2022 Dünya Kupası zaferiyle futbol tarihinin en çok kupa kazanan oyuncusudur."
     },
     {
       "id": "wd_097",
@@ -3552,7 +1738,7 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 1,
       "ipuclari": [
-        "Portekiz'in Madeira adasında doğdum; Sporting, Manchester United, Real Madrid ve Juventus formaları giydim.",
+        "Portekiz'in Madeira adasında doğdum; Manchester United, Real Madrid ve Juventus formaları giydim.",
         "UEFA Şampiyonlar Ligi tarihinin 140 golle en çok gol atan futbolcusuyum.",
         "5 Ballon d'Or ödülüm ve Portekiz ile Euro 2016 şampiyonluğum var."
       ],
@@ -3566,33 +1752,14 @@
       "aciklama": "Cristiano Ronaldo, hem kulüp hem de milli takımlar düzeyinde resmi maç gol rekorlarının sahibidir."
     },
     {
-      "id": "wd_098",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 1,
-      "ipuclari": [
-        "1998 Dünya Kupası finalinde Brezilya'ya iki kafa golü atarak Fransa'yı şampiyon yaptım.",
-        "2002 Şampiyonlar Ligi finalinde sol ayağımla unutulmaz bir vole golü attım.",
-        "Real Madrid'in teknik direktörü olarak üst üste 3 Şampiyonlar Ligi kazandım."
-      ],
-      "secenekler": [
-        "Michel Platini",
-        "Zinedine Zidane",
-        "Thierry Henry",
-        "Didier Deschamps"
-      ],
-      "dogru": "Zinedine Zidane",
-      "aciklama": "Zinedine Zidane hem futbolcu hem teknik direktör olarak futbol tarihinin en seçkin isimleri arasındadır."
-    },
-    {
       "id": "wd_099",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 1,
       "ipuclari": [
         "2005 yılında Barcelona formasıyla Ballon d'Or ödülünü kazandım.",
-        "Kasım 2005'te Santiago Bernabéu'da iki gol attığım El Clásico'da Real Madrid taraftarları tarafından ayakta alkışlandım.",
-        "Brezilya ile 2002 Dünya Kupası'nı kazanan ve gülümsemesiyle futbolu sanata çeviren 10 numarayım."
+        "Kasım 2005'te Santiago Bernabéu'da iki gol attığım El Clásico'da Real Madrid taraftarlarınca ayakta alkışlandım.",
+        "Gülümsemem, çalımlarım ve 10 numaralı formamla futbolu sanata çeviren Brezilyalı büyücüyüm."
       ],
       "secenekler": [
         "Kaká",
@@ -3601,7 +1768,7 @@
         "Neymar"
       ],
       "dogru": "Ronaldinho",
-      "aciklama": "Ronaldinho, çalımları, elastico hareketleri ve oyun keyfiyle bir nesle futbolu sevdiren Brezilyalı büyücüdür."
+      "aciklama": "Ronaldinho, Barcelona ile 2006 Şampiyonlar Ligi'ni kazanarak bir nesle futbolu sevdiren ikonik yıldızdır."
     },
     {
       "id": "wd_100",
@@ -3609,37 +1776,18 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "1978'de Polonya'da doğdum ama Almanya Milli Takımı formasıyla efsaneleştim.",
-        "Gol sevinçlerimde attığım taklalarla hafızalara kazındım.",
-        "16 golle FIFA Dünya Kupası tarihinin tüm zamanlardaki en çok gol atan futbolcusuyum."
+        "16 golle FIFA Dünya Kupası tarihinin tüm zamanlardaki en çok gol atan futbolcusuyum.",
+        "Gol sevinçlerimde attığım taklalarla ve Werder Bremen, Bayern Münih, Lazio formalarıyla hafızalara kazındım.",
+        "2014 Dünya Kupası'nda Almanya ile şampiyonluk yaşadım."
       ],
       "secenekler": [
         "Miroslav Klose",
         "Thomas Müller",
         "Lukas Podolski",
-        "Gerd Müller"
+        "Mario Gomez"
       ],
       "dogru": "Miroslav Klose",
-      "aciklama": "Miroslav Klose, 2014 Dünya Kupası'nda Brezilya'ya attığı golle Ronaldo'nun 15 gollük rekorunu kırdı."
-    },
-    {
-      "id": "wd_101",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Kariyerimin tamamını (25 sezon) sadece Milan formasıyla geçirdim.",
-        "Hem sol bek hem stoper olarak 5 kez Avrupa Şampiyon Kulüpler / Şampiyonlar Ligi kupası kazandım.",
-        "Milan kulübü benim 3 numaralı formamı onurlandırarak emekli etti."
-      ],
-      "secenekler": [
-        "Franco Baresi",
-        "Paolo Maldini",
-        "Alessandro Nesta",
-        "Fabio Cannavaro"
-      ],
-      "dogru": "Paolo Maldini",
-      "aciklama": "Paolo Maldini, zarif savunma tarzı ve sadakatiyle futbol tarihinin en iyi savunmacılarından kabul edilir."
+      "aciklama": "Miroslav Klose, 2014 Dünya Kupası'nda Brezilya'ya attığı golle Dünya Kupası gol rekorunu tek başına ele geçirdi."
     },
     {
       "id": "wd_102",
@@ -3647,37 +1795,18 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "Ajax, Juventus, Inter, Barcelona, Milan, PSG ve Manchester United gibi dev kulüplerde oynadım.",
-        "2012'de İngiltere'ye 30 metreden attığım röveşata golüyle FIFA Puskás Ödülü'nü kazandım.",
-        "İsveç Milli Takımı tarihinin en golcü futbolcusuyum."
+        "2012 yılında İngiltere'ye 30 metreden attığım röveşata golüyle FIFA Puskás Ödülü'nü kazandım.",
+        "Inter, Barcelona, Milan, PSG ve Manchester United gibi Avrupa devlerinde forma giydim.",
+        "İsveç Milli Takımı tarihinin en golcü santrforuyum."
       ],
       "secenekler": [
         "Henrik Larsson",
         "Zlatan Ibrahimović",
-        "Freddie Ljungberg",
+        "Alexander Isak",
         "Erling Haaland"
       ],
       "dogru": "Zlatan Ibrahimović",
       "aciklama": "Zlatan Ibrahimović, akrobatik golleri ve özgüvenli karakteriyle 21. yüzyıl futboluna damga vurdu."
-    },
-    {
-      "id": "wd_103",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "2003-04 sezonunda namağlup şampiyon olan Arsenal'in 14 numaralı efsane golcüsüydüm.",
-        "Arsenal'in tüm zamanlardaki en golcü futbolcusuyum ve Barcelona ile Şampiyonlar Ligi kazandım.",
-        "Fransa ile 1998 Dünya Kupası ve Euro 2000 şampiyonlukları yaşadım."
-      ],
-      "secenekler": [
-        "David Trezeguet",
-        "Thierry Henry",
-        "Patrick Vieira",
-        "Dennis Bergkamp"
-      ],
-      "dogru": "Thierry Henry",
-      "aciklama": "Thierry Henry, 4 kez Premier Lig Altın Ayakkabı ödülünü kazanarak İngiltere futbol tarihine geçti."
     },
     {
       "id": "wd_104",
@@ -3685,18 +1814,18 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "1993'ten 2017'ye kadar 25 sezon boyunca sadece AS Roma forması giydim.",
+        "2017'de futbolu bırakana kadar 25 sezon boyunca sadece AS Roma forması giyen 10 numarayım.",
         "2006 yılında İtalya Milli Takımı ile FIFA Dünya Kupası'nı kazandım.",
-        "Roma taraftarı bana 'Il Capitano' ve 'Roma'nın Sekizinci Kralı' lakaplarını taktı."
+        "Taraftarların bana verdiği lakap 'Roma'nın Sekizinci Kralı' idi."
       ],
       "secenekler": [
         "Daniele De Rossi",
         "Francesco Totti",
         "Alessandro Del Piero",
-        "Roberto Baggio"
+        "Antonio Di Natale"
       ],
       "dogru": "Francesco Totti",
-      "aciklama": "Francesco Totti, Real Madrid'in dev tekliflerini reddedip tüm kariyerini çocukluk kulübü Roma'ya adadı."
+      "aciklama": "Francesco Totti, dev kulüplerin tekliflerini reddedip tüm kariyerini çocukluk kulübü Roma'ya adadı."
     },
     {
       "id": "wd_105",
@@ -3704,18 +1833,18 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "Parma'da parladım, 2001'de rekor kaleci bonservisiyle Juventus'a transfer oldum.",
-        "2006 Dünya Kupası'nı İtalya ile kazandım ama kariyerimde hiç Şampiyonlar Ligi kupası kaldıramadım.",
-        "Serie A tarihinde en fazla maça çıkan (657 maç) efsane İtalyan kaleciyim."
+        "Serie A tarihinde 657 maça çıkarak ligin en fazla forma giyen oyuncusu olan İtalyan kaleciyim.",
+        "2006 Dünya Kupası'nı İtalya ile kazandım ama Juventus ve PSG kariyerimde hiç Şampiyonlar Ligi alamadım.",
+        "10 Serie A şampiyonluğu ve 176 milli maçla kalecilik tarihine geçtim."
       ],
       "secenekler": [
-        "Dino Zoff",
+        "Gianluigi Donnarumma",
         "Gianluigi Buffon",
         "Francesco Toldo",
-        "Gianluigi Donnarumma"
+        "Samir Handanović"
       ],
       "dogru": "Gianluigi Buffon",
-      "aciklama": "Gianluigi Buffon, 10 Serie A şampiyonluğu ve 176 milli maçla futbol tarihinin en büyük kalecilerindendir."
+      "aciklama": "Gianluigi Buffon, 45 yaşına kadar üst düzey kalesini koruyarak futbol tarihinin en uzun soluklu efsanelerinden biri oldu."
     },
     {
       "id": "wd_106",
@@ -3724,14 +1853,14 @@
       "zorluk": 2,
       "ipuclari": [
         "2005 İstanbul finalinde 3-0'dan dönen Liverpool'un kaptanı ve ilk golün sahibiydim.",
-        "İngiltere Premier Lig'de 17 sezon Liverpool forması giymeme rağmen hiç Premier Lig şampiyonluğu yaşayamadım.",
-        "8 numaralı formam ve 30 metreden attığım sert şutlarla Anfield efsanesi oldum."
+        "17 sezon Liverpool forması giymeme rağmen hiç Premier Lig şampiyonluğu yaşayamadım.",
+        "8 numaralı formam ve uzaktan sert şutlarımla Anfield efsanesi oldum."
       ],
       "secenekler": [
         "Frank Lampard",
         "Steven Gerrard",
         "Paul Scholes",
-        "Jamie Carragher"
+        "Jordan Henderson"
       ],
       "dogru": "Steven Gerrard",
       "aciklama": "Steven Gerrard, 2005 Şampiyonlar Ligi ve 2006 FA Cup finallerindeki liderliğiyle Liverpool'un sembolü oldu."
@@ -3742,8 +1871,8 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "Marsilya'dan 2004'te Chelsea'ye transfer oldum ve 4 Premier Lig şampiyonluğu kazandım.",
-        "2012 Şampiyonlar Ligi finalinde Bayern Münih'e 88'de gol atıp son penaltıyı gole çevirdim.",
+        "2012 Şampiyonlar Ligi finalinde Bayern Münih'e 88. dakikada kafa golü atıp son penaltıyı gole çevirdim.",
+        "Chelsea formasıyla 4 Premier Lig şampiyonluğu ve iki kez Altın Ayakkabı kazandım.",
         "2013-14 arasında Türkiye'de Galatasaray forması giyen Fildişi Sahilli efsane golcüyüm."
       ],
       "secenekler": [
@@ -3761,7 +1890,7 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
-        "İspanya Milli Takımı'nın kaptanı olarak Euro 2008, 2010 Dünya Kupası ve Euro 2012 kupalarını kaldırdım.",
+        "İspanya Milli Takımı kaptanı olarak Euro 2008, 2010 Dünya Kupası ve Euro 2012 kupalarını kaldırdım.",
         "2010 Dünya Kupası finalinde Arjen Robben ile karşı karşıya kaldığımda yaptığım kurtarışla tarihe geçtim.",
         "Real Madrid taraftarının bana verdiği lakap 'San Iker' (Aziz Iker) idi."
       ],
@@ -3775,32 +1904,13 @@
       "aciklama": "Iker Casillas, Real Madrid ile 3 Şampiyonlar Ligi ve 5 LaLiga kazanarak kalecilik tarihine geçti."
     },
     {
-      "id": "wd_109",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
-      "ipuclari": [
-        "Brezilya ile 1994 ve 2002 Dünya Kupalarını kazandım; 2002'de 8 golle Gol Kralı oldum.",
-        "Kariyerimde iki kez Ballon d'Or ödülünü kazandım ve 1997'de ödülü alan en genç futbolcu oldum.",
-        "Patlayıcı hızım ve bitiriciliğimle tüm dünyada 'O Fenômeno' (Fenomen) olarak anılırım."
-      ],
-      "secenekler": [
-        "Romário",
-        "Ronaldo Nazário",
-        "Adriano",
-        "Rivaldo"
-      ],
-      "dogru": "Ronaldo Nazário",
-      "aciklama": "Ronaldo Nazário, geçirdiği ağır diz sakatlıklarına rağmen 2002 Dünya Kupası'nda muhteşem bir dönüş yaptı."
-    },
-    {
       "id": "wd_110",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 2,
       "ipuclari": [
         "2015 yılında Bayern Münih formasıyla Wolfsburg'a sadece 9 dakikada 5 gol atarak Guinness Rekorlar Kitabı'na girdim.",
-        "2020-21 sezonunda 41 gol atarak Gerd Müller'in Bundesliga rekorunu kırdım.",
+        "2020-21 sezonunda 41 gol atarak Bundesliga tek sezon gol rekorunu kırdım.",
         "Borussia Dortmund, Bayern Münih ve Barcelona formaları giyen Polonyalı gol makinesiyim."
       ],
       "secenekler": [
@@ -3816,7 +1926,7 @@
       "id": "wd_111",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 2,
+      "zorluk": 1,
       "ipuclari": [
         "Basel, Chelsea, Fiorentina ve Roma'da oynadıktan sonra 2017'de Liverpool'a transfer oldum.",
         "Liverpool'daki ilk sezonumda 32 golle Premier Lig Gol Kralı oldum.",
@@ -3832,51 +1942,13 @@
       "aciklama": "Mohamed Salah, Liverpool ile Şampiyonlar Ligi ve Premier Lig şampiyonluklarının baş mimarlarındandır."
     },
     {
-      "id": "wd_112",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "1970'lerde 'Total Futbol' devriminin sahadaki sembolü oldum ve 14 numaralı formayı ikonikleştirdim.",
-        "Ajax ile üst üste 3 Avrupa Şampiyon Kulüpler Kupası ve 3 kez Ballon d'Or kazandım.",
-        "Teknik direktör olarak Barcelona'da 'Rüya Takım'ı kurup modern pas oyununun temelini attım."
-      ],
-      "secenekler": [
-        "Marco van Basten",
-        "Johan Cruyff",
-        "Ruud Gullit",
-        "Frank Rijkaard"
-      ],
-      "dogru": "Johan Cruyff",
-      "aciklama": "Hollandalı dahi Johan Cruyff, hem futbolcu hem teknik direktör olarak modern futbol felsefesini değiştirdi."
-    },
-    {
-      "id": "wd_113",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "Futbolda modern 'libero' (hücuma katılan serbest savunmacı) rolünü icat eden Alman efsaneyim.",
-        "Hem 1974'te kaptan olarak hem de 1990'da teknik direktör olarak Dünya Kupası'nı kazandım.",
-        "Bayern Münih ile üst üste 3 Avrupa Kupası kaldırdım ve tüm dünyada 'Der Kaiser' (İmparator) lakabıyla anıldım."
-      ],
-      "secenekler": [
-        "Lothar Matthäus",
-        "Franz Beckenbauer",
-        "Gerd Müller",
-        "Karl-Heinz Rummenigge"
-      ],
-      "dogru": "Franz Beckenbauer",
-      "aciklama": "Franz Beckenbauer, savunma oyuncusu olarak iki kez Ballon d'Or (1972, 1976) kazanan tek futbolcudur."
-    },
-    {
       "id": "wd_114",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
       "zorluk": 3,
       "ipuclari": [
-        "Hem Barcelona (2009) hem de Inter (2010) ile arka arkaya iki sezonda iki farklı kulüpte üçleme (Treble) yapan tek futbolcuyum.",
-        "Kamerun Milli Takımı ile iki kez Afrika Uluslar Kupası ve 2000 Olimpiyat altın madalyası kazandım.",
+        "Hem Barcelona (2009) hem de Inter (2010) ile arka arkaya iki farklı kulüpte üçleme (Treble) yapan tek futbolcuyum.",
+        "4 kez Afrika'da Yılın Futbolcusu seçilen Kamerunlu santrforum.",
         "Türkiye'de Antalyaspor ve Konyaspor formaları da giydim."
       ],
       "secenekler": [
@@ -3886,26 +1958,7 @@
         "Vincent Aboubakar"
       ],
       "dogru": "Samuel Eto'o",
-      "aciklama": "Samuel Eto'o, 4 kez Afrika'da Yılın Futbolcusu seçilen ve 3 Şampiyonlar Ligi kazanan unutulmaz forvettir."
-    },
-    {
-      "id": "wd_115",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
-      "ipuclari": [
-        "1994 Dünya Kupası finalinde Brezilya'ya karşı kaçırdığım son penaltı kariyerimin en acı anı oldu.",
-        "İtalya'da Juventus, Milan ve Inter'in üçünde birden forma giydim.",
-        "Saç modelim nedeniyle 'İlahi At Kuyruğu' (Il Divin Codino) lakabıyla anılan 1993 Ballon d'Or sahibiyim."
-      ],
-      "secenekler": [
-        "Alessandro Del Piero",
-        "Roberto Baggio",
-        "Gianfranco Zola",
-        "Andrea Pirlo"
-      ],
-      "dogru": "Roberto Baggio",
-      "aciklama": "Roberto Baggio, üç farklı Dünya Kupası'nda gol atan tek İtalyan futbolcu olarak tarihe geçti."
+      "aciklama": "Samuel Eto'o, 3 Şampiyonlar Ligi şampiyonluğu ve Türkiye'deki golleriyle unutulmaz forvetler arasındadır."
     },
     {
       "id": "wd_116",
@@ -3913,9 +1966,9 @@
       "kategori": "Efsane Futbolcular",
       "zorluk": 3,
       "ipuclari": [
-        "Inter, Milan ve Juventus formalarının üçünde de oynayıp 'Regista' rolünün kitabını yazdım.",
-        "Milan ile 2 Şampiyonlar Ligi, İtalya ile 2006 Dünya Kupası kazandım.",
-        "Türkiye'de 2022-23 sezonunda Fatih Karagümrük'ün teknik direktörlüğünü yaptım."
+        "2022-23 sezonunda Türkiye'de Fatih Karagümrük'ün teknik direktörlüğünü yapan İtalyan futbol efsanesiyim.",
+        "Oyunculuğumda Inter, Milan ve Juventus'un üçünde de oynayıp 'Regista' rolünün kitabını yazdım.",
+        "İtalya ile 2006 Dünya Kupası'nı kazanan ve 'Maestro' lakabıyla anılan frikik ustasıyım."
       ],
       "secenekler": [
         "Gennaro Gattuso",
@@ -3930,9 +1983,9 @@
       "id": "wd_117",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 3,
+      "zorluk": 2,
       "ipuclari": [
-        "2007 yılında Milan formasıyla Şampiyonlar Ligi'ni ve Ballon d'Or ödülünü kazandım.",
+        "2007 yılında Milan formasıyla hem UEFA Şampiyonlar Ligi'ni hem de Ballon d'Or ödülünü kazandım.",
         "Messi ve Ronaldo'nun 10 yıllık Ballon d'Or hakimiyetinden önceki son ödül sahibiydim.",
         "2009 yazında Milan'dan Real Madrid'e transfer olan Brezilyalı oyun kurucuyum."
       ],
@@ -3943,64 +1996,1971 @@
         "Deco"
       ],
       "dogru": "Kaká",
-      "aciklama": "Kaká; Dünya Kupası (2002), Şampiyonlar Ligi (2007) ve Ballon d'Or (2007) üçlüsünün tamamını kazanan seçkin efsanelerdendir."
+      "aciklama": "Kaká, 2007'deki muhteşem Milan performansıyla Ballon d'Or kazanan son Brezilyalı futbolcudur."
     },
     {
-      "id": "wd_118",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
+      "id": "tr_131",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "2023-24 sezonunda Galatasaray formasıyla 25 gol atarak Süper Lig gol kralı olan Arjantinli santrfor kimdir?",
+      "secenekler": [
+        "Edin Džeko",
+        "Mauro Icardi",
+        "Rey Manaj",
+        "Mame Thiam"
+      ],
+      "dogru": "Mauro Icardi",
+      "aciklama": "Mauro Icardi, 2023-24 sezonunda 25 golle Edin Džeko'nun (21 gol) önünde Süper Lig gol kralı oldu."
+    },
+    {
+      "id": "tr_132",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "Eylül 2024'te Napoli'den kiralık olarak Galatasaray'a transfer olarak tüm dünyada büyük yankı uyandıran Nijeryalı yıldız santrfor kimdir?",
+      "secenekler": [
+        "Paul Onuachu",
+        "Victor Osimhen",
+        "Ademola Lookman",
+        "Kelechi Iheanacho"
+      ],
+      "dogru": "Victor Osimhen",
+      "aciklama": "Serie A'da şampiyonluk ve gol krallığı yaşayan Victor Osimhen, Eylül 2024'te Galatasaray forması giyerek Süper Lig tarihinin en ses getiren transferlerinden biri oldu."
+    },
+    {
+      "id": "tr_133",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "Ağustos 2024'te Atatürk Olimpiyat Stadyumu'nda oynanan Türkiye Süper Kupası maçında Galatasaray'ı 5-0 mağlup eden kulüp hangisidir?",
+      "secenekler": [
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Trabzonspor",
+        "Başakşehir"
+      ],
+      "dogru": "Beşiktaş",
+      "aciklama": "Giovanni van Bronckhorst yönetimindeki Beşiktaş; Immobile (2), Svensson, Rafa Silva ve Mustafa Hekimoğlu'nun golleriyle kupayı 5-0 kazandı."
+    },
+    {
+      "id": "tr_134",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "2022-23 sezonunda Fenerbahçe formasıyla 29 gol atarak Süper Lig gol kralı olan Ekvadorlu forvet kimdir?",
+      "secenekler": [
+        "Michy Batshuayi",
+        "Enner Valencia",
+        "Joshua King",
+        "João Pedro"
+      ],
+      "dogru": "Enner Valencia",
+      "aciklama": "Enner Valencia, 2022-23 sezonunda attığı 29 golle Fenerbahçe tarihinde bir sezonda en çok lig golü atan yabancı oyuncu oldu."
+    },
+    {
+      "id": "tr_135",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "2024 yazında Fenerbahçe'nin başına geçen ve Avrupa'nın en çok kupa kazanan hocalarından biri olan Portekizli teknik direktör kimdir?",
+      "secenekler": [
+        "Jorge Jesus",
+        "José Mourinho",
+        "Vítor Pereira",
+        "Fernando Santos"
+      ],
+      "dogru": "José Mourinho",
+      "aciklama": "José Mourinho, Haziran 2024'te Kadıköy'de binlerce taraftarın katıldığı törenle Fenerbahçe'ye imza attı."
+    },
+    {
+      "id": "tr_136",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "2023-24 Türkiye Kupası finalinde Trabzonspor'u 3-2 yenerek kupayı müzesine götüren kulüp hangisidir?",
+      "secenekler": [
+        "Galatasaray",
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Ankaragücü"
+      ],
+      "dogru": "Beşiktaş",
+      "aciklama": "Atatürk Olimpiyat Stadyumu'ndaki nefes kesen finalde Al-Musrati'nin 90+4. dakikadaki golüyle Beşiktaş 3-2 kazanıp 11. kez kupayı aldı."
+    },
+    {
+      "id": "tr_137",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 1,
+      "soru": "2022-23 Türkiye Kupası finalinde Başakşehir'i 2-0 mağlup ederek 9 yıllık kupa hasretini bitiren takım hangisidir?",
+      "secenekler": [
+        "Fenerbahçe",
+        "Beşiktaş",
+        "Trabzonspor",
+        "Sivasspor"
+      ],
+      "dogru": "Fenerbahçe",
+      "aciklama": "Jorge Jesus yönetimindeki Fenerbahçe, İzmir Gürsel Aksel Stadyumu'ndaki finalde Michy Batshuayi'nin iki golüyle kupayı kazandı."
+    },
+    {
+      "id": "tr_138",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2019-20 sezonunda Trabzonspor formasıyla 24 gol atarak Süper Lig gol kralı olan Norveçli santrfor kimdir?",
+      "secenekler": [
+        "Andreas Cornelius",
+        "Alexander Sørloth",
+        "Erling Haaland",
+        "Joshua King"
+      ],
+      "dogru": "Alexander Sørloth",
+      "aciklama": "Alexander Sørloth, Trabzonspor'daki tek sezonunda ligde 24, tüm kulvarlarda 33 gol atarak büyük iz bıraktı."
+    },
+    {
+      "id": "tr_139",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2017-18 sezonunda Galatasaray formasıyla 29 gol atıp Süper Lig gol kralı olan ve 'Aslan yürüyüşü' gol sevinciyle tanınan Fransız forvet kimdir?",
+      "secenekler": [
+        "Bafétimbi Gomis",
+        "Mbaye Diagne",
+        "Radamel Falcao",
+        "Moussa Sow"
+      ],
+      "dogru": "Bafétimbi Gomis",
+      "aciklama": "Bafétimbi Gomis, 2017-18'de 29 golle şampiyonluğun baş mimarı oldu ve Alex'in 28 gollük yabancı gol rekorunu o dönem kırmıştı."
+    },
+    {
+      "id": "tr_140",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2013-14 sezonunda Nisan ayında şampiyonluğunu ilan ederek Süper Lig tarihinin en erken şampiyonluklarından birine imza atan Fenerbahçe'nin teknik direktörü kimdi?",
+      "secenekler": [
+        "Aykut Kocaman",
+        "Ersun Yanal",
+        "İsmail Kartal",
+        "Vítor Pereira"
+      ],
+      "dogru": "Ersun Yanal",
+      "aciklama": "Ersun Yanal yönetimindeki Fenerbahçe, 27 Nisan 2014'te Çaykur Rizespor beraberliğiyle bitime 3 hafta kala şampiyon oldu."
+    },
+    {
+      "id": "tr_141",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2014-15 sezonunda Galatasaray'a Süper Lig, Türkiye Kupası ve Süper Kupa olmak üzere üç kupayı birden kazandıran ve kulübe 4. yıldızı taktıran teknik direktör kimdir?",
+      "secenekler": [
+        "Fatih Terim",
+        "Hamza Hamzaoğlu",
+        "Roberto Mancini",
+        "Cesare Prandelli"
+      ],
+      "dogru": "Hamza Hamzaoğlu",
+      "aciklama": "Hamza Hamzaoğlu, sezon ortasında devraldığı Galatasaray ile 20. lig şampiyonluğunu kazanarak 4. yıldızı taktı."
+    },
+    {
+      "id": "tr_142",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2015-16 ve 2016-17 sezonlarında Beşiktaş'ı üst üste iki kez Süper Lig şampiyonu yapan teknik direktör kimdir?",
+      "secenekler": [
+        "Slaven Bilić",
+        "Şenol Güneş",
+        "Sergen Yalçın",
+        "Samet Aybaba"
+      ],
+      "dogru": "Şenol Güneş",
+      "aciklama": "Şenol Güneş yönetimindeki Beşiktaş, hücum futboluyla üst üste iki şampiyonluk kazanarak 3. yıldızı armasına ekledi."
+    },
+    {
+      "id": "tr_143",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2020-21 sezonunda Hatayspor formasıyla 22 gol atarak Süper Lig gol kralı olan Gabonlu santrfor kimdir?",
+      "secenekler": [
+        "Mame Diouf",
+        "Aaron Boupendza",
+        "Cyle Larin",
+        "Vincent Aboubakar"
+      ],
+      "dogru": "Aaron Boupendza",
+      "aciklama": "Hatayspor'un Süper Lig'deki ilk sezonunda parlayan Aaron Boupendza, 22 golle gol krallığı tacını taktı."
+    },
+    {
+      "id": "tr_144",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2021-22 sezonunda Kasımpaşa formasıyla 20 gol atarak Süper Lig gol kralı olan Türk santrfor kimdir?",
+      "secenekler": [
+        "Umut Bozok",
+        "Ayoub El Kaabi",
+        "Mario Balotelli",
+        "Andreas Cornelius"
+      ],
+      "dogru": "Umut Bozok",
+      "aciklama": "Umut Bozok, Kasımpaşa formasıyla attığı 20 golle Burak Yılmaz'dan sonra Süper Lig'de gol kralı olan ilk Türk futbolcu oldu."
+    },
+    {
+      "id": "tr_145",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2023-24 sezonunda Galatasaray formasıyla Süper Lig'de 16 asist yaparak sezonun asist kralı olan Belçikalı yıldız kimdir?",
+      "secenekler": [
+        "Kerem Aktürkoğlu",
+        "Dries Mertens",
+        "Dušan Tadić",
+        "Sebastian Szymański"
+      ],
+      "dogru": "Dries Mertens",
+      "aciklama": "Napoli efsanesi Dries Mertens, 37 yaşında Galatasaray ile şampiyonluk yaşarken 16 asistle ligin asist kralı oldu."
+    },
+    {
+      "id": "tr_146",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2020-21 sezonunda Beşiktaş formasıyla 17 asist yaparak Süper Lig asist kralı olan ve çifte kupada başrol oynayan Cezayirli kanat oyuncusu kimdir?",
+      "secenekler": [
+        "Sofiane Feghouli",
+        "Rachid Ghezzal",
+        "Yacine Brahimi",
+        "Islam Slimani"
+      ],
+      "dogru": "Rachid Ghezzal",
+      "aciklama": "Leicester City'den gelen Rachid Ghezzal, 8 gol ve 17 asistle Beşiktaş'ın 2020-21 şampiyonluğunun mimarlarından oldu."
+    },
+    {
+      "id": "tr_147",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2024 yazında Fenerbahçe'den İngiltere Premier Lig ekibi Brighton'a 30 milyon Euro bonservisle transfer olan milli sol bek kimdir?",
+      "secenekler": [
+        "Rıdvan Yılmaz",
+        "Ferdi Kadıoğlu",
+        "Mert Müldür",
+        "Eren Elmalı"
+      ],
+      "dogru": "Ferdi Kadıoğlu",
+      "aciklama": "Ferdi Kadıoğlu, Euro 2024'teki harika performansının ardından Süper Lig tarihinin en yüksek bedelli satışlarından biriyle Premier Lig'e gitti."
+    },
+    {
+      "id": "tr_148",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "Eylül 2024'te Galatasaray'dan Portekiz devi Benfica'ya transfer olan milli kanat oyuncumuz kimdir?",
+      "secenekler": [
+        "Barış Alper Yılmaz",
+        "Kerem Aktürkoğlu",
+        "Yunus Akgün",
+        "Cengiz Ünder"
+      ],
+      "dogru": "Kerem Aktürkoğlu",
+      "aciklama": "Kerem Aktürkoğlu, Benfica'daki ilk maçlarında gol ve asist serisi yakalayarak Portekiz basınında büyük övgü topladı."
+    },
+    {
+      "id": "tr_149",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "Süper Lig tarihinde bir maçta ceza sahası içinden ve dışından attığı ikonik röveşata golleriyle hafızalara kazınan Senegalli Fenerbahçe golcüsü kimdir?",
+      "secenekler": [
+        "Mamadou Niang",
+        "Moussa Sow",
+        "Papiss Cissé",
+        "Demba Ba"
+      ],
+      "dogru": "Moussa Sow",
+      "aciklama": "Moussa Sow; Galatasaray, Manchester United ve Rizespor maçları dahil kariyerinde çok sayıda akrobatik röveşata golü kaydetti."
+    },
+    {
+      "id": "tr_150",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 2,
+      "soru": "2021-22 sezonunda Adana Demirspor formasıyla Göztepe'ye tek maçta 5 gol atan ve rabona golüyle FIFA Puskás Ödülü'ne aday gösterilen İtalyan golcü kimdir?",
+      "secenekler": [
+        "Ciro Immobile",
+        "Mario Balotelli",
+        "Stefano Okaka",
+        "Fabio Borini"
+      ],
+      "dogru": "Mario Balotelli",
+      "aciklama": "Mario Balotelli, sezonun son haftasında Göztepe'ye 5 gol birden atıp üst üste çalımlar sonrası attığı rabona golüyle dünyayı salladı."
+    },
+    {
+      "id": "tr_151",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
       "zorluk": 3,
-      "ipuclari": [
-        "Ajax, Inter ve Arsenal formaları giydim; 1998 Dünya Kupası'nda Arjantin'e attığım top kontrolü ve gol efsaneleşti.",
-        "Uçak korkum nedeniyle birçok Avrupa deplasman maçına trenle veya arabayla gitmek zorunda kaldım.",
-        "İngiltere'de bana 'Uçmayan Hollandalı' (Non-Flying Dutchman) lakabı takıldı."
-      ],
+      "soru": "2014-15 sezonunda Bursaspor formasıyla 22 gol atarak Süper Lig gol kralı olan Brezilyalı santrfor kimdir?",
       "secenekler": [
-        "Robin van Persie",
-        "Dennis Bergkamp",
-        "Marc Overmars",
-        "Ruud van Nistelrooy"
+        "Bobô",
+        "Fernandão",
+        "Marcio Nobre",
+        "Vágner Love"
       ],
-      "dogru": "Dennis Bergkamp",
-      "aciklama": "Dennis Bergkamp, eşsiz ilk dokunuşu ve 2002'de Newcastle'a attığı dönüş golüyle Premier Lig tarihine geçti."
+      "dogru": "Fernandão",
+      "aciklama": "Bursaspor'da gol kralı olduktan sonra Fenerbahçe'ye transfer olan Fernandão, hava toplarındaki gücüyle tanınıyordu."
     },
     {
-      "id": "wd_119",
-      "tip": "ben_kimim",
-      "kategori": "Efsane Futbolcular",
-      "zorluk": 4,
-      "ipuclari": [
-        "1988 Avrupa Şampiyonası finalinde Sovyetler Birliği'ne çok dar açıdan attığım vole golü futbol tarihine geçti.",
-        "Milan formasıyla 3 kez Ballon d'Or kazandım.",
-        "Ağır ayak bileği sakatlıkları yüzünden henüz 28 yaşındayken aktif sahalara veda etmek zorunda kaldım."
-      ],
+      "id": "tr_152",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2016-17 sezonunda Alanyaspor formasıyla 23 gol atarak Süper Lig gol kralı olan Brezilyalı golcü kimdir?",
       "secenekler": [
-        "Ruud Gullit",
-        "Marco van Basten",
-        "Frank Rijkaard",
-        "Patrick Kluivert"
+        "Anderson Talisca",
+        "Vágner Love",
+        "Welliton",
+        "Fernandão"
       ],
-      "dogru": "Marco van Basten",
-      "aciklama": "Marco van Basten, kısa süren kariyerine rağmen tüm zamanların en komple santrforlarından biri kabul edilir."
+      "dogru": "Vágner Love",
+      "aciklama": "Alanyaspor'un Süper Lig'deki ilk sezonunda 23 gol atan Vágner Love, daha sonra Beşiktaş forması da giydi."
     },
     {
-      "id": "wd_120",
+      "id": "tr_153",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2013-14 sezonunda Sivasspor formasıyla 17 gol atarak Süper Lig gol kralı olan Faslı kanat oyuncusu kimdir?",
+      "secenekler": [
+        "Nordin Amrabat",
+        "Aatif Chahechouhe",
+        "Younès Belhanda",
+        "Nabil Dirar"
+      ],
+      "dogru": "Aatif Chahechouhe",
+      "aciklama": "Roberto Carlos yönetimindeki Sivasspor'da parlayan Aatif Chahechouhe, 17 golle ligin zirvesine çıktı."
+    },
+    {
+      "id": "tr_154",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2011-12 sezonunda Trabzonspor formasıyla 33 gol atarak 2005 sonrası dönemde bir Süper Lig sezonunda en fazla gol atan Türk futbolcu olan isim kimdir?",
+      "secenekler": [
+        "Umut Bulut",
+        "Burak Yılmaz",
+        "Cenk Tosun",
+        "Semih Şentürk"
+      ],
+      "dogru": "Burak Yılmaz",
+      "aciklama": "Burak Yılmaz, 2011-12'de Trabzonspor'da 33 gol, hemen ertesi sezon 2012-13'te ise Galatasaray'da 24 golle üst üste iki kez gol kralı oldu."
+    },
+    {
+      "id": "tr_155",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2008-09 sezonunda 20 golle Süper Lig gol kralı olarak Çek futbolunun Galatasaray'daki en unutulmaz golcülerinden biri olan yıldız kimdir?",
+      "secenekler": [
+        "Jan Koller",
+        "Milan Baroš",
+        "Tomáš Necid",
+        "David Lafata"
+      ],
+      "dogru": "Milan Baroš",
+      "aciklama": "Euro 2004'ün gol kralı Milan Baroš, Galatasaray'daki ilk sezonunda 20 golle Süper Lig gol krallığına ulaştı."
+    },
+    {
+      "id": "tr_156",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 3,
+      "soru": "2024 Ocak ayında Galatasaray'dan Bayern Münih'e 30 milyon Euro sabit bonservisle transfer olan Fransız sağ bek kimdir?",
+      "secenekler": [
+        "Léo Dubois",
+        "Sacha Boey",
+        "Valentin Rosier",
+        "Bright Osayi-Samuel"
+      ],
+      "dogru": "Sacha Boey",
+      "aciklama": "Sacha Boey'in Bayern Münih'e transferi, o dönem Süper Lig tarihinin en yüksek bonservisli satış rekorunu kırdı."
+    },
+    {
+      "id": "tr_157",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 4,
+      "soru": "2011 yılında Türkiye'ye geldikten sonra hem Başakşehir hem de Trabzonspor'da Süper Lig şampiyonluğu yaşayıp lig tarihinin en çok asist yapan yabancılarından biri olan Bosnalı kanat oyuncusu kimdir?",
+      "secenekler": [
+        "Miralem Pjanić",
+        "Edin Višća",
+        "Senijad Ibričić",
+        "Haris Hajradinović"
+      ],
+      "dogru": "Edin Višća",
+      "aciklama": "Başakşehir'de yıllarca asist krallıkları yaşayan Edin Višća, 2021-22'de Trabzonspor'la da şampiyonluk sevinci yaşadı."
+    },
+    {
+      "id": "tr_158",
+      "tip": "coktan_secmeli",
+      "kategori": "Süper Lig & Türk Futbolu",
+      "zorluk": 4,
+      "soru": "2007-08 Türkiye Kupası finalinde Gençlerbirliği'ni penaltılarla 11-10 yenerek tarihindeki tek Türkiye Kupası'nı kazanan kulüp hangisidir?",
+      "secenekler": [
+        "Eskişehirspor",
+        "Kayserispor",
+        "Bursaspor",
+        "Gaziantepspor"
+      ],
+      "dogru": "Kayserispor",
+      "aciklama": "Tolunay Kafkas yönetimindeki Kayserispor, Bursa'daki tarihi penaltı serisinde kaleci Ivankov'un hem gol atıp hem kurtarış yapmasıyla kupayı aldı."
+    },
+    {
+      "id": "tr_159",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 1,
+      "soru": "Eylül 2023'te A Milli Futbol Takımı teknik direktörlüğüne getirilip Türkiye'yi Euro 2024 çeyrek finaline taşıyan İtalyan teknik adam kimdir?",
+      "secenekler": [
+        "Andrea Pirlo",
+        "Vincenzo Montella",
+        "Stefan Kuntz",
+        "Francesco Farioli"
+      ],
+      "dogru": "Vincenzo Montella",
+      "aciklama": "Adana Demirspor'daki başarılı döneminin ardından Milli Takım'ın başına geçen Montella, Euro 2024 elemelerinde grubu lider tamamladı."
+    },
+    {
+      "id": "tr_160",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 1,
+      "soru": "Euro 2024 son 16 turunda Avusturya'ya karşı 90+4. dakikada Christoph Baumgartner'in kafa vuruşunu mucizevi biçimde çıkararak çeyrek finali getiren kalecimiz kimdir?",
+      "secenekler": [
+        "Uğurcan Çakır",
+        "Mert Günok",
+        "Altay Bayındır",
+        "Doğan Alemdar"
+      ],
+      "dogru": "Mert Günok",
+      "aciklama": "Mert Günok'un 90+4'teki refleks kurtarışı, Avrupa basını tarafından turnuvanın en iyi kurtarışı seçildi."
+    },
+    {
+      "id": "tr_161",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 1,
+      "soru": "Euro 2024 açılış maçımızda Gürcistan'ı 3-1 yenerken müthiş bir vole golüyle perdeyi açan sağ bekimiz kimdir?",
+      "secenekler": [
+        "Zeki Çelik",
+        "Mert Müldür",
+        "Ferdi Kadıoğlu",
+        "Kaan Ayhan"
+      ],
+      "dogru": "Mert Müldür",
+      "aciklama": "Mert Müldür'ün 25. dakikadaki nefis volesi, UEFA taraftar oylamasında Euro 2024'ün en güzel gollerinden biri seçildi."
+    },
+    {
+      "id": "tr_162",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Euro 2024 grup aşamasının son maçında Çekya'yı 2-1 mağlup edip son 16'ya kaldığımız karşılaşmada 90+4. dakikadaki galibiyet golünü kim attı?",
+      "secenekler": [
+        "Barış Alper Yılmaz",
+        "Cenk Tosun",
+        "Kerem Aktürkoğlu",
+        "Orkun Kökçü"
+      ],
+      "dogru": "Cenk Tosun",
+      "aciklama": "Hakan Çalhanoğlu'nun golüyle öne geçtiğimiz maçta 1-1'in ardından Cenk Tosun 90+4'te galibiyeti getirdi."
+    },
+    {
+      "id": "tr_163",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Haziran 2019'da Konya'da son Dünya Şampiyonu Fransa'yı 2-0 mağlup ettiğimiz tarihi Euro 2020 eleme maçında gollerimizi hangi iki oyuncu attı?",
+      "secenekler": [
+        "Burak Yılmaz ve Hakan Çalhanoğlu",
+        "Kaan Ayhan ve Cengiz Ünder",
+        "Merih Demiral ve Yusuf Yazıcı",
+        "Çağlar Söyüncü ve İrfan Can Kahveci"
+      ],
+      "dogru": "Kaan Ayhan ve Cengiz Ünder",
+      "aciklama": "Şenol Güneş yönetimindeki Milli Takım, Mbappe ve Griezmann'lı Fransa'ya isabetli şut bile çektirmeden 2-0 kazandı."
+    },
+    {
+      "id": "tr_164",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Mart 2021'de İstanbul'da Hollanda'yı 4-2 mağlup ettiğimiz Dünya Kupası eleme maçında hat-trick yapan kaptanımız kimdir?",
+      "secenekler": [
+        "Cenk Tosun",
+        "Burak Yılmaz",
+        "Hakan Çalhanoğlu",
+        "Ozan Tufan"
+      ],
+      "dogru": "Burak Yılmaz",
+      "aciklama": "Burak Yılmaz biri frikikten olmak üzere 3 gol atarken diğer golümüzü Hakan Çalhanoğlu kaydetti."
+    },
+    {
+      "id": "tr_165",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Ekim 2023'te Vincenzo Montella'nın Milli Takım'daki ilk maçında Hırvatistan'ı deplasmanda 1-0 yendiğimiz golü hangi oyuncu aşırtma vuruşla attı?",
+      "secenekler": [
+        "Kerem Aktürkoğlu",
+        "Barış Alper Yılmaz",
+        "Yunus Akgün",
+        "Kenan Yıldız"
+      ],
+      "dogru": "Barış Alper Yılmaz",
+      "aciklama": "Osijek'te Salih Özcan'ın uzun pasında kaleci Livaković'in üzerinden nefis bir aşırtma atan Barış Alper, gruba damga vurdu."
+    },
+    {
+      "id": "tr_166",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Kasım 2023'te Berlin'de Almanya'yı 3-2 mağlup ettiğimiz özel maçta ilk kez A Milli formayla ilk 11'de çıkıp muhteşem bir gol atan genç yıldızımız kimdir?",
+      "secenekler": [
+        "Arda Güler",
+        "Kenan Yıldız",
+        "Semih Kılıçsoy",
+        "Can Uzun"
+      ],
+      "dogru": "Kenan Yıldız",
+      "aciklama": "Ferdi Kadıoğlu, Kenan Yıldız ve Yusuf Sarı'nın golleriyle Türkiye, 72 yıl sonra Almanya'yı deplasmanda mağlup etti."
+    },
+    {
+      "id": "tr_167",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 2,
+      "soru": "Euro 2024'te Gürcistan'ı 3-1 yendiğimiz maçın 90+7. dakikasında boş kaleye koşarak üçüncü golümüzü atan oyuncu kimdir?",
+      "secenekler": [
+        "Yunus Akgün",
+        "Kerem Aktürkoğlu",
+        "Barış Alper Yılmaz",
+        "Orkun Kökçü"
+      ],
+      "dogru": "Kerem Aktürkoğlu",
+      "aciklama": "Gürcistan kalecisi Mamardashvili'nin korner için ileri çıktığı pozisyonda Kerem Aktürkoğlu topu kapıp skoru 3-1'e getirdi."
+    },
+    {
+      "id": "tr_168",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 3,
+      "soru": "Euro 2016 grup aşamasında Türkiye'nin Çek Cumhuriyeti'ni 2-0 yenerek turnuvadaki tek galibiyetini aldığı maçta gollerimizi kimler attı?",
+      "secenekler": [
+        "Arda Turan ve Hakan Çalhanoğlu",
+        "Burak Yılmaz ve Ozan Tufan",
+        "Cenk Tosun ve Emre Mor",
+        "Selçuk İnan ve Volkan Şen"
+      ],
+      "dogru": "Burak Yılmaz ve Ozan Tufan",
+      "aciklama": "Emre Mor'un asistinde Burak Yılmaz perdeyi açtı, Ozan Tufan ise 65. dakikada sert vuruşla skoru 2-0 yaptı."
+    },
+    {
+      "id": "tr_169",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 3,
+      "soru": "Euro 2020 (2021) turnuvasında Türkiye A Milli Takımı'nın tüm turnuva boyunca attığı tek golü İsviçre'ye hangi futbolcu kaydetti?",
+      "secenekler": [
+        "Burak Yılmaz",
+        "İrfan Can Kahveci",
+        "Hakan Çalhanoğlu",
+        "Cengiz Ünder"
+      ],
+      "dogru": "İrfan Can Kahveci",
+      "aciklama": "Bakü'de İsviçre'ye 3-1 kaybettiğimiz maçta İrfan Can Kahveci'nin ceza sahası dışından sol ayağıyla attığı gol turnuvadaki tek golümüz oldu."
+    },
+    {
+      "id": "tr_170",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 3,
+      "soru": "Mart 2021'de İspanya'nın Malaga şehrinde Norveç'i 3-0 mağlup ettiğimiz maçta iki gol birden atan orta saha oyuncumuz kimdir?",
+      "secenekler": [
+        "Hakan Çalhanoğlu",
+        "Ozan Tufan",
+        "Yusuf Yazıcı",
+        "Okay Yokuşlu"
+      ],
+      "dogru": "Ozan Tufan",
+      "aciklama": "Ozan Tufan'ın iki golü ve Çağlar Söyüncü'nün kafa golüyle Türkiye, Haaland'lı Norveç'i 3-0 mağlup etti."
+    },
+    {
+      "id": "tr_171",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 3,
+      "soru": "A Milli Takım tarihinde 31 golle Hakan Şükür'ün (51) ardından tüm zamanların en çok gol atan ikinci futbolcusu kimdir?",
+      "secenekler": [
+        "Tuncay Şanlı",
+        "Burak Yılmaz",
+        "Cenk Tosun",
+        "Arda Turan"
+      ],
+      "dogru": "Burak Yılmaz",
+      "aciklama": "Burak Yılmaz 77 milli maçta attığı 31 golle Tuncay Şanlı (22) ve Lefter'i (21) geride bırakarak ikinci sırada yer alır."
+    },
+    {
+      "id": "tr_172",
+      "tip": "coktan_secmeli",
+      "kategori": "Milli Takım",
+      "zorluk": 4,
+      "soru": "Euro 2024 son 16 turunda Merih Demiral'ın Avusturya ağlarına 57. saniyede gönderdiği gol, Avrupa Şampiyonası tarihinde hangi unvanı aldı?",
+      "secenekler": [
+        "Turnuvanın ilk golü",
+        "Eleme turları tarihinin en hızlı golü",
+        "En uzak mesafeli kafa golü",
+        "En genç stoper golü"
+      ],
+      "dogru": "Eleme turları tarihinin en hızlı golü",
+      "aciklama": "Merih Demiral'ın 57. saniyedeki golü, Avrupa Şampiyonası eleme aşamalarında atılan en erken gol olarak tarihe geçti."
+    },
+    {
+      "id": "tr_173",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 1,
+      "soru": "Galatasaray, Ekim 2023'te Old Trafford'da Manchester United'ı 3-2 mağlup ettiği Şampiyonlar Ligi maçında 81. dakikada galibiyet golünü hangi golcüsüyle buldu?",
+      "secenekler": [
+        "Wilfried Zaha",
+        "Mauro Icardi",
+        "Kerem Aktürkoğlu",
+        "Dries Mertens"
+      ],
+      "dogru": "Mauro Icardi",
+      "aciklama": "Penaltı kaçırdıktan sadece birkaç dakika sonra kaleci Onana'nın üzerinden zarif bir aşırtma atan Mauro Icardi tarihi galibiyeti getirdi."
+    },
+    {
+      "id": "tr_174",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Beşiktaş, Kasım 2016'da Vodafone Park'ta oynanan Şampiyonlar Ligi maçında ilk yarısını 3-0 geride kapattığı karşılaşmada hangi Portekiz ekibine karşı 3-3'lük tarihi geri dönüş yaptı?",
+      "secenekler": [
+        "Porto",
+        "Benfica",
+        "Sporting Lizbon",
+        "Braga"
+      ],
+      "dogru": "Benfica",
+      "aciklama": "Cenk Tosun'un şık volesi, Quaresma'nın penaltısı ve 89'da Aboubakar'ın golüyle Beşiktaş 3-0'dan 3-3'e döndü."
+    },
+    {
+      "id": "tr_175",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Beşiktaş, 2014-15 UEFA Avrupa Ligi son 32 turunda Atatürk Olimpiyat Stadyumu'nda penaltılarla hangi İngiliz devini eledi?",
+      "secenekler": [
+        "Arsenal",
+        "Liverpool",
+        "Tottenham",
+        "Chelsea"
+      ],
+      "dogru": "Liverpool",
+      "aciklama": "Tolgay Arslan'ın harika golüyle maçı uzatmalara götüren Beşiktaş, Lovren'in kaçırdığı son penaltıyla Liverpool'u saf dışı bıraktı."
+    },
+    {
+      "id": "tr_176",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Galatasaray, 2012-13 Şampiyonlar Ligi çeyrek final rövanşında İstanbul'da Real Madrid'i 3-2 mağlup ederken unutulmaz bir topuk golü atan Fildişi Sahilli yıldız kimdi?",
+      "secenekler": [
+        "Emmanuel Eboué",
+        "Didier Drogba",
+        "Wesley Sneijder",
+        "Burak Yılmaz"
+      ],
+      "dogru": "Didier Drogba",
+      "aciklama": "Eboué ve Sneijder'in gollerinin ardından Didier Drogba'nın şık topuk golü Türk Telekom Arena'yı ayağa kaldırdı."
+    },
+    {
+      "id": "tr_177",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "Kasım 2024'te Rams Park'ta Tottenham'ı 3-2 mağlup eden Galatasaray'da iki gol birden kaydeden Nijeryalı santrfor kimdi?",
+      "secenekler": [
+        "Mauro Icardi",
+        "Victor Osimhen",
+        "Michy Batshuayi",
+        "Yunus Akgün"
+      ],
+      "dogru": "Victor Osimhen",
+      "aciklama": "Yunus Akgün'ün uzaktan enfes golüyle başlayan gecede Victor Osimhen iki gol atarak Tottenham karşısında zaferi getirdi."
+    },
+    {
+      "id": "tr_178",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "Beşiktaş, Kasım 2009'da Old Trafford'da Manchester United'ı 1-0 mağlup ederek rakibinin 23 maçlık iç saha yenilmezliğini bitirirken golü hangi Şilili oyuncu attı?",
+      "secenekler": [
+        "Matías Delgado",
+        "Rodrigo Tello",
+        "Fabian Ernst",
+        "Filip Hološko"
+      ],
+      "dogru": "Rodrigo Tello",
+      "aciklama": "Rodrigo Tello'nun 20. dakikada ceza sahası dışından attığı şut ve kaleci Rüştü Reçber'in kurtarışlarıyla Beşiktaş unutulmaz bir zafer kazandı."
+    },
+    {
+      "id": "tr_179",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "Kasım 2020'de İstanbul Başakşehir'in Şampiyonlar Ligi'nde Manchester United'ı 2-1 mağlup ettiği maçta gollerimizi hangi iki oyuncu attı?",
+      "secenekler": [
+        "İrfan Can Kahveci ve Enzo Crivelli",
+        "Demba Ba ve Edin Višća",
+        "Deniz Türüç ve Giuliano",
+        "Berkay Özcan ve Chadli"
+      ],
+      "dogru": "Demba Ba ve Edin Višća",
+      "aciklama": "Demba Ba'nın orta sahadan tek başına giderek attığı gol ve Edin Višća'nın vuruşuyla Başakşehir tarihindeki ilk ŞL galibiyetini aldı."
+    },
+    {
+      "id": "tr_180",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "Fenerbahçe, 2023-24 UEFA Avrupa Konferans Ligi çeyrek finalinde penaltılar sonucunda elendiği ve turnuvayı şampiyon tamamlayan Yunan ekibi hangisidir?",
+      "secenekler": [
+        "Panathinaikos",
+        "Olympiakos",
+        "PAOK",
+        "AEK Atina"
+      ],
+      "dogru": "Olympiakos",
+      "aciklama": "Kadıköy'de penaltılarda gülen Olympiakos, sonrasında Aston Villa ve Fiorentina'yı geçerek Avrupa kupası kazanan ilk Yunan kulübü oldu."
+    },
+    {
+      "id": "wd_121",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 1,
+      "soru": "2024 UEFA Şampiyonlar Ligi finalinde Wembley Stadyumu'nda Borussia Dortmund'u 2-0 yenerek 15. kez kupayı kazanan kulüp hangisidir?",
+      "secenekler": [
+        "Bayern Münih",
+        "Real Madrid",
+        "Manchester City",
+        "Barcelona"
+      ],
+      "dogru": "Real Madrid",
+      "aciklama": "Dani Carvajal ve Vinícius Júnior'un golleriyle kazanan Real Madrid, 15. Şampiyonlar Ligi kupasını müzesine götürdü."
+    },
+    {
+      "id": "wd_122",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2021 UEFA Şampiyonlar Ligi finalinde Manchester City'yi 1-0 mağlup edip Chelsea'ye ikinci kupasını getiren golü hangi Alman oyuncu attı?",
+      "secenekler": [
+        "Timo Werner",
+        "Kai Havertz",
+        "Antonio Rüdiger",
+        "Mason Mount"
+      ],
+      "dogru": "Kai Havertz",
+      "aciklama": "Porto'daki finalde Mason Mount'ın ara pasında kaleci Ederson'u geçen Kai Havertz, Thomas Tuchel'in Chelsea'sine kupayı kazandırdı."
+    },
+    {
+      "id": "wd_123",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2022 Şampiyonlar Ligi yarı final rövanşında Real Madrid'in Manchester City karşısında 90. ve 90+1. dakikalarda bulduğu iki golle maçı uzatmalara taşıyan Brezilyalı oyuncusu kimdi?",
+      "secenekler": [
+        "Vinícius Júnior",
+        "Rodrygo",
+        "Éder Militão",
+        "Casemiro"
+      ],
+      "dogru": "Rodrygo",
+      "aciklama": "Rodrygo'nun 90 saniyede attığı iki golün ardından uzatmalarda Karim Benzema'nın penaltısı Real Madrid'i finale çıkardı."
+    },
+    {
+      "id": "wd_124",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2019 Şampiyonlar Ligi yarı final rövanşında Ajax'a deplasmanda ikinci yarıda hat-trick yaparak Tottenham'ı 90+6'da finale taşıyan Brezilyalı oyuncu kimdir?",
+      "secenekler": [
+        "Son Heung-min",
+        "Lucas Moura",
+        "Harry Kane",
+        "Dele Alli"
+      ],
+      "dogru": "Lucas Moura",
+      "aciklama": "İlk yarıyı 2-0 geride kapatan Tottenham, Lucas Moura'nın 55, 59 ve 90+6'daki golleriyle 3-2 kazanıp finale yükseldi."
+    },
+    {
+      "id": "wd_125",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 2,
+      "soru": "2022 Şampiyonlar Ligi finalinde Liverpool'u 1-0 yenen Real Madrid'in tek golünü Vinícius Júnior atarken, tam 9 kurtarışla maçın adamı seçilen Belçikalı kaleci kimdir?",
+      "secenekler": [
+        "Keylor Navas",
+        "Thibaut Courtois",
+        "Andriy Lunin",
+        "Simon Mignolet"
+      ],
+      "dogru": "Thibaut Courtois",
+      "aciklama": "Paris'teki finalde Salah ve Mané'nin şutlarına geçit vermeyen Thibaut Courtois, finaller tarihinin en iyi kaleci performanslarından birini sergiledi."
+    },
+    {
+      "id": "wd_126",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "2013 yılında Wembley'de oynanan ilk tümü Alman UEFA Şampiyonlar Ligi finalinde Borussia Dortmund'a 89. dakikada galibiyet golünü atan Bayern Münih yıldızı kimdir?",
+      "secenekler": [
+        "Franck Ribéry",
+        "Arjen Robben",
+        "Mario Mandžukić",
+        "Thomas Müller"
+      ],
+      "dogru": "Arjen Robben",
+      "aciklama": "Arjen Robben, 89. dakikada Ribéry'nin topuk pasında golü atarak Bayern Münih'e 2-1'lik zaferi ve üçlemeyi getirdi."
+    },
+    {
+      "id": "wd_127",
+      "tip": "coktan_secmeli",
+      "kategori": "Avrupa Geceleri",
+      "zorluk": 3,
+      "soru": "2021 UEFA Avrupa Ligi finalinde Manchester United ile 1-1 berabere kalıp 11-10 biten tarihi penaltı serisinde kaleci David de Gea'nın penaltısını kurtararak kupayı alan İspanyol kulübü hangisidir?",
+      "secenekler": [
+        "Sevilla",
+        "Villarreal",
+        "Real Betis",
+        "Athletic Bilbao"
+      ],
+      "dogru": "Villarreal",
+      "aciklama": "Unai Emery yönetimindeki Villarreal, tam 21 penaltının üst üste gole çevrildiği finalde ilk büyük Avrupa kupasını kazandı."
+    },
+    {
+      "id": "wd_128",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 1,
+      "soru": "2024 Ballon d'Or (Altın Top) ödülünü kazanarak Manchester City tarihindeki ilk Altın Top sahibi olan İspanyol orta saha oyuncusu kimdir?",
+      "secenekler": [
+        "Vinícius Júnior",
+        "Rodri",
+        "Jude Bellingham",
+        "Dani Carvajal"
+      ],
+      "dogru": "Rodri",
+      "aciklama": "Euro 2024'ün En İyi Oyuncusu seçilen ve Manchester City ile Premier Lig şampiyonu olan Rodri, 2024 Ballon d'Or'un sahibi oldu."
+    },
+    {
+      "id": "wd_129",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 1,
+      "soru": "2022 Katar Dünya Kupası'nda İspanya ve Portekiz'i eleyerek Dünya Kupası tarihinde yarı finale yükselen ilk Afrika ülkesi hangisi oldu?",
+      "secenekler": [
+        "Senegal",
+        "Fas",
+        "Gana",
+        "Kamerun"
+      ],
+      "dogru": "Fas",
+      "aciklama": "Walid Regragui yönetimindeki Fas; Hakimi, Ziyech ve kaleci Bono önderliğinde yarı finale çıkarak tarih yazdı."
+    },
+    {
+      "id": "wd_130",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 1,
+      "soru": "2018 FIFA Dünya Kupası finalinde Hırvatistan'ı 4-2 mağlup ederek ikinci kez Dünya Şampiyonu olan ülke hangisidir?",
+      "secenekler": [
+        "Brezilya",
+        "Fransa",
+        "Belçika",
+        "İngiltere"
+      ],
+      "dogru": "Fransa",
+      "aciklama": "Didier Deschamps yönetimindeki Fransa, Moskova'daki finalde Griezmann, Pogba ve Mbappé'nin golleriyle kupayı kaldırdı."
+    },
+    {
+      "id": "wd_131",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 1,
+      "soru": "2020-21 sezonundan 2023-24 sezonuna kadar üst üste 4 kez İngiltere Premier Lig şampiyonu olarak İngiltere futbol tarihinde bunu başaran ilk kulüp hangisidir?",
+      "secenekler": [
+        "Manchester United",
+        "Manchester City",
+        "Liverpool",
+        "Chelsea"
+      ],
+      "dogru": "Manchester City",
+      "aciklama": "Pep Guardiola'nın Manchester City'si, İngiltere üst lig tarihinde üst üste 4 şampiyonluk kazanan ilk takım oldu."
+    },
+    {
+      "id": "wd_132",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 1,
+      "soru": "2014 FIFA Dünya Kupası finalinde uzatmaların 113. dakikasında Arjantin'e gol atıp Almanya'ya kupayı getiren futbolcu kimdir?",
+      "secenekler": [
+        "Thomas Müller",
+        "Mario Götze",
+        "Toni Kroos",
+        "Mesut Özil"
+      ],
+      "dogru": "Mario Götze",
+      "aciklama": "André Schürrle'nin ortasını göğsüyle kontrol edip sol ayağıyla bitiren Mario Götze, Almanya'ya 4. Dünya Kupası'nı kazandırdı."
+    },
+    {
+      "id": "wd_133",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "Euro 2016 finalinde ev sahibi Fransa'yı uzatmalarda 109. dakikada attığı golle 1-0 yenip Portekiz'e tarihindeki ilk büyük kupayı getiren forvet kimdir?",
+      "secenekler": [
+        "Nani",
+        "Éder",
+        "Ricardo Quaresma",
+        "Renato Sanches"
+      ],
+      "dogru": "Éder",
+      "aciklama": "Cristiano Ronaldo'nun sakatlanıp çıktığı finalde oyuna sonradan giren Éder, uzaktan sert vuruşuyla Portekiz'i Avrupa şampiyonu yaptı."
+    },
+    {
+      "id": "wd_134",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "Euro 2020 (2021) finalinde Wembley Stadyumu'nda İngiltere'yi penaltılarla mağlup ederek şampiyon olan ve kaleci Donnarumma'nın turnuvanın oyuncusu seçildiği ülke hangisidir?",
+      "secenekler": [
+        "İspanya",
+        "İtalya",
+        "Belçika",
+        "Danimarka"
+      ],
+      "dogru": "İtalya",
+      "aciklama": "Roberto Mancini yönetimindeki İtalya, 1-1 biten finalin ardından penaltılarda İngiltere'yi 3-2 geçerek Avrupa şampiyonu oldu."
+    },
+    {
+      "id": "wd_135",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2006 FIFA Dünya Kupası finalinde Fransa'yı penaltılarla yenip dördüncü kez Dünya Şampiyonu olan ülke hangisidir?",
+      "secenekler": [
+        "Almanya",
+        "İtalya",
+        "Brezilya",
+        "Portekiz"
+      ],
+      "dogru": "İtalya",
+      "aciklama": "Berlin'deki finalde Zidane'ın kırmızı kart gördüğü maçın ardından Fabio Grosso'nun son penaltısıyla İtalya şampiyon oldu."
+    },
+    {
+      "id": "wd_136",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2011-12 Premier Lig sezonunun son maçında 93:20'de Queens Park Rangers'a attığı golle Manchester City'ye 44 yıl sonra şampiyonluğu getiren Arjantinli golcü kimdir?",
+      "secenekler": [
+        "Carlos Tevez",
+        "Sergio Agüero",
+        "Edin Džeko",
+        "David Silva"
+      ],
+      "dogru": "Sergio Agüero",
+      "aciklama": "Spiker Martin Tyler'ın 'Agüerooooo!' haykırışıyla ölümsüzleşen o gol, Premier Lig tarihinin en dramatik şampiyonluk anıdır."
+    },
+    {
+      "id": "wd_137",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2022 Ballon d'Or ödülünü Real Madrid ile Şampiyonlar Ligi ve LaLiga zaferlerinin ardından kazanan Fransız santrfor kimdir?",
+      "secenekler": [
+        "Kylian Mbappé",
+        "Karim Benzema",
+        "Antoine Griezmann",
+        "Sadio Mané"
+      ],
+      "dogru": "Karim Benzema",
+      "aciklama": "2021-22 Şampiyonlar Ligi'nde PSG, Chelsea ve Man City'ye karşı unutulmaz goller atan Benzema, 2022 Ballon d'Or'u açık ara kazandı."
+    },
+    {
+      "id": "wd_138",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2022 Dünya Kupası grup aşamasının ilk maçında Arjantin'in 36 maçlık yenilmezlik serisini 2-1'lik sürpriz galibiyetle sonlandıran Asya ülkesi hangisidir?",
+      "secenekler": [
+        "Japonya",
+        "Suudi Arabistan",
+        "İran",
+        "Güney Kore"
+      ],
+      "dogru": "Suudi Arabistan",
+      "aciklama": "Suudi Arabistan'ın ikinci yarıdaki 5 dakikalık geri dönüşü Dünya Kupası tarihinin en büyük sürprizlerinden biri oldu; Arjantin ise turnuvayı şampiyon bitirdi."
+    },
+    {
+      "id": "wd_139",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2014 Dünya Kupası'nda Kolombiya formasıyla 6 gol atıp Altın Ayakkabı'yı kazanan ve Uruguay'a attığı vole golüyle Puskás Ödülü'nü alan yıldız kimdir?",
+      "secenekler": [
+        "Radamel Falcao",
+        "James Rodríguez",
+        "Juan Cuadrado",
+        "Luis Díaz"
+      ],
+      "dogru": "James Rodríguez",
+      "aciklama": "2014 Dünya Kupası'nda parlayan James Rodríguez, turnuvanın hemen ardından Real Madrid'e transfer oldu."
+    },
+    {
+      "id": "wd_140",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2023-24 sezonunda 20. Serie A şampiyonluğunu (Scudetto) kazanarak armasına ikinci yıldızı takan İtalyan kulübü hangisidir?",
+      "secenekler": [
+        "Milan",
+        "Inter",
+        "Napoli",
+        "Roma"
+      ],
+      "dogru": "Inter",
+      "aciklama": "Simone Inzaghi yönetimindeki Inter, Milan derbisini 2-1 kazanarak 20. lig şampiyonluğunu ve 2. yıldızı garantiledi."
+    },
+    {
+      "id": "wd_141",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2024 Copa América finalinde Kolombiya'yı uzatmalarda 1-0 yenerek üst üste ikinci kez Güney Amerika şampiyonu olan ülke hangisidir?",
+      "secenekler": [
+        "Brezilya",
+        "Arjantin",
+        "Uruguay",
+        "Şili"
+      ],
+      "dogru": "Arjantin",
+      "aciklama": "Lautaro Martínez'in 112. dakikadaki golüyle kazanan Arjantin, 16. Copa América zaferiyle turnuva tarihinin rekorunu kırdı."
+    },
+    {
+      "id": "wd_142",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 2,
+      "soru": "2022 Dünya Kupası'nda Altın Eldiven ödülünü kazanan ve finalde Kolo Muani'nin 123. dakikadaki şutunu ayağıyla kurtaran Arjantinli kaleci kimdir?",
+      "secenekler": [
+        "Franco Armani",
+        "Emiliano Martínez",
+        "Sergio Romero",
+        "Gerónimo Rulli"
+      ],
+      "dogru": "Emiliano Martínez",
+      "aciklama": "'Dibu' lakaplı Emiliano Martínez, hem 123. dakikadaki kurtarışı hem de penaltı serisindeki performansıyla finale damga vurdu."
+    },
+    {
+      "id": "wd_143",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "2016-17 sezonunda genç Kylian Mbappé, Bernardo Silva ve Radamel Falcao'lu kadrosuyla PSG'nin önünde Fransa Ligue 1 şampiyonu olan kulüp hangisidir?",
+      "secenekler": [
+        "Lyon",
+        "Monaco",
+        "Lille",
+        "Nice"
+      ],
+      "dogru": "Monaco",
+      "aciklama": "Leonardo Jardim yönetimindeki Monaco, sezon boyunca 107 lig golü atarak unutulmaz bir şampiyonluk kazandı."
+    },
+    {
+      "id": "wd_144",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "2011-12 sezonundan 2019-20 sezonuna kadar üst üste 9 kez İtalya Serie A şampiyonu olarak lig rekoru kıran kulüp hangisidir?",
+      "secenekler": [
+        "Inter",
+        "Juventus",
+        "Milan",
+        "Napoli"
+      ],
+      "dogru": "Juventus",
+      "aciklama": "Antonio Conte, Massimiliano Allegri ve Maurizio Sarri dönemlerini kapsayan bu 9 yıllık seri Serie A tarihinin rekorudur."
+    },
+    {
+      "id": "wd_145",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "2010 Dünya Kupası'nda Uruguay'ın kaptanı olarak 5 gol atıp Turnuvanın En İyi Oyuncusu (Altın Top) seçilen futbolcu kimdir?",
+      "secenekler": [
+        "Luis Suárez",
+        "Diego Forlán",
+        "Edinson Cavani",
+        "Diego Godín"
+      ],
+      "dogru": "Diego Forlán",
+      "aciklama": "Jabulani topuna herkesten iyi hakim olan Diego Forlán, uzaktan attığı harika gollerle 2010 Dünya Kupası'na damga vurdu."
+    },
+    {
+      "id": "wd_146",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "2006 Dünya Kupası'nı kazanan İtalya'nın kaptanı olarak aynı yıl Ballon d'Or ödülünü kazanan son savunma oyuncusu kimdir?",
+      "secenekler": [
+        "Alessandro Nesta",
+        "Fabio Cannavaro",
+        "Marco Materazzi",
+        "Gianluca Zambrotta"
+      ],
+      "dogru": "Fabio Cannavaro",
+      "aciklama": "Fabio Cannavaro, 2006'daki kusursuz savunma liderliğiyle Ballon d'Or kazanan tarihteki üçüncü savunmacı oldu."
+    },
+    {
+      "id": "wd_147",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 3,
+      "soru": "2011-12 sezonunda José Mourinho yönetiminde 100 puan toplayıp 121 gol atarak LaLiga tarihinin gol rekorunu kıran kulüp hangisidir?",
+      "secenekler": [
+        "Barcelona",
+        "Real Madrid",
+        "Atletico Madrid",
+        "Valencia"
+      ],
+      "dogru": "Real Madrid",
+      "aciklama": "Cristiano Ronaldo (46 gol), Benzema ve Higuaín'li Real Madrid, LaLiga tarihinde 100 puana ulaşan ilk takım oldu."
+    },
+    {
+      "id": "wd_148",
+      "tip": "coktan_secmeli",
+      "kategori": "Dünya Futbolu",
+      "zorluk": 4,
+      "soru": "2023-24 sezonunda Bayern Münih formasıyla ilk Bundesliga sezonunda 36 gol atarak Avrupa Altın Ayakkabı ödülünü kazanan İngiliz golcü kimdir?",
+      "secenekler": [
+        "Jude Bellingham",
+        "Harry Kane",
+        "Phil Foden",
+        "Ollie Watkins"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Tottenham'dan Bayern Münih'e transfer olan Harry Kane, ilk Bundesliga sezonunda 36 golle Avrupa Altın Ayakkabı ödülünü kazandı."
+    },
+    {
+      "id": "tr_181",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 1,
+      "soru": "2016 yılında Akyazı'da deniz dolgusu üzerine inşa edilerek açılan Trabzonspor stadyumunun adı nedir?",
+      "secenekler": [
+        "Hüseyin Avni Aker Stadyumu",
+        "Papara Park (Şenol Güneş Spor Kompleksi)",
+        "Atatürk Stadyumu",
+        "Yeni 19 Mayıs Stadyumu"
+      ],
+      "dogru": "Papara Park (Şenol Güneş Spor Kompleksi)",
+      "aciklama": "Trabzon Akyazı'da denizin doldurulmasıyla inşa edilen stadyum, Türkiye'de bu teknikle yapılan ilk stadyumdur."
+    },
+    {
+      "id": "tr_182",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 2,
+      "soru": "2011 yılında açılan ve 2011'deki Fenerbahçe derbisinde 131.76 desibelle Guinness 'En Gürültülü Stadyum' rekoru kırılan Galatasaray stadı hangisidir?",
+      "secenekler": [
+        "Ali Sami Yen Stadyumu (Mecidiyeköy)",
+        "Rams Park (Ali Sami Yen Spor Kompleksi)",
+        "Atatürk Olimpiyat Stadyumu",
+        "Tüpraş Stadyumu"
+      ],
+      "dogru": "Rams Park (Ali Sami Yen Spor Kompleksi)",
+      "aciklama": "Seyrantepe'deki stadyum, 18 Mart 2011'deki derbide ölçülen 131.76 desibel ses seviyesiyle Guinness Rekorlar Kitabı'na girdi."
+    },
+    {
+      "id": "tr_183",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 2,
+      "soru": "2016 yılında tarihi İnönü Stadyumu'nun yerine Boğaz manzaralı olarak açılan Beşiktaş stadyumunun günümüzdeki adı nedir?",
+      "secenekler": [
+        "Rams Park",
+        "Tüpraş Stadyumu",
+        "Ülker Stadyumu",
+        "Papara Park"
+      ],
+      "dogru": "Tüpraş Stadyumu",
+      "aciklama": "11 Nisan 2016'da Bursaspor maçıyla açılan stat, 2019 UEFA Süper Kupası finaline de ev sahipliği yaptı."
+    },
+    {
+      "id": "wd_149",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 1,
+      "soru": "2005 yılında Münih'te açılan ve ev sahibi takıma göre dış cephesi tamamen kırmızı, mavi veya beyaz renklerle aydınlatılabilen Bayern Münih stadı hangisidir?",
+      "secenekler": [
+        "Signal Iduna Park",
+        "Allianz Arena",
+        "Olympiastadion",
+        "Red Bull Arena"
+      ],
+      "dogru": "Allianz Arena",
+      "aciklama": "Allianz Arena, 2006 Dünya Kupası açılış maçına, 2012 ŞL finaline ve Euro 2024 maçlarına ev sahipliği yaptı."
+    },
+    {
+      "id": "wd_150",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 1,
+      "soru": "2022 Katar Dünya Kupası'nda Arjantin ile Fransa arasındaki unutulmaz finale ev sahipliği yapan 88 bin kişilik stadyum hangisidir?",
+      "secenekler": [
+        "Al Bayt Stadyumu",
+        "Lusail Stadyumu",
+        "Khalifa Uluslararası Stadyumu",
+        "Stadyum 974"
+      ],
+      "dogru": "Lusail Stadyumu",
+      "aciklama": "Altın rengindeki modern mimarisiyle dikkat çeken Lusail Stadyumu, 2022 Dünya Kupası'nın finaline sahne oldu."
+    },
+    {
+      "id": "wd_151",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 2,
+      "soru": "Sevilla ile 3 kez ve Villarreal ile 1 kez olmak üzere UEFA Avrupa Ligi'ni toplam 4 kez kazanarak bu kupada teknik direktör rekorunu elinde tutan İspanyol hoca kimdir?",
+      "secenekler": [
+        "Diego Simeone",
+        "Unai Emery",
+        "Julen Lopetegui",
+        "Luis Enrique"
+      ],
+      "dogru": "Unai Emery",
+      "aciklama": "Unai Emery, Avrupa Ligi'ndeki 4 şampiyonluğuyla turnuvanın gelmiş geçmiş en başarılı teknik direktörüdür."
+    },
+    {
+      "id": "wd_152",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 2,
+      "soru": "2011 yılından bu yana kesintisiz olarak Atletico Madrid'i çalıştıran ve kulübe iki LaLiga şampiyonluğu kazandıran Arjantinli teknik direktör kimdir?",
+      "secenekler": [
+        "Mauricio Pochettino",
+        "Diego Simeone",
+        "Marcelo Bielsa",
+        "Lionel Scaloni"
+      ],
+      "dogru": "Diego Simeone",
+      "aciklama": "'El Cholo' lakaplı Diego Simeone, Avrupa'nın 5 büyük liginde aynı kulüpte en uzun süre görev yapan teknik direktördür."
+    },
+    {
+      "id": "wd_153",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 2,
+      "soru": "Arjantin Milli Takımı ile 2021 Copa América, 2022 Dünya Kupası ve 2024 Copa América'yı kazanarak altın bir dönem yaşatan teknik direktör kimdir?",
+      "secenekler": [
+        "Jorge Sampaoli",
+        "Lionel Scaloni",
+        "Tata Martino",
+        "Alejandro Sabella"
+      ],
+      "dogru": "Lionel Scaloni",
+      "aciklama": "Geçici hoca olarak göreve başlayan Lionel Scaloni, Arjantin tarihinin en başarılı turnuva serilerinden birine imza attı."
+    },
+    {
+      "id": "wd_154",
+      "tip": "coktan_secmeli",
+      "kategori": "Teknik Direktörler & Stadyumlar",
+      "zorluk": 3,
+      "soru": "2022 Dünya Kupası'nda tam 974 adet geri dönüştürülmüş nakliye konteynerinden inşa edilen ve turnuva sonrası sökülebilir olarak tasarlanan Katar stadyumunun adı nedir?",
+      "secenekler": [
+        "Al Janoub Stadyumu",
+        "Stadyum 974",
+        "Education City Stadyumu",
+        "Al Thumama Stadyumu"
+      ],
+      "dogru": "Stadyum 974",
+      "aciklama": "Adını hem konteyner sayısından hem de Katar'ın uluslararası telefon kodundan (+974) alan stadyum, Dünya Kupası tarihinin ilk sökülebilir stadı oldu."
+    },
+    {
+      "id": "wd_155",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 1,
+      "soru": "Modern futbol analizinde bir şutun gol olma olasılığını 0 ile 1 arasında ölçen 'Beklenen Gol' istatistiğinin uluslararası kısaltması nedir?",
+      "secenekler": [
+        "xA",
+        "xG",
+        "PPDA",
+        "VAR"
+      ],
+      "dogru": "xG",
+      "aciklama": "Expected Goals (xG), bir takımın veya oyuncunun yakaladığı gol pozisyonlarının kalitesini sayısal olarak ölçer."
+    },
+    {
+      "id": "wd_156",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 1,
+      "soru": "Bir futbolcunun aynı maçta birini sağ ayakla, birini sol ayakla ve birini de kafayla olmak üzere üç gol atmasına ne ad verilir?",
+      "secenekler": [
+        "Süper hat-trick",
+        "Kusursuz hat-trick (Perfect hat-trick)",
+        "Olimpik hat-trick",
+        "Poker"
+      ],
+      "dogru": "Kusursuz hat-trick (Perfect hat-trick)",
+      "aciklama": "Sağ ayak, sol ayak ve kafa golünün aynı maçta bir araya gelmesi 'Kusursuz Hat-trick' olarak adlandırılır."
+    },
+    {
+      "id": "wd_157",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 1,
+      "soru": "2024-25 sezonundan itibaren UEFA Şampiyonlar Ligi'nde klasik 32 takımlı grup aşaması kaldırılarak kaç takımlı tek 'Lig Aşaması' formatına geçildi?",
+      "secenekler": [
+        "24 takım",
+        "36 takım",
+        "40 takım",
+        "48 takım"
+      ],
+      "dogru": "36 takım",
+      "aciklama": "Yeni formatta 36 takım tek bir puan tablosunda yarışır ve her takım lig aşamasında 8 farklı rakiple karşılaşır."
+    },
+    {
+      "id": "wd_158",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "UEFA, çift maçlı eleme turlarında eşitlik halinde deplasmanda daha çok gol atan takımın tur atlamasını sağlayan 'deplasman golü kuralını' hangi yıl kaldırdı?",
+      "secenekler": [
+        "2018",
+        "2021",
+        "2023",
+        "2016"
+      ],
+      "dogru": "2021",
+      "aciklama": "UEFA, 2021-22 sezonundan itibaren tüm Avrupa kulüp turnuvalarında deplasman golü kuralını tamamen yürürlükten kaldırdı."
+    },
+    {
+      "id": "wd_159",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "Topun tamamının kale çizgisini geçip geçmediğini hakemin kol saatine saniyeler içinde bildiren 'Gol Çizgisi Teknolojisi' ilk kez hangi Dünya Kupası'nda kullanıldı?",
+      "secenekler": [
+        "2010 Güney Afrika",
+        "2014 Brezilya",
+        "2018 Rusya",
+        "2022 Katar"
+      ],
+      "dogru": "2014 Brezilya",
+      "aciklama": "Gol Çizgisi Teknolojisi, 2010'daki Frank Lampard pozisyonunun ardından 2014 Brezilya Dünya Kupası'nda resmen devreye girdi."
+    },
+    {
+      "id": "wd_160",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "Topun içindeki sensör ve 12 kamera yardımıyla saniyeler içinde 3 boyutlu ofsayt görüntüsü üreten 'Yarı Otomatik Ofsayt Teknolojisi' ilk kez hangi Dünya Kupası'nda kullanıldı?",
+      "secenekler": [
+        "2014 Brezilya",
+        "2018 Rusya",
+        "2022 Katar",
+        "2010 Güney Afrika"
+      ],
+      "dogru": "2022 Katar",
+      "aciklama": "2022 Katar Dünya Kupası'nda kullanılan sistem, ofsayt inceleme sürelerini ciddi biçimde kısalttı."
+    },
+    {
+      "id": "wd_161",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "Klasik santrfor gibi rakip stoperlerin arasında beklemek yerine orta sahaya gelip pas trafiğine katılan ve boş alan yaratan hücum rolüne (ör. Guardiola dönemi Messi veya Firmino) ne ad verilir?",
+      "secenekler": [
+        "Target Man",
+        "Sahte 9 (False 9)",
+        "Wing-Back",
+        "Libero"
+      ],
+      "dogru": "Sahte 9 (False 9)",
+      "aciklama": "Sahte 9, stoperleri kendi pozisyonundan çıkararak kanat oyuncularının savunma arkasına koşu atmasını sağlar."
+    },
+    {
+      "id": "wd_162",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "Kendi ceza sahasından rakip ceza sahasına kadar iki yönlü oynayıp hem savunmaya hem hücuma yüksek enerjiyle katkı veren orta saha profili hangi terimle anılır?",
+      "secenekler": [
+        "Regista",
+        "Box-to-Box",
+        "Trequartista",
+        "Sweeper"
+      ],
+      "dogru": "Box-to-Box",
+      "aciklama": "İngilizce 'ceza sahasından ceza sahasına' anlamına gelen bu rol, modern futbolda Federico Valverde ve Jude Bellingham gibi isimlerle öne çıkar."
+    },
+    {
+      "id": "wd_163",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 2,
+      "soru": "2020 yılında geçici olarak başlayan ve ardından IFAB tarafından kalıcı hale getirilen kuralla, bir futbol maçında normal sürede her takım en fazla kaç oyuncu değişikliği yapabilir?",
+      "secenekler": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "dogru": "5",
+      "aciklama": "Takımlar 90 dakika içinde oyunu en fazla 3 kez durdurarak toplam 5 oyuncu değişikliği yapma hakkına sahiptir."
+    },
+    {
+      "id": "wd_164",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 3,
+      "soru": "Ayağın dış yüzeyiyle topa falsolu ve kavisli vuruş yapma tekniğine (Ricardo Quaresma ve Luka Modrić ile özdeşleşen) ne ad verilir?",
+      "secenekler": [
+        "Rabona",
+        "Trivela",
+        "Panenka",
+        "Sombrero"
+      ],
+      "dogru": "Trivela",
+      "aciklama": "Portekizce kökenli Trivela terimi, ayağın dış üst kısmıyla topa yüksek kavis kazandırılarak yapılan pas ve şutları ifade eder."
+    },
+    {
+      "id": "wd_165",
+      "tip": "coktan_secmeli",
+      "kategori": "Kurallar, Rekorlar & Terimler",
+      "zorluk": 3,
+      "soru": "2018 yılında Athletic Bilbao'dan Chelsea'ye 80 milyon Euro serbest kalma bedeliyle transfer olarak futbol tarihinin en pahalı kalecisi unvanını alan İspanyol eldiven kimdir?",
+      "secenekler": [
+        "Alisson Becker",
+        "Kepa Arrizabalaga",
+        "Thibaut Courtois",
+        "André Onana"
+      ],
+      "dogru": "Kepa Arrizabalaga",
+      "aciklama": "Kepa Arrizabalaga'nın 80 milyon Euro'luk transferi, Alisson Becker'in sadece haftalar önce kırdığı kaleci bonservis rekorunu geçti."
+    },
+    {
+      "id": "tr_184",
       "tip": "ben_kimim",
       "kategori": "Efsane Futbolcular",
-      "zorluk": 4,
+      "zorluk": 1,
       "ipuclari": [
-        "Arjantin, Kolombiya ve İspanya milli takımlarının üçünde birden forma giydim.",
-        "Real Madrid'in 1956-1960 arasındaki üst üste 5 Avrupa Şampiyon Kulüpler Kupası zaferinin tamamında finalde gol attım.",
-        "Real Madrid tarihinin en büyük efsanelerinden biri olarak 'Sarışın Ok' lakabıyla anıldım."
+        "Gençlerbirliği altyapısından yetişip 2023 yazında Fenerbahçe'den Real Madrid'e transfer oldum.",
+        "Euro 2024'te Gürcistan'a attığım sol ayak füzesiyle turnuvanın en çok konuşulan gollerinden birini kaydettim.",
+        "2023-24 sezonunda Real Madrid ile Şampiyonlar Ligi şampiyonluğu yaşayan 2005 doğumlu milli yıldızım."
       ],
       "secenekler": [
-        "Ferenc Puskás",
-        "Alfredo Di Stéfano",
-        "Francisco Gento",
-        "Hugo Sánchez"
+        "Kenan Yıldız",
+        "Arda Güler",
+        "Semih Kılıçsoy",
+        "Can Uzun"
       ],
-      "dogru": "Alfredo Di Stéfano",
-      "aciklama": "Alfredo Di Stéfano, 1989'da France Football tarafından tarihte tek seferliğine verilen 'Süper Ballon d'Or' ödülünün tek sahibidir."
+      "dogru": "Arda Güler",
+      "aciklama": "Arda Güler, Real Madrid formasıyla hem LaLiga hem de UEFA Şampiyonlar Ligi zaferi yaşayan genç milli yıldızımızdır."
+    },
+    {
+      "id": "tr_185",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "Bayern Münih altyapısından 2022 yılında İtalyan devi Juventus'a transfer oldum.",
+        "Ağustos 2024'te Juventus'ta efsanevi 10 numaralı forma bana emanet edildi.",
+        "Kasım 2023'te Berlin'de Almanya'ya attığım nefis golle A Milli Takım'da parlayan 2005 doğumlu forvetim."
+      ],
+      "secenekler": [
+        "Arda Güler",
+        "Kenan Yıldız",
+        "Yusuf Yazıcı",
+        "Enes Ünal"
+      ],
+      "dogru": "Kenan Yıldız",
+      "aciklama": "Kenan Yıldız, Juventus'un efsane 10 numaralı formasını giyerek Türk futbolunu İtalya'da en üst düzeyde temsil etmektedir."
+    },
+    {
+      "id": "tr_186",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "2011 yılında Lazio'dan Galatasaray'a transfer olan Uruguaylı file bekçisiyim.",
+        "Uruguay Milli Takımı ile 2011 Copa América şampiyonluğu yaşadım.",
+        "Galatasaray tarihinde en fazla maça çıkan yabancı oyuncu ve uzun yıllar takım kaptanıyım."
+      ],
+      "secenekler": [
+        "Claudio Taffarel",
+        "Fernando Muslera",
+        "Volkan Demirel",
+        "Dominik Livaković"
+      ],
+      "dogru": "Fernando Muslera",
+      "aciklama": "Fernando Muslera, 10 yılı aşkın süredir koruduğu Galatasaray kalesinde sayısız Süper Lig ve Türkiye Kupası kaldırdı."
+    },
+    {
+      "id": "tr_187",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "İtalya Serie A'da Inter formasıyla iki kez gol kralı olduktan sonra PSG'ye, oradan 2022'de Galatasaray'a geldim.",
+        "Galatasaray taraftarının benim için söylediği 'Aşkın Olayım' şarkısıyla stadyumlarda ikon haline geldim.",
+        "2023-24 sezonunda 25 golle Süper Lig gol kralı olan Arjantinli santrforum."
+      ],
+      "secenekler": [
+        "Edin Džeko",
+        "Mauro Icardi",
+        "Radamel Falcao",
+        "Lautaro Martínez"
+      ],
+      "dogru": "Mauro Icardi",
+      "aciklama": "Mauro Icardi, Galatasaray ile arka arkaya Süper Lig şampiyonlukları yaşayarak taraftarların sevgilisi oldu."
+    },
+    {
+      "id": "tr_188",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "2006 ile 2020 yılları arasında dört büyük kulübün tamamında forma giyip iki kez Süper Lig gol kralı olan milli santrforum.",
+        "2020-21 sezonunda Fransa'da Lille ile Ligue 1 şampiyonluğu yaşadım.",
+        "A Milli Takım formasıyla 31 gol atarak tüm zamanların en golcü ikinci Türk futbolcusu oldum."
+      ],
+      "secenekler": [
+        "Cenk Tosun",
+        "Burak Yılmaz",
+        "Umut Bulut",
+        "Halil Dervişoğlu"
+      ],
+      "dogru": "Burak Yılmaz",
+      "aciklama": "Burak Yılmaz, Süper Lig'de üst üste iki kez gol kralı olup Fransa'da da şampiyonluk yaşayan unutulmaz golcüdür."
+    },
+    {
+      "id": "tr_189",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Wolfsburg ile Bundesliga, Manchester City ile iki kez Premier Lig şampiyonluğu kazanan Bosnalı golcüyüm.",
+        "Roma ve Inter formalarının ardından 2023 yazında Fenerbahçe'ye transfer olup takım kaptanı oldum.",
+        "Bosna-Hersek Milli Takımı tarihinin tüm zamanlardaki en çok gol atan futbolcusuyum."
+      ],
+      "secenekler": [
+        "Dušan Tadić",
+        "Edin Džeko",
+        "Edin Višća",
+        "Mauro Icardi"
+      ],
+      "dogru": "Edin Džeko",
+      "aciklama": "Edin Džeko, Avrupa'nın üç büyük liginde 50'den fazla gol atan nadir santrforlardan biridir."
+    },
+    {
+      "id": "tr_190",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Ajax'ın kaptanı olarak 2019 Şampiyonlar Ligi'nde Real Madrid'i Bernabéu'da 4-1 yendikleri maça damga vurdum.",
+        "Hollanda Eredivisie'de 3 şampiyonluk kazandıktan sonra 2023 yazında Fenerbahçe'ye imza attım.",
+        "Oyun kurucu vizyonum ve asistlerimle tanınan Sırp 10 numarayım."
+      ],
+      "secenekler": [
+        "Edin Džeko",
+        "Dušan Tadić",
+        "Filip Kostić",
+        "Sebastian Szymański"
+      ],
+      "dogru": "Dušan Tadić",
+      "aciklama": "Dušan Tadić, hem Ajax'ta hem de Fenerbahçe'de yüksek asist ve gol katkısıyla hücum hattının lideri oldu."
+    },
+    {
+      "id": "tr_191",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2016-2018 yılları arasında Benfica'dan kiralık geldiğim Beşiktaş'ta sol ayak frikiklerim ve uzaktan gollerimle fırtına estirdim.",
+        "2016-17 sezonunda Beşiktaş ile Süper Lig şampiyonluğu yaşadıktan sonra Çin ve Suudi Arabistan'da (Al-Nassr) oynadım.",
+        "Brezilyalı sol ayaklı 10 numara ve hücum oyuncusuyum."
+      ],
+      "secenekler": [
+        "Josef de Souza",
+        "Anderson Talisca",
+        "Alex de Souza",
+        "Giuliano"
+      ],
+      "dogru": "Anderson Talisca",
+      "aciklama": "Anderson Talisca, Beşiktaş'taki iki sezonunda attığı 37 golle siyah-beyazlı taraftarların unutamadığı yıldızlardan biri oldu."
+    },
+    {
+      "id": "tr_192",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2011 yılında Juventus'tan Galatasaray'a gelip 'Pitbull' lakabıyla orta sahanın savaşçısı oldum.",
+        "2012-13 sezonunda Elazığspor maçının son dakikasında Muslera kırmızı kart görünce kaleye geçip penaltı kurtardım.",
+        "Galatasaray ile 3 Süper Lig şampiyonluğu kazanan Brezilyalı ön liberoyum."
+      ],
+      "secenekler": [
+        "Fernando Reges",
+        "Felipe Melo",
+        "Lucas Torreira",
+        "Josef de Souza"
+      ],
+      "dogru": "Felipe Melo",
+      "aciklama": "Felipe Melo, hırslı oyunu ve derbilerdeki performansıyla Galatasaray'ın 2010'lu yıllardaki en ikonik oyuncularından biri oldu."
+    },
+    {
+      "id": "tr_193",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "İtalya'da Napoli formasıyla 148 gol atarak kulüp tarihinin tüm zamanlardaki en golcü futbolcusu oldum.",
+        "2022 yazında Galatasaray'a transfer olup 10 numaralı formayla arka arkaya Süper Lig şampiyonlukları yaşadım.",
+        "2023-24 sezonunda Süper Lig'in asist kralı olan Belçikalı yıldızım."
+      ],
+      "secenekler": [
+        "Eden Hazard",
+        "Dries Mertens",
+        "Michy Batshuayi",
+        "Romelu Lukaku"
+      ],
+      "dogru": "Dries Mertens",
+      "aciklama": "Dries Mertens, hem Napoli tarihine en golcü isim olarak geçti hem de Galatasaray'da şampiyonlukların kilit ismi oldu."
+    },
+    {
+      "id": "tr_194",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2022-23 sezonunda Napoli ile 33 yıl sonra gelen Serie A şampiyonluğunda 26 golle İtalya gol kralı (Capocannoniere) oldum.",
+        "2023 yılında Afrika'da Yılın Futbolcusu seçilen ve yüzündeki koruyucu maskeyle tanınan Nijeryalı santrforum.",
+        "Eylül 2024'te tüm futbol dünyasını şaşırtan bir kiralık transferle Galatasaray'a katıldım."
+      ],
+      "secenekler": [
+        "Paul Onuachu",
+        "Victor Osimhen",
+        "Vincent Aboubakar",
+        "Samuel Eto'o"
+      ],
+      "dogru": "Victor Osimhen",
+      "aciklama": "Victor Osimhen, atletizmi ve golcülüğüyle hem Avrupa'da hem de Süper Lig'de iz bırakan dünya çapında bir santrfordur."
+    },
+    {
+      "id": "tr_195",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Real Madrid ve Arsenal'de asist krallıkları yaşayıp 2014 Dünya Kupası'nı Almanya ile kazandım.",
+        "Sol ayağımla attığım paslar ve oyun görüşümle 2010'lu yılların en iyi 10 numaralarından biri oldum.",
+        "2021 yılında çocukluk aşkım Fenerbahçe'ye transfer olup Türkiye'de forma giydim."
+      ],
+      "secenekler": [
+        "İlkay Gündoğan",
+        "Mesut Özil",
+        "Nuri Şahin",
+        "Lukas Podolski"
+      ],
+      "dogru": "Mesut Özil",
+      "aciklama": "Mesut Özil, LaLiga, Premier Lig, Bundesliga ve Dünya Kupası'nda asist krallığı yaşayan eşsiz bir oyun kurucuydu."
+    },
+    {
+      "id": "tr_196",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2018 yılında Hollanda'nın NEC Nijmegen kulübünden Fenerbahçe'ye transfer oldum.",
+        "Başta 10 numara olarak oynarken bek pozisyonuna evrilip Euro 2024'te Türkiye'nin en çok koşan ve parlayan yıldızlarından biri oldum.",
+        "Ağustos 2024'te İngiltere Premier Lig ekibi Brighton'a 30 milyon Euro bedelle transfer oldum."
+      ],
+      "secenekler": [
+        "Mert Müldür",
+        "Ferdi Kadıoğlu",
+        "Barış Alper Yılmaz",
+        "Orkun Kökçü"
+      ],
+      "dogru": "Ferdi Kadıoğlu",
+      "aciklama": "Ferdi Kadıoğlu, çift yönlü enerjisi ve tekniğiyle Fenerbahçe ve A Milli Takım'ın vazgeçilmez isimlerinden biri oldu."
+    },
+    {
+      "id": "wd_166",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "Henüz 19 yaşındayken 2018 Dünya Kupası finalinde gol atıp Fransa ile Dünya Şampiyonu oldum.",
+        "Paris Saint-Germain tarihinin en golcü oyuncusu olduktan sonra 2024 yazında Real Madrid'e transfer oldum.",
+        "2022 Dünya Kupası finalinde Arjantin'e hat-trick yapan Fransız süper yıldızım."
+      ],
+      "secenekler": [
+        "Ousmane Dembélé",
+        "Kylian Mbappé",
+        "Antoine Griezmann",
+        "Karim Benzema"
+      ],
+      "dogru": "Kylian Mbappé",
+      "aciklama": "Kylian Mbappé, olağanüstü sürati ve bitiriciliğiyle modern futbolun en büyük yıldızlarından biridir."
+    },
+    {
+      "id": "wd_167",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "Red Bull Salzburg ve Borussia Dortmund'da gol rekorları kırdıktan sonra 2022'de Manchester City'ye transfer oldum.",
+        "İlk Premier Lig sezonumda 36 gol atarak lig tarihinin tek sezon gol rekorunu kırdım ve üçleme (Treble) yaptım.",
+        "Leeds doğumlu ama Norveç Milli Takımı forması giyen dev santrforum."
+      ],
+      "secenekler": [
+        "Alexander Sørloth",
+        "Erling Haaland",
+        "Martin Ødegaard",
+        "Viktor Gyökeres"
+      ],
+      "dogru": "Erling Haaland",
+      "aciklama": "Erling Haaland, Şampiyonlar Ligi'nde en hızlı 40 gole ulaşan oyuncu olarak rekor üstüne rekor kırmaktadır."
+    },
+    {
+      "id": "wd_168",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "Birmingham City altyapısından çıkıp Borussia Dortmund'da parladıktan sonra 2023 yazında Real Madrid'e transfer oldum.",
+        "Real Madrid'deki ilk sezonumda 5 numaralı formayla hem LaLiga hem de Şampiyonlar Ligi şampiyonluğu yaşadım.",
+        "Gollerden sonra kollarımı iki yana açarak yaptığım ikonik sevinçle tanınan İngiliz orta sahayım."
+      ],
+      "secenekler": [
+        "Phil Foden",
+        "Jude Bellingham",
+        "Bukayo Saka",
+        "Declan Rice"
+      ],
+      "dogru": "Jude Bellingham",
+      "aciklama": "Jude Bellingham, henüz 20 yaşında Real Madrid'in hücum lideri olup LaLiga'da Sezonun Oyuncusu seçildi."
+    },
+    {
+      "id": "wd_169",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "Flamengo'dan 18 yaşında Real Madrid'e transfer olan ve 7 numaralı formayı giyen Brezilyalı sol kanadım.",
+        "Hem 2022 (Liverpool) hem de 2024 (Dortmund) UEFA Şampiyonlar Ligi finallerinde gol atma başarısı gösterdim.",
+        "2023-24 sezonunda UEFA Şampiyonlar Ligi'nde Sezonun Oyuncusu seçildim."
+      ],
+      "secenekler": [
+        "Rodrygo",
+        "Vinícius Júnior",
+        "Neymar",
+        "Raphinha"
+      ],
+      "dogru": "Vinícius Júnior",
+      "aciklama": "Vinícius Júnior, çalımları ve kritik final golleriyle Real Madrid'in son dönem Avrupa zaferlerinin başrolündedir."
+    },
+    {
+      "id": "wd_170",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 1,
+      "ipuclari": [
+        "2007 doğumluyum ve Barcelona'nın La Masia altyapısından çıkıp 15 yaşında A takımda sahaya çıktım.",
+        "Euro 2024 yarı finalinde Fransa'ya 16 yaş 362 günlükken gol atarak turnuva tarihinin en genç golcüsü oldum.",
+        "Euro 2024'te 'En İyi Genç Oyuncu' seçilip İspanya ile şampiyonluk yaşadım."
+      ],
+      "secenekler": [
+        "Pedri",
+        "Lamine Yamal",
+        "Gavi",
+        "Nico Williams"
+      ],
+      "dogru": "Lamine Yamal",
+      "aciklama": "Lamine Yamal, henüz 17 yaşını doldurduğu günün ertesinde Euro 2024 kupasını kaldırarak tarihe geçti."
+    },
+    {
+      "id": "wd_171",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2015 yılında Wolfsburg'dan Manchester City'ye transfer olan Belçikalı oyun kurucuyum.",
+        "Premier Lig tarihinde 20 asistle tek sezon asist rekorunu Thierry Henry ile paylaşıyorum.",
+        "Adrese teslim ara paslarım ve 17 numaralı formamla Pep Guardiola'nın sahadaki beyni oldum."
+      ],
+      "secenekler": [
+        "Eden Hazard",
+        "Kevin De Bruyne",
+        "Bernardo Silva",
+        "Bruno Fernandes"
+      ],
+      "dogru": "Kevin De Bruyne",
+      "aciklama": "Kevin De Bruyne, Manchester City ile 6 Premier Lig ve 1 Şampiyonlar Ligi kazanarak modern çağın en iyi orta sahalarından biri oldu."
+    },
+    {
+      "id": "wd_172",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2012'de Tottenham'dan Real Madrid'e transfer olup efsanevi 10 numaralı formayı giyen Hırvat maestroyum.",
+        "2018 yılında Ballon d'Or ödülünü kazanarak Messi ve Ronaldo'nun 10 yıllık ambargosunu kırdım.",
+        "Real Madrid ile tam 6 kez UEFA Şampiyonlar Ligi şampiyonluğu yaşadım."
+      ],
+      "secenekler": [
+        "Toni Kroos",
+        "Luka Modrić",
+        "Ivan Rakitić",
+        "Mateo Kovačić"
+      ],
+      "dogru": "Luka Modrić",
+      "aciklama": "Luka Modrić, Hırvatistan'ı 2018 Dünya Kupası finaline ve 2022 Dünya Kupası üçüncülüğüne taşıyan efsane kaptandır."
+    },
+    {
+      "id": "wd_173",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Olympique Lyon'dan 2009'da Real Madrid'e transfer olup 14 sezon boyunca 354 gol attım.",
+        "2022 yılında Real Madrid ile 5. Şampiyonlar Ligi zaferimin ardından Ballon d'Or ödülünü kazandım.",
+        "Real Madrid'den sonra Suudi Arabistan'ın Al-Ittihad kulübüne giden Fransız santrforum."
+      ],
+      "secenekler": [
+        "Olivier Giroud",
+        "Karim Benzema",
+        "Antoine Griezmann",
+        "Kylian Mbappé"
+      ],
+      "dogru": "Karim Benzema",
+      "aciklama": "Karim Benzema, Real Madrid tarihinin Cristiano Ronaldo'dan sonraki en golcü ikinci futbolcusudur."
+    },
+    {
+      "id": "wd_174",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Santos'ta parlayıp Barcelona'da Messi ve Suárez ile 'MSN' üçlüsünü oluşturdum.",
+        "2017 yazında 222 milyon Euro ile futbol tarihinin en pahalı transferi olarak Paris Saint-Germain'e geçtim.",
+        "Brezilya Milli Takımı tarihinin Pelé'yi geçerek tüm zamanlardaki en golcü futbolcusu oldum."
+      ],
+      "secenekler": [
+        "Vinícius Júnior",
+        "Neymar",
+        "Philippe Coutinho",
+        "Gabriel Jesus"
+      ],
+      "dogru": "Neymar",
+      "aciklama": "Neymar, 2015'te Barcelona ile üçleme yaparken 2016 Rio Olimpiyatları'nda Brezilya'ya tarihinin ilk altın madalyasını getirdi."
+    },
+    {
+      "id": "wd_175",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Hem Bayern Münih (2013) hem de Real Madrid (5 kez) ile toplam 6 kez UEFA Şampiyonlar Ligi kazanan Alman orta sahayım.",
+        "%94'ü aşan pas isabet oranımla futbol dünyasında 'Pas Makinesi' olarak anıldım.",
+        "2024 yılında Real Madrid ile Şampiyonlar Ligi'ni kazanıp Euro 2024 sonrası aktif futbolu zirvede bıraktım."
+      ],
+      "secenekler": [
+        "İlkay Gündoğan",
+        "Toni Kroos",
+        "Bastian Schweinsteiger",
+        "Joshua Kimmich"
+      ],
+      "dogru": "Toni Kroos",
+      "aciklama": "Toni Kroos, 2014 Dünya Kupası şampiyonluğu ve 6 Şampiyonlar Ligi kupasıyla tarihin en özel pas ustalarından biridir."
+    },
+    {
+      "id": "wd_176",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2018 Ocak ayında Southampton'dan Liverpool'a rekor savunma bonservisiyle transfer olan Hollandalı stoperim.",
+        "2019 yılında UEFA Yılın Futbolcusu seçildim ve Ballon d'Or oylamasında Messi'nin hemen ardından 2. oldum.",
+        "Hava toplarındaki hakimiyetim ve soğukkanlılığımla Liverpool'un kaptanlığını üstlendim."
+      ],
+      "secenekler": [
+        "Matthijs de Ligt",
+        "Virgil van Dijk",
+        "Rúben Dias",
+        "Sergio Ramos"
+      ],
+      "dogru": "Virgil van Dijk",
+      "aciklama": "Virgil van Dijk, Liverpool'un 2019 Şampiyonlar Ligi ve 2020 Premier Lig zaferlerinin savunma lideridir."
+    },
+    {
+      "id": "wd_177",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "2023 Şampiyonlar Ligi finalinde Inter ağlarına gönderdiğim golle Manchester City'ye tarihindeki ilk ŞL kupasını kazandırdım.",
+        "Euro 2024'te İspanya ile şampiyon olup 'Turnuvanın Oyuncusu' seçildim.",
+        "2024 Ballon d'Or (Altın Top) ödülünü kazanan İspanyol ön liberoyum."
+      ],
+      "secenekler": [
+        "Sergio Busquets",
+        "Rodri",
+        "Pedri",
+        "Xabi Alonso"
+      ],
+      "dogru": "Rodri",
+      "aciklama": "Rodri, kulüp ve milli takımla 74 maçlık inanılmaz yenilmezlik serisi yakalayarak 2024 Ballon d'Or'un sahibi oldu."
+    },
+    {
+      "id": "wd_178",
+      "tip": "ben_kimim",
+      "kategori": "Efsane Futbolcular",
+      "zorluk": 2,
+      "ipuclari": [
+        "Tottenham tarihinin en golcü oyuncusu ve İngiltere Milli Takımı tarihinin en golcü kaptanıyım.",
+        "2018 Dünya Kupası'nda 6 golle Altın Ayakkabı (Gol Kralı) ödülünü kazandım.",
+        "2023 yazında Bayern Münih'e transfer olup ilk Bundesliga sezonumda 36 golle Avrupa Altın Ayakkabı'yı aldım."
+      ],
+      "secenekler": [
+        "Wayne Rooney",
+        "Harry Kane",
+        "Jamie Vardy",
+        "Marcus Rashford"
+      ],
+      "dogru": "Harry Kane",
+      "aciklama": "Harry Kane, hem bitiriciliği hem de oyun kurucu pas yeteneğiyle modern çağın en komple santrforlarından biridir."
     }
   ]
 }
