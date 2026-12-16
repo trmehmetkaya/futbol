@@ -2143,7 +2143,7 @@
       else filtered = qs.filter(q => q.tip === "coktan_secmeli");
 
       if (filtered.length < 5) filtered = qs;
-      const sorted = [...filtered].sort((a, b) => String(a.id).localeCompare(String(b.id)));
+      const sorted = [...filtered].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
       const rng = mulberry32(seed + 1337);
       return shuffle(sorted, rng).slice(0, Math.min(10, sorted.length));
     }
@@ -2193,7 +2193,7 @@
         showToast(t().dailyDoneToast);
         return;
       }
-      const pool = [...activePool()].sort((a, b) => String(a.id).localeCompare(String(b.id)));
+      const pool = [...activePool()].sort((a, b) => (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
       const rng = mulberry32(dateSeed(today + "_" + currentLang));
       const deck = shuffle(pool, rng).slice(0, Math.min(5, pool.length));
       startMatch({
@@ -2902,10 +2902,10 @@
         vsCard.style.display = "none";
       }
 
-      // Clean Short Duel Code Card (HM / BK / CP)
+      // Clean Short Duel Code Card — ONLY for true seeded Duel matches so the 10 questions ALWAYS match 100%!
       const duelCard = document.getElementById("res-duel-card");
-      if (match.mode === "HM" || match.mode === "BK" || match.mode === "CP") {
-        const seed = match.duelSeed !== undefined ? match.duelSeed : Math.floor(Math.random() * 16384);
+      if (match.isDuel && (match.mode === "HM" || match.mode === "BK" || match.mode === "CP")) {
+        const seed = match.duelSeed;
         const lang = match.duelLang || currentLang;
         lastResultDuelCode = encodeShortDuelCode(match.mode, lang, seed, match.score);
         document.getElementById("res-duel-code").textContent = lastResultDuelCode;
