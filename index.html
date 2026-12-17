@@ -2589,7 +2589,7 @@
         ? `#${match.idx + 1}`
         : `${match.idx + 1}/${match.deck.length}`;
       const heartsEl = document.getElementById("quiz-hearts");
-      if (match.isTimeAttack || match.isDaily) {
+      if (match.isTimeAttack || match.isDaily || match.isDuel) {
         heartsEl.style.display = "none";
       } else {
         heartsEl.style.display = "inline-flex";
@@ -2768,7 +2768,7 @@
         match.combo = 0;
         if (match.isTimeAttack) {
           match.timeLeft = Math.max(0, match.timeLeft - 5);
-        } else if (!match.isDaily) {
+        } else if (!match.isDaily && !match.isDuel) {
           match.heartsLeft = Math.max(0, match.heartsLeft - 1);
         }
       }
@@ -2783,7 +2783,7 @@
 
       document.getElementById("quiz-score-val").textContent = match.score;
       document.getElementById("quiz-combo").textContent = `⚡ x${Math.max(1, match.combo + 1)}`;
-      if (!match.isTimeAttack && !match.isDaily) {
+      if (!match.isTimeAttack && !match.isDaily && !match.isDuel) {
         document.getElementById("quiz-hearts").textContent = "❤️".repeat(match.heartsLeft) + "🖤".repeat(match.hearts - match.heartsLeft);
       }
       updateTimerUI();
@@ -2797,7 +2797,7 @@
       fbTitle.textContent = isTimeout ? s.fbTimeout : (isCorrect ? s.fbCorrect : s.fbWrong);
       fbDesc.textContent = q.aciklama || q.dogru;
 
-      const isLast = (!match.isTimeAttack && (match.idx + 1 >= match.deck.length || (!match.isDaily && match.heartsLeft <= 0)))
+      const isLast = (!match.isTimeAttack && (match.idx + 1 >= match.deck.length || (!match.isDaily && !match.isDuel && match.heartsLeft <= 0)))
         || (match.isTimeAttack && (match.timeLeft <= 0 || match.idx + 1 >= match.deck.length));
 
       document.getElementById("btn-next-q").textContent = isLast ? s.btnFinish : s.btnNext;
@@ -2812,7 +2812,7 @@
 
     function nextQuestion() {
       if (!match) return;
-      if (!match.isTimeAttack && !match.isDaily && match.heartsLeft <= 0) {
+      if (!match.isTimeAttack && !match.isDaily && !match.isDuel && match.heartsLeft <= 0) {
         match.endReason = "hearts";
         finishMatch();
         return;
